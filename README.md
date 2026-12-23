@@ -69,6 +69,13 @@ You can also fix it yourself. The texts are in `translations/<language>/` and pu
 
 The translations were made with the help of AI (Claude), so reviews by native speakers are especially useful.
 
+## Support my work
+
+The translation is free and always will be. If you enjoyed it, you can buy me a coffee or make a donation. It is optional, unlocks nothing, and helps me keep my independent projects going.
+
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/lucasgabriellimagonalves)
+[![Donate with PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=RV7J8S4CUN3BA&no_recurring=0&item_name=Your+support+helps+me+keep+my+independent+projects+alive%2C+develop+new+ideas%2C+and+share+my+creations+with+the+community.&currency_code=BRL)
+
 ## What is in this repository
 
 | Folder | Contents |
@@ -142,4 +149,4 @@ The Brazilian Portuguese translation also has its own repository, with instructi
 
 ## Disclaimer
 
-Non-commercial fan project, not affiliated with or endorsed by Tin Man Games, Steve Jackson or Ian Livingstone. *Fighting Fantasy* and *The Warlock of Firetop Mountain* belong to their respective owners.
+Free fan project, not affiliated with or endorsed by Tin Man Games, Steve Jackson or Ian Livingstone. *Fighting Fantasy* and *The Warlock of Firetop Mountain* belong to their respective owners. Donations support the author's independent projects. They are not payment for the game or for this translation.
