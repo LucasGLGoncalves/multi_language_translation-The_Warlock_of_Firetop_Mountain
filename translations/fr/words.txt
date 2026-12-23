@@ -1,0 +1,18 @@
+NORTH|LE NORD
+North|Le nord
+north|le nord
+SOUTH|LE SUD
+South|Le sud
+south|le sud
+EAST|L'EST
+East|L'est
+east|l'est
+WEST|L'OUEST
+West|L'ouest
+west|l'ouest
+Stamina|Endurance
+Skill|Habileté
+Luck|Chance
+STAMINA|ENDURANCE
+SKILL|HABILETÉ
+LUCK|CHANCE

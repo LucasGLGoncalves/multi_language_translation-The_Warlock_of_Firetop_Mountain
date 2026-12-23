@@ -1,0 +1,189 @@
+Use the Warlock-themed font|Usar la fuente del Hechicero
+PASS|SUPERADA
+Enter text...|Escribe el texto...
+ART GALLERY|GALERÍA DE ARTE
+NEXT GROUP|GRUPO SIGUIENTE
+Brightness|Brillo
+Pick up item|Coger objeto
+Restore previous purchases|Restaurar compras anteriores
+PREVIOUS GROUP|GRUPO ANTERIOR
+LAST GROUP|ÚLTIMO GRUPO
+Xbox Controller\n|Mando de Xbox\n
+Financed with the assistance of Screen Australia's Games Enterprise Program|Financiado con la ayuda del Programa de Empresas de Juegos de Screen Australia
+ENTER DLC CODE|CÓDIGO DE DLC
+Resurrection Stone|Piedra de Resurrección
+RESUME GAME|SEGUIR JUGANDO
+Medium|Media
+Clear Achievements|Borrar Logros
+Font Style|Estilo de Fuente
+STORY|HISTORIA
+SKILL|DESTREZA
+Cancel|Cancelar
+Game|Juego
+You stand at a crossroads.\nPaths lead north and south.\nLonger longer longer|Estás en una encrucijada.\nHay caminos al norte y al sur.
+Reset to default|Restablecer valores
+Screen Shake|Temblor de Pantalla
+STAMINA|RESISTENCIA
+Use the dyslexic-friendly font|Usar la fuente para dislexia
+BESTIARY|BESTIARIO
+Section|Sección
+Section:|Sección:
+ATTRIBUTES|ATRIBUTOS
+New Expansion for Warlock!|¡Nueva Expansión de Warlock!
+LOADING|CARGANDO
+Done|Listo
+Enter Code|Introducir Código
+Press |Pulsa 
+ to begin| para empezar
+RETURN TO MAIN MENU|VOLVER AL MENÚ PRINCIPAL
+Purchasing... this may take a few moments!|Comprando... ¡esto puede tardar un poco!
+NEW GAME|PARTIDA NUEVA
+Load from Local (Emergency!)|Cargar Copia Local (¡Emergencia!)
+Steam Controller|Mando de Steam
+LEADERBOARD|CLASIFICACIÓN
+Show Adventure Sheet|Mostrar Hoja de Aventura
+GOLD|ORO
+Rank|Puesto
+New|Nuevo
+Pan map|Mover mapa
+Back|Atrás
+START GAME|EMPEZAR
+NEW|NUEVO
+NEW!|¡NUEVO!
+OPTIONS|OPCIONES
+OFF|NO
+Drag smoothing|Suavizar arrastre
+Featuring new heroes, a new location and playable monsters!|¡Con nuevos héroes, un nuevo lugar y monstruos jugables!
+LUCK|SUERTE
+VIEW MAP|VER MAPA
+GAUNTLET|DESAFÍO
+Add Bookmark|Añadir Marcador
+Graphics|Gráficos
+Auto Combat|Combate Automático
+CREDITS|CRÉDITOS
+Music Volume|Volumen de la Música
+Directional light|Luz direccional
+Fight!|¡Luchar!
+Show hidden items|Mostrar objetos ocultos
+SOULS|ALMAS
+Score|Puntuación
+Scene lights|Luces de la escena
+CHOOSE YOUR MONSTER|ELIGE TU MONSTRUO
+Inventory|Inventario
+Bookmarks|Marcadores
+The story so far...|La historia hasta ahora...
+QUIT|SALIR
+The Warlock of Firetop Mountain features a dyslexic-friendly font, which some players may find assists with reading.|The Warlock of Firetop Mountain incluye una fuente adaptada a la dislexia que puede facilitar la lectura a algunos jugadores.
+ALEXANDRA OF BLACKSAND|ALEXANDRA DE BLACKSAND
+Disable saves|Desactivar guardado
+UNLOCKS & SCORES|DESBLOQUEOS Y PUNTOS
+ACHIEVEMENTS|LOGROS
+Audio|Audio
+Ranked near me|Cerca de mi puesto
+Unlock all choices|Desbloquear todas las opciones
+Gamepad Type|Tipo de Mando
+Top-ranked|Mejores puestos
+Font Size|Tamaño de Fuente
+Character light|Luz del personaje
+View\nMap|Ver\nMapa
+Buy DLC|Comprar DLC
+Main menu|Menú principal
+RETURN TO MENU|VOLVER AL MENÚ
+UI scale|Escala de interfaz
+Effects quality|Calidad de efectos
+BULLETIN|NOTICIAS
+Themed|Temática
+Line Spacing|Interlineado
+Resolution|Resolución
+Roll!|¡Tirar!
+Enter command...|Escribe un comando...
+QUEST|MISIÓN
+Sound Volume|Volumen del Sonido
+FAIL|FALLIDA
+MISCELLANEOUS|VARIOS
+Fight|Luchar
+Fast forward\n|Avance rápido\n
+Page Width|Ancho de Página
+Fighting Fantasy is a trademark owned by Steve Jackson and Ian Livingstone, all rights reserved.\nThe Warlock of Firetop Mountain, copyright (c) Steve Jackson and Ian Livingstone, 1982.|Fighting Fantasy es una marca registrada propiedad de Steve Jackson e Ian Livingstone, todos los derechos reservados.\nThe Warlock of Firetop Mountain, copyright (c) Steve Jackson e Ian Livingstone, 1982.
+Attacks|Ataques
+Settings|Ajustes
+USE|USAR
+Hero|Héroe
+Unable to load leaderboard|No se puede cargar la clasificación
+Player|Jugador
+Hardware Cursor|Cursor por Hardware
+CHARACTERS|PERSONAJES
++1 Zagor's Key|+1 Llave de Zagor
+You are overcome by your enemies.|Tus enemigos han acabado contigo.
+ILLITERATE|NO SABES LEER
+Move|Mover
+TURN|ASALTO
+Confirm|Confirmar
+Confirm\n|Confirmar\n
+This attack may inflict the target with a burn.|Este ataque puede quemar al objetivo.
+Click to continue|Haz clic para continuar
+ORC GUARD|GUARDIA ORCO
+YOU LOST 4 STAMINA|PIERDES 4 DE RESISTENCIA
+CLASHING!|¡CHOQUE!
+YOU GAINED 6 SOULS|GANAS 6 ALMAS
+CLASH\nWON!|¡CHOQUE\nGANADO!
+CLASH\nLOST!|¡CHOQUE\nPERDIDO!
+DRAW!|¡EMPATE!
+TEST YOUR LUCK|PRUEBA TU SUERTE
+SKILLS|HABILIDADES
+Charging Twin Strike|Carga de Golpe Doble
+VICTORY!|¡VICTORIA!
+FIGHT!|¡LUCHA!
+Game Over|Fin de la Partida
+STAMINA:|RESISTENCIA:
+SOULS:|ALMAS:
+Select move|Elegir movimiento
+Preview|Vista previa
+No actions|Sin acciones
+CONTINUE|CONTINUAR
+Heavy Fireball|Bola de Fuego Pesada
+YOUR MOVE!|¡TU TURNO!
+Switch to attack|Cambiar a ataque
+BATTLE|BATALLA
+You won!|¡Has ganado!
+You stand at a crossroads.|Estás en una encrucijada.
+Results|Resultados
+Stat challenge|Prueba de atributo
+Rounds remaining|Asaltos restantes
+entrance hall|sala de entrada
+Time|Tiempo
+Stunned|Aturdido
+GOAL|OBJETIVO
+Confirm luck test|Confirmar prueba de suerte
+Tap to continue...|Toca para continuar...
+Stunning Charge|Carga Aturdidora
+Delete|Borrar
+Modifier|Modificador
+ACHIEVEMENT UNLOCKED!|¡LOGRO DESBLOQUEADO!
+Strike (2)|Golpe (2)
+Confirm guard|Confirmar guardia
+ESCAPE?|¿ESCAPAR?
+Immobilised|Inmovilizado
+DARK MAGIC|MAGIA OSCURA
+Location|Lugar
+Blocked|Bloqueado
+Miniature type|Tipo de miniatura
+Monster|Monstruo
+Human\nAdventurer|Aventurero\nHumano
+Character name|Nombre del personaje
+New action:\n<b>Guard|Nueva acción:\n<b>Guardia
+CHOOSE YOUR CHARACTER|ELIGE TU PERSONAJE
+FIGURINE SELECT|ELECCIÓN DE FIGURA
+Description|Descripción
+Description:|Descripción:
+Coming Soon!|¡Próximamente!
+Buy Complete Pack|Comprar Paquete Completo
+HIGH\nSCORE|MEJOR\nPUNTUACIÓN
+Select|Elegir
+(Find me!)|(¡Encuéntrame!)
+Buy Pack|Comprar Paquete
+Buy|Comprar
+Unlock choices|Desbloquear opciones
+Return to menu|Volver al menú
+MISC|VARIOS
+Murder two goblins in the Spider Tunnels before talking to them|Mata a dos goblins en los Túneles de las Arañas sin hablar con ellos

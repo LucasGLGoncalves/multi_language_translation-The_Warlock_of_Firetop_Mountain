@@ -1,0 +1,189 @@
+Use the Warlock-themed font|Utiliser la police du Sorcier
+PASS|RÉUSSI
+Enter text...|Saisissez le texte...
+ART GALLERY|GALERIE D'ART
+NEXT GROUP|GROUPE SUIVANT
+Brightness|Luminosité
+Pick up item|Prendre l'objet
+Restore previous purchases|Restaurer les achats
+PREVIOUS GROUP|GROUPE PRÉCÉDENT
+LAST GROUP|GROUPE PRÉCÉDENT
+Xbox Controller\n|Manette Xbox\n
+Financed with the assistance of Screen Australia's Games Enterprise Program|Financé avec l'aide du Games Enterprise Program de Screen Australia
+ENTER DLC CODE|SAISIR LE CODE DLC
+Resurrection Stone|Pierre de Résurrection
+RESUME GAME|REPRENDRE LA PARTIE
+Medium|Moyenne
+Clear Achievements|Effacer les Succès
+Font Style|Style de Police
+STORY|HISTOIRE
+SKILL|HABILETÉ
+Cancel|Annuler
+Game|Jeu
+You stand at a crossroads.\nPaths lead north and south.\nLonger longer longer|Vous êtes à un carrefour.\nDes chemins mènent au nord et au sud.
+Reset to default|Valeurs par défaut
+Screen Shake|Tremblement d'Écran
+STAMINA|ENDURANCE
+Use the dyslexic-friendly font|Utiliser la police adaptée aux dyslexiques
+BESTIARY|BESTIAIRE
+Section|Section
+Section:|Section :
+ATTRIBUTES|ATTRIBUTS
+New Expansion for Warlock!|Nouvelle extension de Warlock !
+LOADING|CHARGEMENT
+Done|Terminé
+Enter Code|Saisir un Code
+Press |Appuyez sur 
+ to begin| pour commencer
+RETURN TO MAIN MENU|RETOUR AU MENU PRINCIPAL
+Purchasing... this may take a few moments!|Achat en cours... cela peut prendre quelques instants !
+NEW GAME|NOUVELLE PARTIE
+Load from Local (Emergency!)|Charger la Sauvegarde Locale (Urgence !)
+Steam Controller|Manette Steam
+LEADERBOARD|CLASSEMENT
+Show Adventure Sheet|Afficher la Feuille d'Aventure
+GOLD|OR
+Rank|Rang
+New|Nouveau
+Pan map|Déplacer la carte
+Back|Retour
+START GAME|COMMENCER
+NEW|NOUVEAU
+NEW!|NOUVEAU !
+OPTIONS|OPTIONS
+OFF|NON
+Drag smoothing|Lissage du glissement
+Featuring new heroes, a new location and playable monsters!|Avec de nouveaux héros, un nouveau lieu et des monstres jouables !
+LUCK|CHANCE
+VIEW MAP|VOIR LA CARTE
+GAUNTLET|DÉFI
+Add Bookmark|Ajouter un Marque-page
+Graphics|Graphismes
+Auto Combat|Combat Auto
+CREDITS|CRÉDITS
+Music Volume|Volume de la Musique
+Directional light|Lumière directionnelle
+Fight!|Combattre !
+Show hidden items|Afficher les objets cachés
+SOULS|ÂMES
+Score|Score
+Scene lights|Lumières de scène
+CHOOSE YOUR MONSTER|CHOISISSEZ VOTRE MONSTRE
+Inventory|Inventaire
+Bookmarks|Marque-pages
+The story so far...|L'histoire jusqu'ici...
+QUIT|QUITTER
+The Warlock of Firetop Mountain features a dyslexic-friendly font, which some players may find assists with reading.|Le Sorcier de la Montagne de Feu propose une police adaptée aux dyslexiques, qui peut faciliter la lecture pour certains joueurs.
+ALEXANDRA OF BLACKSAND|ALEXANDRA DE BLACKSAND
+Disable saves|Désactiver les sauvegardes
+UNLOCKS & SCORES|DÉBLOCAGES ET SCORES
+ACHIEVEMENTS|SUCCÈS
+Audio|Audio
+Ranked near me|Proches de moi
+Unlock all choices|Débloquer tous les choix
+Gamepad Type|Type de Manette
+Top-ranked|Les meilleurs
+Font Size|Taille de Police
+Character light|Lumière du personnage
+View\nMap|Voir la\nCarte
+Buy DLC|Acheter le DLC
+Main menu|Menu principal
+RETURN TO MENU|RETOUR AU MENU
+UI scale|Échelle de l'interface
+Effects quality|Qualité des effets
+BULLETIN|NOUVELLES
+Themed|À thème
+Line Spacing|Interligne
+Resolution|Résolution
+Roll!|Lancer !
+Enter command...|Saisissez la commande...
+QUEST|QUÊTE
+Sound Volume|Volume des Sons
+FAIL|ÉCHEC
+MISCELLANEOUS|DIVERS
+Fight|Combattre
+Fast forward\n|Avance rapide\n
+Page Width|Largeur de Page
+Fighting Fantasy is a trademark owned by Steve Jackson and Ian Livingstone, all rights reserved.\nThe Warlock of Firetop Mountain, copyright (c) Steve Jackson and Ian Livingstone, 1982.|Fighting Fantasy est une marque déposée de Steve Jackson et Ian Livingstone, tous droits réservés.\nThe Warlock of Firetop Mountain, copyright (c) Steve Jackson et Ian Livingstone, 1982.
+Attacks|Attaques
+Settings|Paramètres
+USE|UTILISER
+Hero|Héros
+Unable to load leaderboard|Impossible de charger le classement
+Player|Joueur
+Hardware Cursor|Curseur Matériel
+CHARACTERS|PERSONNAGES
++1 Zagor's Key|+1 Clé de Zagor
+You are overcome by your enemies.|Vos ennemis ont eu raison de vous.
+ILLITERATE|NE SAIT PAS LIRE
+Move|Déplacer
+TURN|TOUR
+Confirm|Confirmer
+Confirm\n|Confirmer\n
+This attack may inflict the target with a burn.|Cette attaque peut brûler la cible.
+Click to continue|Cliquez pour continuer
+ORC GUARD|GARDE ORQUE
+YOU LOST 4 STAMINA|VOUS PERDEZ 4 EN ENDURANCE
+CLASHING!|CHOC !
+YOU GAINED 6 SOULS|VOUS GAGNEZ 6 ÂMES
+CLASH\nWON!|CHOC\nGAGNÉ !
+CLASH\nLOST!|CHOC\nPERDU !
+DRAW!|ÉGALITÉ !
+TEST YOUR LUCK|TENTEZ VOTRE CHANCE
+SKILLS|HABILETÉS
+Charging Twin Strike|Double Charge
+VICTORY!|VICTOIRE !
+FIGHT!|AU COMBAT !
+Game Over|Fin de la Partie
+STAMINA:|ENDURANCE :
+SOULS:|ÂMES :
+Select move|Choisissez l'action
+Preview|Aperçu
+No actions|Aucune action
+CONTINUE|CONTINUER
+Heavy Fireball|Boule de Feu Lourde
+YOUR MOVE!|À VOUS !
+Switch to attack|Passer à l'attaque
+BATTLE|BATAILLE
+You won!|Vous avez gagné !
+You stand at a crossroads.|Vous êtes à un carrefour.
+Results|Résultats
+Stat challenge|Test de caractéristique
+Rounds remaining|Tours restants
+entrance hall|hall d'entrée
+Time|Temps
+Stunned|Étourdi
+GOAL|BUT
+Confirm luck test|Confirmer le test de chance
+Tap to continue...|Touchez pour continuer...
+Stunning Charge|Charge Étourdissante
+Delete|Supprimer
+Modifier|Modificateur
+ACHIEVEMENT UNLOCKED!|SUCCÈS DÉBLOQUÉ !
+Strike (2)|Coup (2)
+Confirm guard|Confirmer la garde
+ESCAPE?|FUIR ?
+Immobilised|Immobilisé
+DARK MAGIC|MAGIE NOIRE
+Location|Lieu
+Blocked|Bloqué
+Miniature type|Type de figurine
+Monster|Monstre
+Human\nAdventurer|Aventurier\nHumain
+Character name|Nom du personnage
+New action:\n<b>Guard|Nouvelle action :\n<b>Garde
+CHOOSE YOUR CHARACTER|CHOISISSEZ VOTRE PERSONNAGE
+FIGURINE SELECT|CHOIX DE FIGURINE
+Description|Description
+Description:|Description :
+Coming Soon!|Bientôt !
+Buy Complete Pack|Acheter le Pack Complet
+HIGH\nSCORE|MEILLEUR\nSCORE
+Select|Choisir
+(Find me!)|(Trouvez-moi !)
+Buy Pack|Acheter le Pack
+Buy|Acheter
+Unlock choices|Débloquer les choix
+Return to menu|Retour au menu
+MISC|DIVERS
+Murder two goblins in the Spider Tunnels before talking to them|Tuez deux gobelins dans les Tunnels de l'Araignée avant de leur parler

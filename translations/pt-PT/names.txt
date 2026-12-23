@@ -1,0 +1,202 @@
+Alexandra of Blacksand|Alexandra de Blacksand
+Twenty Three|Vinte e Três
+Orc Taskmaster|Capataz Orc
+Bloodwing|Asa-Sangrenta
+Giant Rat|Rato Gigante
+GiantRat|Rato Gigante
+Dog-Sized Dragon|Dragão do Tamanho de um Cão
+Slime Beast|Fera de Limo
+Skeleton Warrior|Guerreiro Esqueleto
+Hero|Herói
+Human Mage|Mago Humano
+Group 2|Grupo 2
+Group 1|Grupo 1
+Goblin Scourge Monsters|Monstros do Goblin Scourge
+Adventurer's Pack|Pacote de Aventureiros
+Legends|Lendas
+Allansian Heroes|Heróis de Allansia
+Wayward Wanderers|Andarilhos Errantes
+Intrepid Explorers|Exploradores Intrépidos
+Epic Adventurers|Aventureiros Épicos
+Goblin Scourge Heroes|Heróis do Goblin Scourge
+The Goblin Gauntlet|O Desafio Goblin
+Kickstarter Heroes|Heróis do Kickstarter
+Quintain|Estafermo
+Drunk Orc|Orc Bêbado
+Goblin Torturer|Torturador Goblin
+Goblin Assistant|Assistente Goblin
+Rock Grub|Larva das Rochas
+Snake|Cobra
+Arron Dgar|Aaron D'Gar
+Slime Zombie|Zombie de Limo
+Orc Hound|Cão de Orc
+Orc Guard|Guarda Orc
+Orc Ranger|Batedor Orc
+Orc Armourer|Armeiro Orc
+Orc Cook|Cozinheiro Orc
+Orc Chieftain|Chefe Orc
+Orc Servant|Servo Orc
+Giant Spider|Aranha Gigante
+Spider|Aranha
+First Goblin|Primeiro Goblin
+Second Goblin|Segundo Goblin
+Third Goblin|Terceiro Goblin
+Bats|Morcegos
+Skeleton|Esqueleto
+Ghost Hands|Mãos Fantasmagóricas
+Ghost Hand|Mão Fantasmagórica
+Fire Salamander|Salamandra de Fogo
+Winged Gremlin|Gremlin Alado
+Stone Hand|Mão de Pedra
+Giant|Gigante
+Wolfhound|Cão-Lobo
+Skeleton Leader|Líder Esqueleto
+Skeleton Crew|Tripulação Esqueleto
+Goblin Ringleader|Cabeça dos Goblins
+Goblin Lackey|Lacaio Goblin
+Giant Sandworm|Verme da Areia Gigante
+Sandworm|Verme da Areia
+Crocodile|Crocodilo
+Iron Cyclops|Ciclope de Ferro
+Stone Golem|Golem de Pedra
+Stone Statue|Estátua de Pedra
+Ghoul|Carniçal
+Zombie|Zombie
+Ghost|Fantasma
+Vampire|Vampiro
+Mirror Demon?|Demónio do Espelho?
+Flock of Bats|Bando de Morcegos
+Giant Bat|Morcego Gigante
+Slimeworm|Verme do Limo
+Skeleton Guard|Guarda Esqueleto
+Wight|Espectro
+Cryptworm|Verme da Cripta
+Hellhound|Cão Infernal
+Guilt|Culpa
+Rage|Fúria
+Sorrow|Tristeza
+Minotaur|Minotauro
+Goblin Shiftworker|Operário Goblin
+Giant Rat Leader|Líder dos Ratos Gigantes
+Grief-stricken Orc|Orc Enlutado
+Valuable Companion|Companheiro Valioso
+Slimeworm Experiment|Verme do Limo Experimental
+Dragon|Dragão
+Master of Earth|Mestre da Terra
+Master of Water|Mestra da Água
+Weakened Zagor|Zagor Enfraquecido
+Giant Zagor!|Zagor Gigante!
+Half-blind Zagor|Zagor Meio Cego
+Zagor's Left Glove|Luva Esquerda de Zagor
+Zagor's Right Glove|Luva Direita de Zagor
+Goblin Chief|Chefe Goblin
+Goblin Archer|Arqueiro Goblin
+Small Dragon|Dragão Pequeno
+Black Dragon|Dragão Negro
+Stone Guardian|Guardião de Pedra
+StoneGuardian|Guardião de Pedra
+Barbarian|Bárbaro
+Caveman|Homem das Cavernas
+Spider #|Aranha #
+Orc Captain|Capitão Orc
+Dwarf 1|Anão 1
+Dwarf 2|Anão 2
+Dwarf 3|Anão 3
+Dwarf 4|Anão 4
+"What's all that noise!" - the Orc Guard has woken up!|"Que barulheira é essa?!" - o Guarda Orc acordou!
+Another Orc rushes out and joins the fray!|Outro Orc aparece a correr e entra na luta!
+The spiders keep swarming without end. It appears your adventure is at an end...|As aranhas não param de surgir. Parece que a tua aventura chegou ao fim...
+The sound of battle has alerted more Goblins!|O som da batalha alertou mais Goblins!
+More Goblins have swarmed to the fight!|Mais Goblins vieram para a luta!
+Goblins, Goblins, everywhere!|Goblins, Goblins por toda a parte!
+The sound of battle has alerted a Goblin!|O som da batalha alertou um Goblin!
+You have the box - now try to escape without being seen!|Apanhaste a caixa - agora tenta escapar sem que ninguém veja!
+The water seems deep, I'd better not lose my footing!|A água parece funda, é melhor não perder o equilíbrio!
+You think you may be able to escape through the door, but probably not without being attacked on the way out...|Talvez dê para escapar pela porta, mas provavelmente não sem sofrer um ataque na saída...
+It seems the Wight can only be damaged by silver weapons!|Parece que o Espectro só pode ser ferido por armas de prata!
+Rhino Charge|Investida do Rinoceronte
+Twin Slash|Corte Duplo
+Attack|Ataque
+Slash Left|Corte à Esquerda
+Slash Right|Corte à Direita
+Quick Jab|Estocada Rápida
+Piercing Strike|Golpe Perfurante
+Blade Storm|Tempestade de Lâminas
+Twin Charge Strike|Investida Dupla
+Dodge Bolt|Virote Evasivo
+Right Slash|Corte à Direita
+Left Slash|Corte à Esquerda
+Poison Strike|Golpe Venenoso
+Protected Strike|Golpe Protegido
+Near Shot|Tiro à Queima-Roupa
+Crippling Volley|Saraivada Incapacitante
+Usrel's Rebuke|Repreensão de Usrel
+Hammer Smite|Varredura de Martelo
+Stunning Slash|Corte Atordoante
+Killing Blow|Golpe Mortal
+Reckless Flurry|Fúria Imprudente
+Twin Strike|Golpe Duplo
+Exploding Rain|Chuva Explosiva
+Arrow Volley|Saraivada de Flechas
+Protected Lunge|Escudo de Libra
+Rejuvenating Strike|Recompensa da Justiça
+Dual Strike|Golpe Duplo
+Thundering Smash|Pancada do Trovão
+Freezing Sweep|Varredura Glacial
+Burning Bolt|Virote Ardente
+Crossbow Volley|Saraivada de Besta
+Precise Twin Strike|Golpe Duplo Relâmpago
+Invincible Blade|Lâmina Invencível
+Hammer Whirl|Morte Giratória
+Chain Wrap|Puxão de Corrente
+POUNCE!|BOTE!
+FRENZY!|FRENESIM!
+Retreating Slash|Corte em Retirada
+Quick Volley|Saraivada Rápida
+Dodge Shot|Tiro Evasivo
+Knockback Strike|Golpe Repulsor
+Protected Slash|Corte com Escudo
+Dagger Storm|Tempestade de Adagas
+Fireball|Bola de Fogo
+Flame Aura|Aura de Chamas
+Flame Lance|Lança de Chamas
+Blindside|Ponto Cego
+Ethereal Feint|Finta Etérea
+Reckless Charge|Investida Imprudente
+Stunning Sweep|Varredura Atordoante
+Rush|Disparada
+Retreat|Recuo
+Side Slash|Corte Lateral
+Spear Thrust|Estocada de Lança
+Shield Bash|Golpe de Escudo
+Sassy Retort|Resposta Atrevida
+Spread Slime|Espalhar Limo
+Sludge Tongue|Língua de Lodo
+Whip Flurry|Fúria de Nove Caudas
+Scimitar|Cimitarra
+Strike Whip|Chicotada
+Strike Whip Left|Chicotada à Esquerda
+Strike Whip Right|Chicotada à Direita
+Drink Blood|Beber Sangue
+Summon Bats|Invocar Morcegos
+Trance Stare|Olhar Hipnótico
+Lurch|Bote
+Axe Swing|Machadada
+Swipe Left|Patada à Esquerda
+Bookmarked!|Chicote Marca-página
+Rewrite Enemy|Reescrever Inimigo
+Soul Reaper|Ceifador de Almas
+Move|Mover
+Rewrite Skill|Reescrever Perícia
+TROLLTOOTH PASS|DESFILADEIRO TROLLTOOTH
+FOREST OF YORE|FLORESTA DE YORE
+DARKWOOD FOREST|FLORESTA DE DARKWOOD
+MOONSTONE HILLS|COLINAS MOONSTONE
+ICEFINGER MOUNTAINS|MONTANHAS ICEFINGER
+SOUTHERN PLAINS|PLANÍCIES DO SUL
+WESTERN OCEAN|OCEANO OCIDENTAL
+FIRETOP MOUNTAIN|MONTANHA DE FOGO
+CRAGGEN HEIGHTS|COLINAS CRAGGEN
+FIRE ISLAND|ILHA DO FOGO
+PAGAN PLAINS|PLANÍCIES PAGÃS
+PORT BLACKSAND|PORTO BLACKSAND

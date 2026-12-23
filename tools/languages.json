@@ -1,0 +1,7 @@
+{
+  "pt-BR": {"name": "Portugues (Brasil)", "bat": "PORTUGUES-BRASIL"},
+  "pt-PT": {"name": "Portugues (Portugal)", "bat": "PORTUGUES-PORTUGAL"},
+  "de": {"name": "Deutsch", "bat": "DEUTSCH"},
+  "fr": {"name": "Francais", "bat": "FRANCAIS"},
+  "es": {"name": "Espanol", "bat": "ESPANOL"}
+}

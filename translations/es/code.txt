@@ -1,0 +1,262 @@
+ActionButton|Stunned|Aturdido
+ActionButton|Select|Elegir
+ActionIcon|Switch to movement|Cambiar a movimiento
+ActionIcon|Switch to attack|Cambiar a ataque
+ActionIcon|Attack|Atacar
+ActionIcon|Move|Mover
+AdventureSheet|Show|Mostrar
+AdventureSheet|Hide|Ocultar
+AdventureSheet| Adventure Sheet| Hoja de Aventura
+AdventureSheet|Use a resurrection stone and go from the last checkpoint?|¿Usar una piedra de resurrección y seguir desde el último punto de control?
+AdventureSheet|No|No
+AdventureSheet|Yes|Sí
+AdventureSheet|Return to checkpoint|Volver al punto de control
+BBGameController|\nGold: <large>|\nOro: <large>
+BBGameController|\nStamina, Skill & Luck: <large>|\nResistencia, Destreza y Suerte: <large>
+BBGameController|\nPrevious best for |\nMejor marca anterior de 
+BBGameController|\nNew high score: <large>|\nNueva mejor puntuación: <large>
+BBGameController|\nYour score: <large>|\nTu puntuación: <large>
+BBGameController|Return to main menu|Volver al menú principal
+BBGameController|Your Score|Tu Puntuación
+Battle|, and weakening them|, con debilitamiento
+Battle|, and poisoning them|, con veneno
+Battle|, and burning them|, con quemadura
+Battle|, and knocking them back|, con empujón
+Battle|, and pulling them closer|, con arrastre
+Battle|, and regaining stamina|, con recuperación de resistencia
+Battle|, and |, con efecto 
+Battle| them|
+Battle| used | usa 
+Battle|, who loses |, que pierde 
+Battle|no|0
+Battle| stamina| de resistencia
+Battle| and missed| y falla
+Battle|, hitting |, golpea a 
+Battle| blocked the attack| bloqueó el ataque
+Battle| parried the attack| paró el ataque
+Battle| countered the attack, dealing <b>| contraatacó e infligió <b>
+Battle|</b> damage|</b> de daño
+Battle| ponders their next move...| piensa en su próximo movimiento...
+Battle|NO|0
+Battle|YOU |TÚ 
+Battle|GAINED |GANAS 
+Battle|LOST |PIERDES 
+Battle| STAMINA| DE RESISTENCIA
+Battle| SOULS| ALMAS
+Battle|You failed the challenge! (No fail description found)|¡No has superado la prueba!
+Battle|ESCAPE|HUIDA
+Battle|You escape from the battle.|Escapas de la batalla.
+Battle|VICTORY|VICTORIA
+Battle|You are triumphant!|¡Has triunfado!
+Battle|DEFEAT|DERROTA
+Battle|You are overcome by your enemies!|¡Tus enemigos han acabado contigo!
+Battle|Do you want to roll for luck and try to avoid being spotted?|¿Quieres probar tu suerte para intentar que no te vean?
+Battle|No|No
+Battle|Yes|Sí
+Battle|Missed|Fallo
+Battle|Blocked!|¡Bloqueado!
+Battle| rests and recuperates.| descansa y se recupera.
+Battle| recuperates.| se recupera.
+Battle| guarded.| se puso en guardia.
+Battle| perished.| ha muerto.
+Bestiary|BACK|ATRÁS
+Bestiary|PREVIOUS GROUP|GRUPO ANTERIOR
+Board|End current game and return to main menu?|¿Terminar la partida actual y volver al menú principal?
+Board|Cancel|Cancelar
+Board|RETURN TO MENU|VOLVER AL MENÚ
+Board|You see a way to escape the battle...|Ves una forma de escapar de la batalla...
+BookmarksScreen|Encountered an error while loading a save:\n|Error al cargar una partida guardada:\n
+BookmarksScreen|An error was encountered while reloading a save in a maze!|¡Error al recargar una partida guardada en un laberinto!
+BookmarksScreen|An error was encountered while reloading a save:\nScene not found for location '|Error al recargar una partida guardada:\nNo se encontró la escena del lugar '
+BookmarksScreen|Oh no!|¡Oh, no!
+BookmarksScreen|Delete this bookmark?|¿Borrar este marcador?
+BookmarksScreen|Cancel|Cancelar
+BookmarksScreen|Yes|Sí
+BookmarksScreen|Unnamed character|Personaje sin nombre
+CharacterSheet| considers a luck roll - how will the next move turn out?| piensa en probar su suerte: ¿cómo saldrá el próximo movimiento?
+Combatant|Immune!|¡Inmune!
+Combatant|Stunned; cannot attack until next round|Aturdido; no puede atacar hasta el próximo asalto
+Combatant|Stunned; cannot attack for the next |Aturdido; no puede atacar durante los próximos 
+Combatant| rounds| asaltos
+Combatant| round| asalto
+Combatant|Immobilized; cannot move until next round|Inmovilizado; no puede moverse hasta el próximo asalto
+Combatant|Immobilized; cannot move for next |Inmovilizado; no puede moverse durante los próximos 
+Combatant|Poisoned; takes 1 damage each round for next |Envenenado; sufre 1 de daño por asalto durante los próximos 
+Combatant|Burning; take 1 damage each round for next |En llamas; sufre 1 de daño por asalto durante los próximos 
+Combatant|Weakened; deals 1 less damage until next round|Debilitado; inflige 1 menos de daño hasta el próximo asalto
+Combatant|Weakened; deals 1 less damage for next |Debilitado; inflige 1 menos de daño durante los próximos 
+Combatant|Regen; regains 1 STAMINA when moving|Regeneración; recupera 1 de RESISTENCIA al moverse
+Combatant|Shoved|Empujado
+Combatant|Where should |¿Hacia dónde esquiva? 
+Combatant| dodge?\n|\n
+Combatant| is disabled. Select an action to discard.| pierde una acción. Elige cuál descartar.
+Combatant|Pass|Pasar
+Combatant|Guarded|En guardia
+Combatant|Parried|Parado
+Combatant| is lucky!\n| tiene suerte\n
+Combatant| is unlucky!\n| tiene mala suerte\n
+FFPlayer|Invalid Code!|¡Código no válido!
+FFPlayer|Enter Code|Introducir Código
+FFPlayer|You purchased the |Has comprado: 
+FFPlayer|You purchased |Has comprado: 
+GBAction| cannot use | no puede usar 
+GBAction| due to being <b>| por estar en estado <b>
+GBAction| readies | prepara 
+GBAction|attack |ataque 
+GBAction|</b> modifier: |</b>: 
+GBAction| cannot guard, due to being <b>| no puede ponerse en guardia por estar en estado <b>
+GBAction| prepares to guard against attacks.| se prepara para defenderse.
+GBAction| prepares to move.| se prepara para moverse.
+GBAction| must wait <b>| debe esperar <b>
+GBAction|</b> more |</b> 
+GBAction|turns|turnos
+GBAction|turn|turno
+GBAction| before using | antes de usar 
+GBEnumExtensions|Advancing|Avance
+GBEnumExtensions|Retreating|Retroceso
+GBEnumExtensions|Dodging|Esquiva
+GBEnumExtensions|Nimble|Ágil
+GBEnumExtensions|Damaging|Daño Extra
+GBEnumExtensions|Guarded|Guardia
+GBEnumExtensions|Countering|Contraataque
+GBEnumExtensions|Parrying|Parada
+GBEnumExtensions|Recuperating|Recuperación
+GBEnumExtensions|Disabling|Anulación
+GBEnumExtensions|Poisoning|Veneno
+GBEnumExtensions|Weakening|Debilitamiento
+GBEnumExtensions|Stunning|Aturdimiento
+GBEnumExtensions|Immobilizing|Inmovilización
+GBEnumExtensions|Quick|Rápido
+GBEnumExtensions|Pressing|Presión
+GBEnumExtensions|Vampiric|Vampírico
+GBEnumExtensions|Knockback|Empujón
+GBEnumExtensions|Precise|Preciso
+GBEnumExtensions|Reckless|Temerario
+GBEnumExtensions|Slowing|Lentitud
+GBEnumExtensions|Burning|Quemadura
+GBEnumExtensions|Rest Regen|Regeneración
+GBEnumExtensions|Grab|Arrastre
+GBEnumExtensions|Web|Red
+GBEnumExtensions|JUSTICE!|¡JUSTICIA!
+GBEnumExtensions|Clumsy|Torpe
+GBEnumExtensions|Soul Capture|Captura de Almas
+GBEnumExtensions|Advanced|Avanzó
+GBEnumExtensions|Retreated|Retrocedió
+GBEnumExtensions|Dodged|Esquivó
+GBEnumExtensions|Damaged|Dañado
+GBEnumExtensions|Countered|Contraatacado
+GBEnumExtensions|Parried|Parado
+GBEnumExtensions|Recuperated|Recuperado
+GBEnumExtensions|Disabled|Anulado
+GBEnumExtensions|Poison|Veneno
+GBEnumExtensions|Weakened|Debilitado
+GBEnumExtensions|Stunned|Aturdido
+GBEnumExtensions|Immobilized|Inmovilizado
+GBEnumExtensions|Pressed|Presionado
+GBEnumExtensions|Knocked back|Empujado
+GBEnumExtensions|Precision-hit|Golpe preciso
+GBEnumExtensions|Recklessly hit|Golpe temerario
+GBEnumExtensions|Slowed|Ralentizado
+GBEnumExtensions|Burn|Quemadura
+GBEnumExtensions|Grabbed|Arrastrado
+GBEnumExtensions|Captured!|¡Capturado!
+GBEnumExtensions|None|Ninguno
+GBEnumExtensions|Attacker will move one square forward at the end of the round|El atacante avanzará una casilla al final del asalto
+GBEnumExtensions|Attacker will move one square backward at the end of the round|El atacante retrocederá una casilla al final del asalto
+GBEnumExtensions|Attacker will be able to move left or right at the end of the round|El atacante podrá moverse a izquierda o derecha al final del asalto
+GBEnumExtensions|Attacker will be able to move one square in any direction at the end of the round|El atacante podrá moverse una casilla en cualquier dirección al final del asalto
+GBEnumExtensions|Deals one more point of damage to stamina|Inflige un punto más de daño a la resistencia
+GBEnumExtensions|Stamina lost to incoming attacks will be reduced by half|La resistencia perdida por los ataques recibidos se reduce a la mitad
+GBEnumExtensions|Attacking enemies will be dealt, in return, half of the damage they deal|Los enemigos que ataquen recibirán, a cambio, la mitad del daño que inflijan
+GBEnumExtensions|If attacked, neither this attack nor the incoming will deal any damage|Si recibe un ataque, ninguno de los dos ataques causará daño
+GBEnumExtensions|The attacker will regain one point of stamina at the end of the round|El atacante recuperará un punto de resistencia al final del asalto
+GBEnumExtensions|Targets will have to discard one action at the end of the round|Los objetivos tendrán que descartar una acción al final del asalto
+GBEnumExtensions|Targets will lose one point of stamina for each of the next three rounds|Los objetivos perderán un punto de resistencia en cada uno de los tres próximos asaltos
+GBEnumExtensions|Targets' attacks will deal only half damage|Los ataques de los objetivos solo infligirán la mitad del daño
+GBEnumExtensions|Targets will not be able to attack in the next round|Los objetivos no podrán atacar en el próximo asalto
+GBEnumExtensions|Targets will not be able to move or guard in the next round|Los objetivos no podrán moverse ni ponerse en guardia en el próximo asalto
+GBEnumExtensions|Attack will take place before all movement|El ataque se produce antes de cualquier movimiento
+GBEnumExtensions|If the attack hits, the attacker will move forward, pushing any enemies backward out of the way|Si el ataque acierta, el atacante avanza y empuja hacia atrás a los enemigos
+GBEnumExtensions|If the attack hits, the attacker will regain two points of stamina|Si el ataque acierta, el atacante recupera dos puntos de resistencia
+GBEnumExtensions|Targets will be knocked backward one square|Los objetivos retroceden una casilla
+GBEnumExtensions|Double Damage if target doesn't clash/attack|Doble daño si el objetivo no choca ni ataca
+GBEnumExtensions|Double Damage on hit, but player takes 1 Damage|Doble daño si acierta, pero el jugador sufre 1 de daño
+GBEnumExtensions|Target can now only move AFTER everyone attacks|El objetivo solo podrá moverse DESPUÉS de que todos ataquen
+GBEnumExtensions|Like Poison|Como el veneno
+GBEnumExtensions|Enemy regains 1 Stamina when it doesn't attack|El enemigo recupera 1 de Resistencia cuando no ataca
+GBEnumExtensions|Pulls target towards player|Atrae al objetivo hacia el jugador
+GBEnumExtensions|If the attack doesn't hit, the attacker loses one point of stamina|Si el ataque falla, el atacante pierde un punto de resistencia
+GBEnumExtensions|Confirm attack|Confirmar ataque
+GBEnumExtensions|Confirm movement|Confirmar movimiento
+GBEnumExtensions|Confirm guard|Confirmar guardia
+GBUICanvas|You perished.|Has muerto.
+GBUICanvas|You won!|¡Has ganado!
+GBUICanvas|Section #|Sección n.º 
+Leaderboard|You must be signed in to Game Center to view the leaderboard.|Tienes que iniciar sesión en Game Center para ver la clasificación.
+Leaderboard|Not signed in|Sesión no iniciada
+MainMenu|Return to main menu?|¿Volver al menú principal?
+MainMenu|Cancel|Cancelar
+MainMenu|RETURN TO MENU|VOLVER AL MENÚ
+MainMenu|To unlock gauntlet mode you must complete the story mode tutorial.|Para desbloquear el modo Desafío, completa el tutorial del Modo Historia.
+MainMenu|GAUNTLET MODE|MODO DESAFÍO
+MainMenu|Back|Atrás
+MainMenu|TIMELINE|CRONOLOGÍA
+MainMenu|CREDITS|CRÉDITOS
+MainMenu|Production Credits|Créditos de Producción
+MainMenu|Kickstarter Backers A-G|Mecenas de Kickstarter A-G
+MainMenu|Kickstarter Backers H-M|Mecenas de Kickstarter H-M
+MainMenu|Kickstarter Backers N-Z|Mecenas de Kickstarter N-Z
+MainMenu|Backers A-G|Mecenas A-G
+MainMenu|Backers H-M|Mecenas H-M
+MainMenu|Backers N-Z|Mecenas N-Z
+MainMenu|Back to main menu|Volver al menú principal
+MainMenu|Art Gallery|Galería de Arte
+MainMenu|History of Fighting Fantasy|Historia de Fighting Fantasy
+MainMenu|Timeline of Fighting Fantasy|Cronología de Fighting Fantasy
+OptionButton|Rolled |Resultado: 
+OptionButton|failed!|¡fallida!
+OptionButton|passed!|¡superada!
+OptionButton| for | en 
+OptionButton|Lost |Pérdida: 
+OrianaDice| Damage!| de Daño
+OrianaDice|DOUBLES!|¡DOBLES!
+PageFragment|Try to open the chest|Intentar abrir el cofre
+PageFragment|Free choice|Elección libre
+SectionDialog|Book revision |Revisión del libro: 
+SelectMiniatureScreen|No message set!|¡No hay mensaje!
+SelectMiniatureScreen|Back|Atrás
+SelectMiniatureScreen|COMING SOON|PRÓXIMAMENTE
+SelectMiniatureScreen|BACK|ATRÁS
+SelectMiniatureScreen|PREVIOUS GROUP|GRUPO ANTERIOR
+SelectMiniatureScreen|Buy for |Comprar por 
+SelectMiniatureScreen| souls| almas
+SelectMiniatureScreen|Enter Code|Introducir Código
+SelectMiniatureScreen|This pack can be purchased on Steam.|Este paquete se puede comprar en Steam.
+SelectMiniatureScreen|Cancel|Cancelar
+SelectMiniatureScreen|\nThis pack can be purchased in Steam.|\nEste paquete se puede comprar en Steam.
+SelectMiniatureScreen|Unlock |Desbloquear 
+SelectMiniatureScreen|Take |¿Llevar a 
+SelectMiniatureScreen| into the mountain? (This will erase any current playthrough)| a la montaña? (Se borrará cualquier partida en curso)
+SelectMiniatureScreen|CONFIRM CHARACTER|CONFIRMAR PERSONAJE
+SettingsScreen|Enter Code|Introducir Código
+SettingsScreen|Unlock Souls|Desbloquear Almas
+SettingsScreen|Invalid Code!|¡Código no válido!
+SettingsScreen|You gained |Has ganado 
+SettingsScreen| souls!| almas
+SettingsScreen|Codes can only be used once!|¡Cada código solo se puede usar una vez!
+SettingsScreen|Only use this if Steam Cloud has ruined your save!|¡Usa esto solo si Steam Cloud ha estropeado tu partida guardada!
+SettingsScreen|CANCEL|CANCELAR
+SettingsScreen|LOAD FROM LOCAL|CARGAR PARTIDA LOCAL
+TextScene|Return to main menu|Volver al menú principal
+TextScene|GAME OVER|FIN DE LA PARTIDA
+TextScene|View\nMap|Ver\nMapa
+TextScene|Section #|Sección n.º 
+TextScene|Cashed in |Cambio de 
+TextScene| items for | objetos por 
+TextScene| gold| de oro
+TreasureChest|You don't have enough keys!|¡No tienes suficientes llaves!
+TreasureChest|Bugger|Vaya
+TreasureChest|You insert the keys into the chest. It opens, and you receive...\n|Metes las llaves en el cofre. Se abre, y recibes...\n
+TreasureChest|Alright!|¡Genial!
+Utils| and | y 
+Utils|, and | y 

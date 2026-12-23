@@ -1,0 +1,87 @@
+achievement gained|Vous avez obtenu un Succès ! <insert>
+achievement gained ok|Bien joué !
+adventure sheet health|ENDURANCE
+adventure sheet max health|ENDURANCE MAXIMALE
+adventure sheet title|Feuille d'Aventure
+already owned|(Déjà Débloqué)
+button confirm attack text|Attaquer
+button confirm move text|Déplacer
+click to continue|Cliquez pour continuer...
+tap to continue|Touchez pour continuer...
+combat draw|Match nul !
+combat lose|Vous avez été vaincu.
+combat win|Victoire !
+combat tute 01 dialog 01a|Pendant un Combat, vous pouvez vous Déplacer ou Attaquer en choisissant une case.
+combat tute 01 dialog 01b|Choisissez Déplacer pour avancer vers la Quintaine.
+combat tute 01 dialog 02a|Une fois votre action choisie, votre adversaire et vous jouez vos coups en même temps.
+combat tute 01 dialog 02b|Déplacez-vous sur le côté pour éviter l'attaque de la Quintaine.
+combat tute 01 dialog 03a|Il vaut parfois mieux attaquer là où l'ennemi va sans doute aller que là où il se trouve.
+combat tute 01 dialog 03b|Attaquez la case devant la Quintaine.
+combat tute 01 dialog 04a|Si un ennemi et vous essayez de vous attaquer en même temps, il y a Choc ! C'est alors celui qui a la plus grande HABILETÉ qui l'emporte, et le perdant subit des dégâts.
+combat tute 01 dialog 04b|Attaquez la Quintaine et provoquez un Choc !
+combat tute 01 dialog 05a|Vos ennemis se déplacent et attaquent selon des schémas assez prévisibles. Guettez le moment où ils tremblent : c'est qu'ils vont attaquer au prochain tour.
+combat tute 01 dialog 05b|Servez-vous de vos Déplacements et de vos Attaques pour vaincre la Quintaine !
+combat tute 02 dialog 01a|En plus des Attaques de base, votre héros dispose d'attaques spéciales. Ces attaques puissantes peuvent mettre plusieurs tours à se recharger : utilisez-les avec parcimonie.
+combat tute 02 dialog 01b|Battez ces deux Quintaines.
+coming soon popup message|De nouveaux aventuriers sont en route pour la Montagne de Feu !\n\nRestez à l'écoute !\n\nPlus de personnages !\nPlus d'histoires !\nPlus de contenu !
+credits|CRÉDITS
+death message|Fin de la Partie - Votre aventure s'arrête ici.
+default name|aventurier
+dropped random item|Vous avez lâché <insert>.
+dropped random none|Vous n'aviez rien à lâcher !
+ff combat attack|CONTINUER !
+ff combat continue|TOUR SUIVANT !
+ff combat do damage|Vous avez touché : <insert> !
+ff combat draw|Le combat a assez duré.
+ff combat escape|Fuir !
+ff combat intro|Vous devez combattre !
+ff combat lose|Vos ennemis ont eu raison de vous.
+ff combat luck|TENTEZ VOTRE CHANCE
+ff combat miss|Vous manquez tous les deux !
+ff combat win|Vous triomphez !
+ffcombat skill label|HABILETÉ
+ffcombat stamina label|ENDURANCE
+font sample|Voilà l'aspect de la police à l'écran.
+font size|Taille de Police
+font style|Style de Police
+free choice|Choix Libre
+free choice popup|Le Choix Libre débloque tous les liens de cette section.
+free read|Mode Lecture Libre
+gallery title|Galerie d'Images
+heal completed|Vous avez maintenant <insert> en ENDURANCE.
+inventory no healing|Vous n'avez rien à utiliser
+line spacing names|Minimal,Étroit,Normal,Large,Maximal
+page width names|Étroite,Normale,Large,Maximale
+loading|Chargement...
+luck roll fail|Il vous fallait <passValue> en CHANCE, et vous avez obtenu <skillValue>.\n\nHélas, la chance vous a abandonné.
+luck roll fail ok|TANT PIS.
+luck roll pass|Vous avez de la chance !\n\nIl vous fallait <passValue> en CHANCE, et vous avez obtenu <skillValue>.
+luck title|TENTEZ VOTRE CHANCE
+main menu|MENU PRINCIPAL
+main menu bugs|SIGNALER UN BUG
+main menu gallery|GALERIE D'ART
+miniatureDescription:HumanMage|Il a peut-être des pouvoirs de magicien, ou un truc du genre.
+miniatureDescription:HumanWarrior|Aventurier humain ordinaire. C'est avec lui que vous commencez.
+music|MUSIQUE
+restart popup|Nouvelle Partie effacera votre aventure en cours. Voulez-vous continuer ?
+restart no|EUH, NON.
+restart yes|OUI, MERCI !
+roll result|Il vous fallait <passValue> ou moins, et vous avez obtenu <rollValue>.
+settings header|PARAMÈTRES
+skill roll intro|Tentez votre habileté !
+sound effects|EFFETS SONORES
+switch to attack text|Passer à l'attaque
+switch to move text|Passer au déplacement
+tutorial action icons|Cliquez sur l'une des icônes d'action pour choisir de vous déplacer ou d'attaquer.
+tutorial attack icon|Survolez les cases pour voir un schéma d'attaque, et cliquez pour le choisir.
+tutorial attack icon gamepad|Choisissez une case d'attaque pour voir le schéma, et appuyez sur A ou RT pour attaquer.
+tutorial move icon|Choisissez une case voisine pour vous y déplacer.
+tutorial move icon gamepad|Choisissez une case voisine, et appuyez sur A ou RT pour vous déplacer.
+unlock complete|Vous avez débloqué le nouveau contenu !
+unlock fail|Un problème est survenu, et le contenu n'a pas pu être débloqué. Veuillez réessayer plus tard.
+update cancel|PAS MAINTENANT
+update loading new book|CHARGEMENT DU NOUVEAU LIVRE : 
+update popup|TÉLÉCHARGEMENT DE LA MISE À JOUR.\n\nVEUILLEZ PATIENTER.
+update progress|PROGRESSION DE LA MISE À JOUR
+update status|MISE À JOUR : %
+location display names|Entrance:Entrée de la montagne,Guard:Quartiers des Orques - poste de garde,Hallway1:Quartiers des Orques - dortoirs,Hallway2:Quartiers des Orques - dortoirs,Fork:Bifurcation de l'entrée de la montagne,Hounds:Chiens des Orques,Crawl Space:Un boyau obscur,Hallway2Junction:Quartiers des Orques - couloir,SingingHallway:Quartiers des Orques - couloir,PassageToTrainingHall:Salle d'entraînement des Orques,GoblinSingingRoom:Salle des Orques ivres,QuintainFight:Salle d'entraînement aux Quintaines,Armorer:Salle de l'Armurier Orque,Armory:Armurerie des Orques,SingingHallwayNorth:Quartiers des Orques - couloir,OrcChieftainRoom:Salle du Chef Orque,TIntersection:Quartiers des Orques - couloir nord,TIntersectionWest:Quartiers des Orques - couloir nord,TIntersectionCentral:Entrée des cachots des Orques,OutsideDiningRoom:Entrée du réfectoire des Orques,DiningRoom:Réfectoire des Orques,Kitchen:Cuisine des Orques,StoreRoom:Réfectoire des Orques,Dungeon:Cachots des Orques,TortureChamber:Salle de torture des Orques,WeaponStore:Cachots des Orques,Prisoner:Cachots des Orques,SlimeMonster:Cachots des Orques,OutsidePrisoner:Cachots des Orques,OrcPatrolJunction:Grotte près de l'entrée de la montagne,PassageToDoor:Porte près de l'entrée de la montagne,Pit:Fosse près de l'entrée de la montagne,PassageNorthToHole:Tunnel sous les Quartiers des Orques,PassageNorthDressed:Passage sous les Quartiers des Orques,OrcPatrolCleft:Grotte près de l'entrée de la montagne,Orc Patrol:Grotte près de l'entrée de la montagne

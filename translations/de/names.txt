@@ -1,0 +1,202 @@
+Alexandra of Blacksand|Alexandra von Blacksand
+Twenty Three|Dreiundzwanzig
+Orc Taskmaster|Orkaufseher
+Bloodwing|Blutschwinge
+Giant Rat|Riesenratte
+GiantRat|Riesenratte
+Dog-Sized Dragon|Hundegroßer Drache
+Slime Beast|Schleimbestie
+Skeleton Warrior|Skelettkrieger
+Hero|Heldenfigur
+Human Mage|Menschliche Magierin
+Group 2|Gruppe 2
+Group 1|Gruppe 1
+Goblin Scourge Monsters|Monster aus Goblin Scourge
+Adventurer's Pack|Abenteurer-Paket
+Legends|Legenden
+Allansian Heroes|Helden Allansias
+Wayward Wanderers|Eigensinnige Wanderer
+Intrepid Explorers|Furchtlose Entdecker
+Epic Adventurers|Epische Abenteurer
+Goblin Scourge Heroes|Helden aus Goblin Scourge
+The Goblin Gauntlet|Der Goblin-Spießrutenlauf
+Kickstarter Heroes|Kickstarter-Helden
+Quintain|Stechpuppe
+Drunk Orc|Betrunkener Ork
+Goblin Torturer|Goblin-Folterer
+Goblin Assistant|Goblingehilfe
+Rock Grub|Felsmade
+Snake|Schlange
+Arron Dgar|Arron Dgar
+Slime Zombie|Schleimzombie
+Orc Hound|Orkhund
+Orc Guard|Orkwache
+Orc Ranger|Orkwaldläufer
+Orc Armourer|Ork-Rüstungsschmied
+Orc Cook|Ork-Koch
+Orc Chieftain|Orkhäuptling
+Orc Servant|Orkdiener
+Giant Spider|Riesenspinne
+Spider|Spinne
+First Goblin|Erster Goblin
+Second Goblin|Zweiter Goblin
+Third Goblin|Dritter Goblin
+Bats|Fledermäuse
+Skeleton|Skelett
+Ghost Hands|Geisterhände
+Ghost Hand|Geisterhand
+Fire Salamander|Feuersalamander
+Winged Gremlin|Geflügelter Gremlin
+Stone Hand|Steinhand
+Giant|Riese
+Wolfhound|Wolfshund
+Skeleton Leader|Skelettanführer
+Skeleton Crew|Skelettmannschaft
+Goblin Ringleader|Goblin-Rädelsführer
+Goblin Lackey|Goblinlakai
+Giant Sandworm|Riesensandwurm
+Sandworm|Sandwurm
+Crocodile|Krokodil
+Iron Cyclops|Eisenzyklop
+Stone Golem|Steingolem
+Stone Statue|Steinstatue
+Ghoul|Ghul
+Zombie|Zombie
+Ghost|Geist
+Vampire|Vampir
+Mirror Demon?|Spiegeldämon?
+Flock of Bats|Fledermausschwarm
+Giant Bat|Riesenfledermaus
+Slimeworm|Schleimwurm
+Skeleton Guard|Skelettwache
+Wight|Grabwicht
+Cryptworm|Gruftwurm
+Hellhound|Höllenhund
+Guilt|Schuld
+Rage|Wut
+Sorrow|Trauer
+Minotaur|Minotaurus
+Goblin Shiftworker|Goblin-Schichtarbeiter
+Giant Rat Leader|Anführer der Riesenratten
+Grief-stricken Orc|Trauernder Ork
+Valuable Companion|Wertvoller Gefährte
+Slimeworm Experiment|Schleimwurm-Experiment
+Dragon|Drache
+Master of Earth|Meister der Erde
+Master of Water|Meisterin des Wassers
+Weakened Zagor|Geschwächter Zagor
+Giant Zagor!|Riesiger Zagor!
+Half-blind Zagor|Halb blinder Zagor
+Zagor's Left Glove|Zagors linker Handschuh
+Zagor's Right Glove|Zagors rechter Handschuh
+Goblin Chief|Goblinhäuptling
+Goblin Archer|Goblinschütze
+Small Dragon|Kleiner Drache
+Black Dragon|Schwarzer Drache
+Stone Guardian|Steinwächter
+StoneGuardian|Steinwächter
+Barbarian|Barbar
+Caveman|Höhlenmensch
+Spider #|Spinne #
+Orc Captain|Orkhauptmann
+Dwarf 1|Zwerg 1
+Dwarf 2|Zwerg 2
+Dwarf 3|Zwerg 3
+Dwarf 4|Zwerg 4
+"What's all that noise!" - the Orc Guard has woken up!|„Was soll der Krach!“ - die Orkwache ist aufgewacht!
+Another Orc rushes out and joins the fray!|Ein weiterer Ork stürzt herbei und mischt sich ein!
+The spiders keep swarming without end. It appears your adventure is at an end...|Immer neue Spinnen schwärmen herbei, ohne Ende. Anscheinend ist dein Abenteuer zu Ende...
+The sound of battle has alerted more Goblins!|Der Kampflärm hat weitere Goblins aufgeschreckt!
+More Goblins have swarmed to the fight!|Weitere Goblins schwärmen herbei!
+Goblins, Goblins, everywhere!|Goblins, Goblins, überall Goblins!
+The sound of battle has alerted a Goblin!|Der Kampflärm hat einen Goblin aufgeschreckt!
+You have the box - now try to escape without being seen!|Du hast die Kiste - versuch nun, ungesehen zu entkommen!
+The water seems deep, I'd better not lose my footing!|Das Wasser scheint tief zu sein, ich darf nicht ausrutschen!
+You think you may be able to escape through the door, but probably not without being attacked on the way out...|Vielleicht könntest du durch die Tür entkommen, aber wohl kaum, ohne auf dem Weg nach draußen angegriffen zu werden...
+It seems the Wight can only be damaged by silver weapons!|Anscheinend lässt sich der Grabwicht nur mit Silberwaffen verletzen!
+Rhino Charge|Nashornansturm
+Twin Slash|Zwillingshieb
+Attack|Angriff
+Slash Left|Hieb links
+Slash Right|Hieb rechts
+Quick Jab|Schneller Stich
+Piercing Strike|Durchbohrender Stoß
+Blade Storm|Klingensturm
+Twin Charge Strike|Doppelhieb im Ansturm
+Dodge Bolt|Ausweichbolzen
+Right Slash|Rechter Hieb
+Left Slash|Linker Hieb
+Poison Strike|Gifthieb
+Protected Strike|Geschützter Schlag
+Near Shot|Nahschuss
+Crippling Volley|Lähmende Salve
+Usrel's Rebuke|Usrels Tadel
+Hammer Smite|Hammerschlag
+Stunning Slash|Betäubender Hieb
+Killing Blow|Todesstoß
+Reckless Flurry|Rücksichtsloser Wirbel
+Twin Strike|Doppelschlag
+Exploding Rain|Explosiver Regen
+Arrow Volley|Pfeilsalve
+Protected Lunge|Geschützter Ausfall
+Rejuvenating Strike|Belebender Schlag
+Dual Strike|Zweifachschlag
+Thundering Smash|Donnernder Schlag
+Freezing Sweep|Eisiger Schwung
+Burning Bolt|Brennender Bolzen
+Crossbow Volley|Armbrustsalve
+Precise Twin Strike|Präziser Doppelschlag
+Invincible Blade|Unbesiegbare Klinge
+Hammer Whirl|Hammerwirbel
+Chain Wrap|Kettenfessel
+POUNCE!|SPRUNG!
+FRENZY!|RASEREI!
+Retreating Slash|Hieb im Rückzug
+Quick Volley|Schnelle Salve
+Dodge Shot|Ausweichschuss
+Knockback Strike|Rückstoß
+Protected Slash|Geschützter Hieb
+Dagger Storm|Dolchsturm
+Fireball|Feuerball
+Flame Aura|Flammenaura
+Flame Lance|Flammenlanze
+Blindside|Blinder Fleck
+Ethereal Feint|Ätherische Finte
+Reckless Charge|Rücksichtsloser Ansturm
+Stunning Sweep|Betäubender Schwung
+Rush|Vorstoß
+Retreat|Rückzug
+Side Slash|Seitenhieb
+Spear Thrust|Speerstoß
+Shield Bash|Schildstoß
+Sassy Retort|Freche Antwort
+Spread Slime|Schleim verteilen
+Sludge Tongue|Schlammzunge
+Whip Flurry|Peitschenwirbel
+Scimitar|Krummsäbel
+Strike Whip|Peitschenhieb
+Strike Whip Left|Peitschenhieb links
+Strike Whip Right|Peitschenhieb rechts
+Drink Blood|Blut trinken
+Summon Bats|Fledermäuse rufen
+Trance Stare|Hypnotischer Blick
+Lurch|Taumeln
+Axe Swing|Axtschwung
+Swipe Left|Prankenhieb links
+Bookmarked!|Mit Lesezeichen!
+Rewrite Enemy|Gegner umschreiben
+Soul Reaper|Seelenschnitter
+Move|Bewegen
+Rewrite Skill|Gewandtheit umschreiben
+TROLLTOOTH PASS|TROLLTOOTH-PASS
+FOREST OF YORE|WALD VON YORE
+DARKWOOD FOREST|WALD VON DARKWOOD
+MOONSTONE HILLS|MOONSTONE-HÜGEL
+ICEFINGER MOUNTAINS|ICEFINGER-BERGE
+SOUTHERN PLAINS|SÜDLICHE EBENEN
+WESTERN OCEAN|WESTLICHER OZEAN
+FIRETOP MOUNTAIN|FLAMMENDER BERG
+CRAGGEN HEIGHTS|CRAGGEN-HÖHEN
+FIRE ISLAND|FEUERINSEL
+PAGAN PLAINS|HEIDNISCHE EBENEN
+PORT BLACKSAND|PORT BLACKSAND

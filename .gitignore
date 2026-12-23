@@ -1,0 +1,10 @@
+# text and files from the original game: do not publish
+/original/
+/tools/original/
+/output/
+/tools/output/
+__pycache__/
+bin/
+obj/
+/translator/originals/
+/translator/temp/

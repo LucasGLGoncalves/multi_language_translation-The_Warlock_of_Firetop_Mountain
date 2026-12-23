@@ -1,0 +1,189 @@
+Use the Warlock-themed font|Hexenmeister-Schrift verwenden
+PASS|BESTANDEN
+Enter text...|Text eingeben...
+ART GALLERY|KUNSTGALERIE
+NEXT GROUP|NÄCHSTE GRUPPE
+Brightness|Helligkeit
+Pick up item|Gegenstand aufheben
+Restore previous purchases|Frühere Käufe wiederherstellen
+PREVIOUS GROUP|VORIGE GRUPPE
+LAST GROUP|LETZTE GRUPPE
+Xbox Controller\n|Xbox-Controller\n
+Financed with the assistance of Screen Australia's Games Enterprise Program|Finanziert mit Unterstützung des Games Enterprise Program von Screen Australia
+ENTER DLC CODE|DLC-CODE EINGEBEN
+Resurrection Stone|Auferstehungsstein
+RESUME GAME|SPIEL FORTSETZEN
+Medium|Mittel
+Clear Achievements|Erfolge löschen
+Font Style|Schriftart
+STORY|GESCHICHTE
+SKILL|GEWANDTHEIT
+Cancel|Abbrechen
+Game|Spiel
+You stand at a crossroads.\nPaths lead north and south.\nLonger longer longer|Du stehst an einer Kreuzung.\nWege führen nach Norden und Süden.\nLänger länger länger
+Reset to default|Zurücksetzen
+Screen Shake|Bildschirmbeben
+STAMINA|STÄRKE
+Use the dyslexic-friendly font|Legasthenie-Schrift verwenden
+BESTIARY|BESTIARIUM
+Section|Abschnitt
+Section:|Abschnitt:
+ATTRIBUTES|ATTRIBUTE
+New Expansion for Warlock!|Neue Erweiterung für Warlock!
+LOADING|LÄDT
+Done|Fertig
+Enter Code|Code eingeben
+Press |Drücke 
+ to begin| zum Beginnen
+RETURN TO MAIN MENU|ZURÜCK ZUM HAUPTMENÜ
+Purchasing... this may take a few moments!|Kauf läuft... das kann einen Augenblick dauern!
+NEW GAME|NEUES SPIEL
+Load from Local (Emergency!)|Lokal laden (Notfall!)
+Steam Controller|Steam Controller
+LEADERBOARD|BESTENLISTE
+Show Adventure Sheet|Abenteuerblatt zeigen
+GOLD|GOLD
+Rank|Rang
+New|Neu
+Pan map|Karte bewegen
+Back|Zurück
+START GAME|SPIEL STARTEN
+NEW|NEU
+NEW!|NEU!
+OPTIONS|OPTIONEN
+OFF|AUS
+Drag smoothing|Ziehen glätten
+Featuring new heroes, a new location and playable monsters!|Mit neuen Heldenfiguren, einem neuen Ort und spielbaren Monstern!
+LUCK|GLÜCK
+VIEW MAP|KARTE ZEIGEN
+GAUNTLET|SPIESSRUTENLAUF
+Add Bookmark|Lesezeichen setzen
+Graphics|Grafik
+Auto Combat|Automatischer Kampf
+CREDITS|MITWIRKENDE
+Music Volume|Musiklautstärke
+Directional light|Gerichtetes Licht
+Fight!|Kämpfen!
+Show hidden items|Verborgene Gegenstände zeigen
+SOULS|SEELEN
+Score|Punkte
+Scene lights|Szenenlichter
+CHOOSE YOUR MONSTER|WÄHLE DEIN MONSTER
+Inventory|Inventar
+Bookmarks|Lesezeichen
+The story so far...|Die Geschichte bisher...
+QUIT|BEENDEN
+The Warlock of Firetop Mountain features a dyslexic-friendly font, which some players may find assists with reading.|Der Hexenmeister vom Flammenden Berg bietet eine Schrift für Menschen mit Legasthenie, die manchen das Lesen erleichtern kann.
+ALEXANDRA OF BLACKSAND|ALEXANDRA VON BLACKSAND
+Disable saves|Speichern abschalten
+UNLOCKS & SCORES|FREISCHALTUNGEN & PUNKTE
+ACHIEVEMENTS|ERFOLGE
+Audio|Ton
+Ranked near me|Rang in meiner Nähe
+Unlock all choices|Alle Entscheidungen freischalten
+Gamepad Type|Gamepad-Typ
+Top-ranked|Bestplatzierte
+Font Size|Schriftgröße
+Character light|Figurenlicht
+View\nMap|Karte\nzeigen
+Buy DLC|DLC kaufen
+Main menu|Hauptmenü
+RETURN TO MENU|ZURÜCK ZUM MENÜ
+UI scale|Größe der Oberfläche
+Effects quality|Effektqualität
+BULLETIN|NEUIGKEITEN
+Themed|Thematisch
+Line Spacing|Zeilenabstand
+Resolution|Auflösung
+Roll!|Würfeln!
+Enter command...|Befehl eingeben...
+QUEST|AUFTRAG
+Sound Volume|Tonlautstärke
+FAIL|NICHT BESTANDEN
+MISCELLANEOUS|VERSCHIEDENES
+Fight|Kämpfen
+Fast forward\n|Vorspulen\n
+Page Width|Seitenbreite
+Fighting Fantasy is a trademark owned by Steve Jackson and Ian Livingstone, all rights reserved.\nThe Warlock of Firetop Mountain, copyright (c) Steve Jackson and Ian Livingstone, 1982.|Fighting Fantasy ist eine Marke von Steve Jackson und Ian Livingstone, alle Rechte vorbehalten.\nThe Warlock of Firetop Mountain, Copyright (c) Steve Jackson und Ian Livingstone, 1982.
+Attacks|Angriffe
+Settings|Einstellungen
+USE|BENUTZEN
+Hero|Heldenfigur
+Unable to load leaderboard|Bestenliste konnte nicht geladen werden
+Player|Spieler
+Hardware Cursor|Hardware-Mauszeiger
+CHARACTERS|FIGUREN
++1 Zagor's Key|+1 Schlüssel Zagors
+You are overcome by your enemies.|Deine Gegner haben dich überwältigt.
+ILLITERATE|KANN NICHT LESEN
+Move|Bewegen
+TURN|ZUG
+Confirm|Bestätigen
+Confirm\n|Bestätigen\n
+This attack may inflict the target with a burn.|Dieser Angriff kann das Ziel in Brand setzen.
+Click to continue|Zum Fortfahren klicken
+ORC GUARD|ORKWACHE
+YOU LOST 4 STAMINA|DU VERLIERST 4 STÄRKE
+CLASHING!|KLINGEN GEKREUZT!
+YOU GAINED 6 SOULS|DU GEWINNST 6 SEELEN
+CLASH\nWON!|DUELL\nGEWONNEN!
+CLASH\nLOST!|DUELL\nVERLOREN!
+DRAW!|PATT!
+TEST YOUR LUCK|PRÜFE DEIN GLÜCK
+SKILLS|FÄHIGKEITEN
+Charging Twin Strike|Doppelhieb im Ansturm
+VICTORY!|SIEG!
+FIGHT!|KÄMPFE!
+Game Over|Spiel vorbei
+STAMINA:|STÄRKE:
+SOULS:|SEELEN:
+Select move|Bewegung wählen
+Preview|Vorschau
+No actions|Keine Aktionen
+CONTINUE|WEITER
+Heavy Fireball|Schwerer Feuerball
+YOUR MOVE!|DEIN ZUG!
+Switch to attack|Zum Angriff wechseln
+BATTLE|KAMPF
+You won!|Du hast gewonnen!
+You stand at a crossroads.|Du stehst an einer Kreuzung.
+Results|Ergebnis
+Stat challenge|Werteprobe
+Rounds remaining|Verbleibende Runden
+entrance hall|Eingangshalle
+Time|Zeit
+Stunned|Betäubt
+GOAL|ZIEL
+Confirm luck test|Glücksprobe bestätigen
+Tap to continue...|Zum Fortfahren tippen...
+Stunning Charge|Betäubender Ansturm
+Delete|Löschen
+Modifier|Modifikator
+ACHIEVEMENT UNLOCKED!|ERFOLG FREIGESCHALTET!
+Strike (2)|Hieb (2)
+Confirm guard|Deckung bestätigen
+ESCAPE?|FLIEHEN?
+Immobilised|Bewegungsunfähig
+DARK MAGIC|DUNKLE MAGIE
+Location|Ort
+Blocked|Geblockt
+Miniature type|Art der Figur
+Monster|Monster
+Human\nAdventurer|Menschliche\nAbenteurer
+Character name|Name der Figur
+New action:\n<b>Guard|Neue Aktion:\n<b>Deckung
+CHOOSE YOUR CHARACTER|WÄHLE DEINE FIGUR
+FIGURINE SELECT|FIGURENAUSWAHL
+Description|Beschreibung
+Description:|Beschreibung:
+Coming Soon!|Demnächst!
+Buy Complete Pack|Komplettpaket kaufen
+HIGH\nSCORE|BEST-\nWERT
+Select|Auswählen
+(Find me!)|(Finde mich!)
+Buy Pack|Paket kaufen
+Buy|Kaufen
+Unlock choices|Entscheidungen freischalten
+Return to menu|Zurück zum Menü
+MISC|VERSCH.
+Murder two goblins in the Spider Tunnels before talking to them|Töte zwei Goblins in den Spinnentunneln, bevor du mit ihnen redest

@@ -1,0 +1,202 @@
+Alexandra of Blacksand|Alexandra de Blacksand
+Twenty Three|Vingt-Trois
+Orc Taskmaster|Contremaître Orque
+Bloodwing|Aile-de-Sang
+Giant Rat|Rat Géant
+GiantRat|Rat Géant
+Dog-Sized Dragon|Dragon de la Taille d'un Chien
+Slime Beast|Bête Visqueuse
+Skeleton Warrior|Guerrier Squelette
+Hero|Héros
+Human Mage|Mage Humain
+Group 2|Groupe 2
+Group 1|Groupe 1
+Goblin Scourge Monsters|Monstres du Goblin Scourge
+Adventurer's Pack|Pack des Aventuriers
+Legends|Légendes
+Allansian Heroes|Héros d'Allansia
+Wayward Wanderers|Vagabonds Égarés
+Intrepid Explorers|Explorateurs Intrépides
+Epic Adventurers|Aventuriers Épiques
+Goblin Scourge Heroes|Héros du Goblin Scourge
+The Goblin Gauntlet|Le Défi des Gobelins
+Kickstarter Heroes|Héros du Kickstarter
+Quintain|Quintaine
+Drunk Orc|Orque Ivre
+Goblin Torturer|Tortionnaire Gobelin
+Goblin Assistant|Assistant Gobelin
+Rock Grub|Ver des Roches
+Snake|Serpent
+Arron Dgar|Aaron D'Gar
+Slime Zombie|Zombie Visqueux
+Orc Hound|Chien des Orques
+Orc Guard|Garde Orque
+Orc Ranger|Éclaireur Orque
+Orc Armourer|Armurier Orque
+Orc Cook|Cuisinier Orque
+Orc Chieftain|Chef Orque
+Orc Servant|Serviteur Orque
+Giant Spider|Araignée Géante
+Spider|Araignée
+First Goblin|Premier Gobelin
+Second Goblin|Deuxième Gobelin
+Third Goblin|Troisième Gobelin
+Bats|Chauves-souris
+Skeleton|Squelette
+Ghost Hands|Mains Fantômes
+Ghost Hand|Main Fantôme
+Fire Salamander|Salamandre de Feu
+Winged Gremlin|Gremlin Ailé
+Stone Hand|Main de Pierre
+Giant|Géant
+Wolfhound|Chien-Loup
+Skeleton Leader|Chef Squelette
+Skeleton Crew|Équipe de Squelettes
+Goblin Ringleader|Meneur Gobelin
+Goblin Lackey|Larbin Gobelin
+Giant Sandworm|Ver des Sables Géant
+Sandworm|Ver des Sables
+Crocodile|Crocodile
+Iron Cyclops|Cyclope de Fer
+Stone Golem|Golem de Pierre
+Stone Statue|Statue de Pierre
+Ghoul|Goule
+Zombie|Zombie
+Ghost|Fantôme
+Vampire|Vampire
+Mirror Demon?|Démon du Miroir ?
+Flock of Bats|Nuée de Chauves-souris
+Giant Bat|Chauve-souris Géante
+Slimeworm|Ver Visqueux
+Skeleton Guard|Garde Squelette
+Wight|Spectre
+Cryptworm|Ver des Cryptes
+Hellhound|Chien de l'Enfer
+Guilt|Culpabilité
+Rage|Rage
+Sorrow|Chagrin
+Minotaur|Minotaure
+Goblin Shiftworker|Ouvrier Gobelin
+Giant Rat Leader|Chef des Rats Géants
+Grief-stricken Orc|Orque Endeuillé
+Valuable Companion|Compagnon Précieux
+Slimeworm Experiment|Ver Visqueux Expérimental
+Dragon|Dragon
+Master of Earth|Maître de la Terre
+Master of Water|Maîtresse de l'Eau
+Weakened Zagor|Zagor Affaibli
+Giant Zagor!|Zagor Géant !
+Half-blind Zagor|Zagor à Moitié Aveugle
+Zagor's Left Glove|Gant Gauche de Zagor
+Zagor's Right Glove|Gant Droit de Zagor
+Goblin Chief|Chef Gobelin
+Goblin Archer|Archer Gobelin
+Small Dragon|Petit Dragon
+Black Dragon|Dragon Noir
+Stone Guardian|Gardien de Pierre
+StoneGuardian|Gardien de Pierre
+Barbarian|Barbare
+Caveman|Homme des Cavernes
+Spider #|Araignée #
+Orc Captain|Capitaine Orque
+Dwarf 1|Nain 1
+Dwarf 2|Nain 2
+Dwarf 3|Nain 3
+Dwarf 4|Nain 4
+"What's all that noise!" - the Orc Guard has woken up!|« C'est quoi, tout c'boucan ?! » - le Garde Orque s'est réveillé !
+Another Orc rushes out and joins the fray!|Un autre Orque accourt et se jette dans la mêlée !
+The spiders keep swarming without end. It appears your adventure is at an end...|Les araignées arrivent sans fin. On dirait que votre aventure s'achève...
+The sound of battle has alerted more Goblins!|Le bruit du combat a alerté d'autres Gobelins !
+More Goblins have swarmed to the fight!|D'autres Gobelins se jettent dans le combat !
+Goblins, Goblins, everywhere!|Des Gobelins, des Gobelins partout !
+The sound of battle has alerted a Goblin!|Le bruit du combat a alerté un Gobelin !
+You have the box - now try to escape without being seen!|Vous avez la boîte - essayez maintenant de fuir sans être vu !
+The water seems deep, I'd better not lose my footing!|L'eau a l'air profonde, mieux vaut ne pas perdre pied !
+You think you may be able to escape through the door, but probably not without being attacked on the way out...|Vous pourriez peut-être fuir par la porte, mais sans doute pas sans être attaqué en sortant...
+It seems the Wight can only be damaged by silver weapons!|On dirait que seules les armes d'argent peuvent blesser le Spectre !
+Rhino Charge|Charge du Rhino
+Twin Slash|Double Entaille
+Attack|Attaque
+Slash Left|Entaille Gauche
+Slash Right|Entaille Droite
+Quick Jab|Estoc Rapide
+Piercing Strike|Coup Perforant
+Blade Storm|Tempête de Lames
+Twin Charge Strike|Double Charge
+Dodge Bolt|Tir Esquivé
+Right Slash|Entaille Droite
+Left Slash|Entaille Gauche
+Poison Strike|Coup Empoisonné
+Protected Strike|Frappe Protégée
+Near Shot|Tir Rapproché
+Crippling Volley|Volée Paralysante
+Usrel's Rebuke|Réprimande d'Usrel
+Hammer Smite|Balayage au Marteau
+Stunning Slash|Entaille Étourdissante
+Killing Blow|Coup Mortel
+Reckless Flurry|Rafale Téméraire
+Twin Strike|Double Frappe
+Exploding Rain|Pluie Explosive
+Arrow Volley|Volée de Flèches
+Protected Lunge|Bouclier de Libra
+Rejuvenating Strike|Récompense de la Justice
+Dual Strike|Double Frappe
+Thundering Smash|Fracas de Tempête
+Freezing Sweep|Balayage de Glace
+Burning Bolt|Carreau Ardent
+Crossbow Volley|Salve d'Arbalète
+Precise Twin Strike|Double Coup Éclair
+Invincible Blade|Lame Invincible
+Hammer Whirl|Mort Tournoyante
+Chain Wrap|Traction à la Chaîne
+POUNCE!|BOND !
+FRENZY!|FRÉNÉSIE !
+Retreating Slash|Entaille et Recul
+Quick Volley|Volée Rapide
+Dodge Shot|Tir et Esquive
+Knockback Strike|Coup Repoussant
+Protected Slash|Entaille à Couvert
+Dagger Storm|Tempête de Dagues
+Fireball|Boule de Feu
+Flame Aura|Aura de Flammes
+Flame Lance|Lance de Flammes
+Blindside|Angle Mort
+Ethereal Feint|Feinte Éthérée
+Reckless Charge|Charge Téméraire
+Stunning Sweep|Balayage Étourdissant
+Rush|Ruée
+Retreat|Retraite
+Side Slash|Entaille Latérale
+Spear Thrust|Coup de Lance
+Shield Bash|Coup de Bouclier
+Sassy Retort|Réplique Cinglante
+Spread Slime|Étaler la Bave
+Sludge Tongue|Langue de Vase
+Whip Flurry|Rafale à Neuf Queues
+Scimitar|Cimeterre
+Strike Whip|Coup de Fouet
+Strike Whip Left|Coup de Fouet à Gauche
+Strike Whip Right|Coup de Fouet à Droite
+Drink Blood|Boire le Sang
+Summon Bats|Invoquer les Chauves-souris
+Trance Stare|Regard Hypnotique
+Lurch|Embardée
+Axe Swing|Coup de Hache
+Swipe Left|Revers Gauche
+Bookmarked!|Fouet Marque-page
+Rewrite Enemy|Réécrire l'Ennemi
+Soul Reaper|Faucheuse d'Âmes
+Move|Déplacer
+Rewrite Skill|Réécriture d'Habileté
+TROLLTOOTH PASS|COL DE TROLLTOOTH
+FOREST OF YORE|FORÊT DE YORE
+DARKWOOD FOREST|FORÊT DE DARKWOOD
+MOONSTONE HILLS|COLLINES MOONSTONE
+ICEFINGER MOUNTAINS|MONTAGNES ICEFINGER
+SOUTHERN PLAINS|PLAINES DU SUD
+WESTERN OCEAN|OCÉAN OCCIDENTAL
+FIRETOP MOUNTAIN|MONTAGNE DE FEU
+CRAGGEN HEIGHTS|HAUTEURS DE CRAGGEN
+FIRE ISLAND|ÎLE DE FEU
+PAGAN PLAINS|PLAINES PAÏENNES
+PORT BLACKSAND|PORT BLACKSAND

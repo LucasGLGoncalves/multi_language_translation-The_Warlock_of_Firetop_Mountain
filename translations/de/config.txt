@@ -1,0 +1,87 @@
+achievement gained|Erfolg freigeschaltet! <insert>
+achievement gained ok|Gut gemacht!
+adventure sheet health|STÄRKE
+adventure sheet max health|MAXIMALE STÄRKE
+adventure sheet title|Abenteuerblatt
+already owned|(Schon freigeschaltet)
+button confirm attack text|Angriff
+button confirm move text|Bewegen
+click to continue|Zum Fortfahren klicken...
+tap to continue|Zum Fortfahren tippen...
+combat draw|Der Kampf endet unentschieden!
+combat lose|Du wurdest besiegt.
+combat win|Du hast gesiegt!
+combat tute 01 dialog 01a|Im Kampf kannst du dich bewegen oder angreifen, indem du ein Feld wählst.
+combat tute 01 dialog 01b|Wähle „Bewegen“, um auf die Stechpuppe zuzugehen.
+combat tute 01 dialog 02a|Nachdem du deine Aktion gewählt hast, führen du und dein Gegner eure Züge gleichzeitig aus.
+combat tute 01 dialog 02b|Bewege dich zur Seite, um dem Angriff der Stechpuppe auszuweichen.
+combat tute 01 dialog 03a|Manchmal ist es besser, dort anzugreifen, wohin sich der Gegner wahrscheinlich bewegt, statt dort, wo er gerade steht.
+combat tute 01 dialog 03b|Greife das Feld vor der Stechpuppe an.
+combat tute 01 dialog 04a|Wenn ein Gegner und du euch gleichzeitig angreift, kreuzt ihr die Klingen! Dann entscheidet, wer die größere GEWANDTHEIT hat, und wer verliert, erleidet Schaden.
+combat tute 01 dialog 04b|Greife die Stechpuppe an und kreuze die Klingen!
+combat tute 01 dialog 05a|Deine Gegner bewegen sich und greifen nach halbwegs vorhersehbaren Mustern an. Achte darauf, wann sie zittern: Dann greifen sie in der nächsten Runde an.
+combat tute 01 dialog 05b|Besiege die Stechpuppe mit Bewegung und Angriffen!
+combat tute 02 dialog 01a|Neben den einfachen Angriffen beherrscht deine Heldenfigur auch Spezialangriffe. Diese mächtigen Angriffe brauchen mehrere Züge zum Aufladen, also setze sie sparsam ein.
+combat tute 02 dialog 01b|Besiege diese beiden Stechpuppen.
+coming soon popup message|Neue Abenteurer sind auf dem Weg zum Flammenden Berg!\n\nHier erfährst du bald mehr!\n\nMehr Figuren!\nMehr Geschichten!\nMehr Inhalte!
+credits|MITWIRKENDE
+death message|Spiel vorbei - Dein Abenteuer endet hier.
+default name|Abenteurer
+dropped random item|Du hast verloren: <insert>.
+dropped random none|Du hattest nichts zu verlieren!
+ff combat attack|WEITERKÄMPFEN!
+ff combat continue|NÄCHSTE RUNDE!
+ff combat do damage|Du triffst! Gegner: <insert>
+ff combat draw|Der Kampf hat lange genug gedauert.
+ff combat escape|Weglaufen!
+ff combat intro|Du musst kämpfen!
+ff combat lose|Deine Gegner haben dich überwältigt.
+ff combat luck|PRÜFE DEIN GLÜCK
+ff combat miss|Ihr verfehlt euch beide!
+ff combat win|Du hast triumphiert!
+ffcombat skill label|GEWANDTHEIT
+ffcombat stamina label|STÄRKE
+font sample|So wird die Schrift auf dem Bildschirm aussehen.
+font size|Schriftgröße
+font style|Schriftart
+free choice|Freie Wahl
+free choice popup|Die Freie Wahl schaltet alle Verweise in diesem Abschnitt frei.
+free read|Freier Lesemodus
+gallery title|Bildergalerie
+heal completed|Du hast nun <insert> STÄRKE.
+inventory no healing|Du hast nichts, was du benutzen kannst
+line spacing names|Sehr eng,Eng,Normal,Weit,Sehr weit
+page width names|Schmal,Normal,Breit,Sehr breit
+loading|Lädt...
+luck roll fail|Du hast ein GLÜCK von <passValue> gebraucht und <skillValue> gewürfelt.\n\nLeider hat dich dein Glück verlassen.
+luck roll fail ok|NA JA.
+luck roll pass|Du hast Glück!\n\nDu hast ein GLÜCK von <passValue> gebraucht und <skillValue> gewürfelt.
+luck title|PRÜFE DEIN GLÜCK
+main menu|HAUPTMENÜ
+main menu bugs|FEHLER MELDEN
+main menu gallery|KUNSTGALERIE
+miniatureDescription:HumanMage|Vielleicht hat dieser Kerl ein paar Zauberkräfte oder so etwas.
+miniatureDescription:HumanWarrior|Ganz gewöhnlicher menschlicher Abenteurer. Mit dem fängst du an.
+music|MUSIK
+restart popup|Wenn du „Neues Spiel“ wählst, wird dein bisheriges Abenteuer gelöscht. Willst du fortfahren?
+restart no|MOMENT, NEIN.
+restart yes|JA, BITTE!
+roll result|Du hast <passValue> oder weniger gebraucht und <rollValue> gewürfelt.
+settings header|EINSTELLUNGEN
+skill roll intro|Prüfe deine Gewandtheit!
+sound effects|SOUNDEFFEKTE
+switch to attack text|Zum Angriff wechseln
+switch to move text|Zur Bewegung wechseln
+tutorial action icons|Klicke auf eines der Aktionssymbole, um zwischen Bewegung und Angriff zu wählen.
+tutorial attack icon|Fahre mit der Maus über die Felder, um ein Angriffsmuster zu sehen, und klicke, um eines zu wählen.
+tutorial attack icon gamepad|Wähle ein Angriffsfeld, um das Angriffsmuster zu sehen, und drücke A oder RT, um anzugreifen.
+tutorial move icon|Wähle ein benachbartes Feld, um dich dorthin zu bewegen.
+tutorial move icon gamepad|Wähle ein benachbartes Feld und drücke A oder RT, um dich zu bewegen.
+unlock complete|Du hast die neuen Inhalte erfolgreich freigeschaltet!
+unlock fail|Es gab ein Problem, und die Inhalte konnten nicht freigeschaltet werden. Bitte versuche es später noch einmal.
+update cancel|NICHT JETZT
+update loading new book|NEUE BUCHDATEI WIRD GELADEN: 
+update popup|INHALTE WERDEN HERUNTERGELADEN.\n\nBITTE WARTEN.
+update progress|FORTSCHRITT
+update status|AKTUALISIERUNG: %
+location display names|Entrance:Bergeingang,Guard:Orkkaserne - Wachposten,Hallway1:Orkkaserne - Schlafräume,Hallway2:Orkkaserne - Schlafräume,Fork:Gabelung am Bergeingang,Hounds:Orkhunde,Crawl Space:Ein dunkler Kriechgang,Hallway2Junction:Orkkaserne - Gang,SingingHallway:Orkkaserne - Gang,PassageToTrainingHall:Übungshalle der Orks,GoblinSingingRoom:Raum der betrunkenen Orks,QuintainFight:Raum der Stechpuppen,Armorer:Raum des Rüstungsschmieds,Armory:Rüstkammer der Orks,SingingHallwayNorth:Orkkaserne - Gang,OrcChieftainRoom:Raum des Orkhäuptlings,TIntersection:Orkkaserne - nördlicher Gang,TIntersectionWest:Orkkaserne - nördlicher Gang,TIntersectionCentral:Eingang zum Orkkerker,OutsideDiningRoom:Eingang zum Speisesaal der Orks,DiningRoom:Speisesaal der Orks,Kitchen:Küche der Orks,StoreRoom:Speisesaal der Orks,Dungeon:Orkkerker,TortureChamber:Folterkammer der Orks,WeaponStore:Orkkerker,Prisoner:Orkkerker,SlimeMonster:Orkkerker,OutsidePrisoner:Orkkerker,OrcPatrolJunction:Höhle nahe dem Bergeingang,PassageToDoor:Tür nahe dem Bergeingang,Pit:Grube nahe dem Bergeingang,PassageNorthToHole:Tunnel unter der Orkkaserne,PassageNorthDressed:Gang unter der Orkkaserne,OrcPatrolCleft:Höhle nahe dem Bergeingang,Orc Patrol:Höhle nahe dem Bergeingang

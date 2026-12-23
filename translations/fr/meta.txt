@@ -1,0 +1,637 @@
+0.name|Vitalité
+1.name|Forme
+2.name|Défense
+3.name|Attaque
+4.name|5e ORQUE
+5.name|SQUELETTE B
+6.name|ZOMBIE à la pioche
+7.name|3e RAT
+8.name|2e ORQUE
+9.name|SQUELETTE
+10.name|2e GOBELIN
+11.name|MINOTAURE
+12.name|1er GOBELIN
+13.name|2e RAT
+14.name|OGRE
+15.name|1er ORQUE
+16.name|VER DES SABLES GÉANT
+17.name|1re Paire
+18.name|4e ORQUE
+19.name|3e NAIN
+20.name|4e NAIN
+21.name|MAIN
+22.name|SPECTRE
+23.name|PIRANHAS
+24.name|SQUELETTE A
+25.name|SERPENT
+26.name|SERVITEUR
+27.name|1er NAIN
+28.name|GÉANT
+29.name|CROCODILE
+30.name|ZOMBIE à la hache
+31.name|SORCIER
+32.name|LOUP-GAROU
+33.name|1er RAT
+34.name|SQUELETTE B
+35.name|CHAUVES-SOURIS GÉANTES
+36.name|RAT-GAROU
+37.name|ARAIGNÉE GÉANTE
+38.name|2e Paire
+39.name|2e NAIN
+40.name|ZOMBIE
+41.name|ZOMBIE à la faux
+42.name|2e HOMME DES CAVERNES
+43.name|CHIEN
+44.name|TROLL
+45.name|VAMPIRE
+46.name|CYCLOPE DE FER
+47.name|3e ORQUE
+48.name|GREMLIN AILÉ
+49.name|SQUELETTE C
+50.name|VER DES ROCHES
+59.name|Gemmes
+62.name|1er HOMME DES CAVERNES
+63.name|GOULE
+68.name|ORQUE
+77.name|Talisman en Os
+85.name|Ciseau à Lame d'Argent
+86.name|Crucifix d'Argent
+87.name|Bâton en Y
+88.name|Gant
+89.name|Livre de Sorts
+90.name|Armure de Cuir
+91.name|Corde
+92.name|Potion de Fortune
+93.name|Potion d'Habileté
+94.name|Potion de Force
+95.name|Dague
+96.name|Bouclier de Bois
+97.name|Bouclier au Croissant
+98.name|Bouclier de Bronze
+99.name|Clé de la Réserve de Potions
+100.name|Pierre Runique
+103.name|Œil du Cyclope
+108.name|Potion de Protection contre le Feu
+110.name|Fromage
+112.name|Viande d'Oryctérope Géant
+113.name|Orbe de Niveau 2
+114.name|Orbe de Niveau 3
+116.name|Malédiction de Sang
+117.name|Boucles d'Oreilles
+118.name|BARBARE
+122.name|Gemme de Feu
+126.name|Fiole de Feu
+127.name|Fiole d'Eau
+128.name|Fiole d'Air
+129.name|Fiole de Terre
+145.name|Clé de l'Abri à Bateaux
+146.name|DRAGON
+147.name|Livre
+154.name|Guerrier Humain
+154.description|Le combattant de base, celui qui tape.
+174.name|Icône de Verlang
+180.name|Médaillon
+181.name|Bombe Soporifique
+182.name|Amulette d'Ashra
+210.name|Manivelle de Treuil
+212.name|Hache
+216.name|Arc d'Argent
+216.desc|Un arc et une flèche d'argent
+217.name|Lance
+217.desc|Une arme ordinaire.
+238.name|Crâne (1 point)
+239.name|Crâne (2 points)
+240.name|Crâne (3 points)
+241.name|Crâne (4 points)
+242.name|Crâne (5 points)
+243.name|Crâne (6 points)
+244.name|Le Parchemin 400
+245.name|Arbalète
+245.desc|Une arbalète.
+246.name|Masse
+246.desc|Une masse.
+247.name|Arc Long
+247.desc|Un arc long.
+248.name|Grand Marteau
+248.desc|Un grand marteau.
+249.name|Hache
+249.desc|Une hache.
+250.name|Hache en Os
+250.desc|Une hache en os.
+251.name|Grande Hache
+251.desc|Une grande hache.
+252.name|Épée
+252.desc|Une épée ordinaire.
+253.name|Dague
+253.desc|Une dague.
+254.name|Petit Arc
+254.desc|Un petit arc.
+255.name|Arc
+255.desc|Un arc.
+256.name|Habileté
+256.negativeHeader|MALADROIT !
+256.positiveHeader|HABILE !
+257.name|Chance
+257.negativeHeader|MALCHANCE !
+257.positiveHeader|QUELLE CHANCE !
+258.name|Pièces d'Or
+258.negativeHeader|PAUVRE !
+258.positiveHeader|RICHE !
+261.name|Nain
+261.description|Les Nains sont plus amicaux, et vous savez lire les runes.
+262.name|Créature Maléfique
+262.description|La magie a des effets différents sur vous.
+263.name|Œil Perçant
+263.description|Remarquez ce que les autres ne verraient pas.
+264.name|Chanceux
+264.description|La fortune vous sourit souvent.
+265.name|Orque
+265.description|Les Orques sont en général moins cruels avec les leurs.
+266.name|Grande Taille
+266.description|Certains endroits étroits peuvent être inaccessibles.
+267.name|Juste
+267.description|Que le mal prenne garde aux forces du bien !
+270.name|Tir Esquivé
+270.description|Dekion tire effrontément un carreau d'arbalète, puis plonge sur le côté pour s'abriter.
+271.name|Carreau Ardent
+271.description|La Lumière peut guérir, la Lumière peut protéger, mais surtout la Lumière peut BRÛLER ! (les cibles touchées subissent +1 dégât pendant les 3 prochains tours).
+272.name|Salve d'Arbalète
+272.description|Ellion tire en rafale un arc de carreaux d'arbalète.
+273.name|Pluie Explosive
+273.description|Gilfane emplit le ciel d'une grêle dévastatrice de flèches explosives (les cibles touchées sont repoussées d'une case, si possible).
+274.name|Volée de Flèches
+274.description|Une volée de flèches à longue portée.
+275.name|Coup Repoussant
+275.description|La maîtrise de la lance de Jakarra est réputée tenir ses ennemis à distance (les cibles touchées sont repoussées d'une case).
+276.name|Réprimande d'Usrel
+276.description|Invoquant la Déesse de la Paix, Landov dégage une aura sacrée qui sape la force de ceux qui lui font face (les cibles touchées infligent -1 dégât pendant les 3 prochains tours).
+277.name|Balayage au Marteau
+277.description|Landov balance son grand marteau en un large arc pour terrasser tout ce qui est impie et maléfique.
+278.name|Traction à la Chaîne
+278.description|Malleus enroule la chaîne de son arme autour de ses ennemis et les tire vers leur défaite finale (les cibles touchées sont tirées d'une case en avant).
+279.name|Entaille Étourdissante
+279.description|Wanushu sait qu'étourdir sa proie permet au chasseur d'en finir ou de battre vite en retraite (la cible touchée ne peut pas attaquer au prochain tour).
+280.name|Coup Mortel
+280.description|Une attaque brutale et efficace, faite pour abattre les proies, petites et grandes.
+281.name|Boulet et Chaîne
+281.desc|Un boulet et sa chaîne.
+282.name|Traquez le geôlier gobelin qui vous a volé un précieux médaillon.
+283.name|Cherchez un ancien livre de démonologie, aperçu pour la dernière fois dans les Salles Naines.
+284.name|Cherchez l'Icône de Verlang, une statuette naine cachée, dit-on, sous une table où repose un heaume maudit.
+285.name|Trouvez le marteau de guerre du roi nain, dans l'espoir qu'il vous aide dans votre quête sacrée.
+286.name|Reprenez l'épée volée de votre famille à l'Orque Grishak G'Aarak.
+287.name|Traquez Grithanix, le dragon de Zagor, et tuez-le pour votre rite de passage.
+288.name|Plongez au cœur de la Montagne de Feu et mettez fin une fois pour toutes au règne de Zagor !
+289.name|Récupérez l'épée enchantée de Gurgen, que le courant a portée sur la rive de la Montagne de Feu.
+290.name|Affrontez Robin d'Orman, le Maître de la Terre, et découvrez comment guérir la Forêt de Darkwood.
+291.name|Cherchez dans la Montagne de Feu tout signe de résistance naine pour mener l'assaut contre Zagor.
+292.name|Retrouvez l'arc d'argent enchanté et servez-vous-en pour achever le monstrueux Spectre.
+293.name|Reprenez le bâton Seedbringer au cercle de mages élémentaires de la Montagne de Feu.
+294.name|Bougie Bleue
+306.name|Carte de la Forêt de Darkwood
+314.name|Orbe de Niveau 1
+315.name|Cristal (Gobelin)
+316.name|Cristal (Minotaure)
+321.name|Mage Humaine
+321.description|A des pouvoirs magiques, une robe et tout le reste.
+326.name|Anneau Magique (Maîtresse de l'Air)
+342.name|Un Travail de Porc
+342.description|Ouah, vous avez porté la Viande d'Oryctérope Géant JUSQUE-LÀ ?
+343.name|Belle Vue
+343.description|Admirez une vue pittoresque d'Allansia
+344.name|Mort au Bouffon
+344.description|Ça valait le coup, l'ami, ça valait le coup
+345.name|L'Élite de Zagor
+345.description|Quittez les Quartiers des Orques déguisé
+371.name|CHEF ORQUE
+375.name|Tir et Esquive
+375.description|Jakarra passe à l'arc et décoche un unique tir mortel avant de s'écarter.
+376.name|Attaque de Face
+376.description|Un seul coup, droit devant.
+377.name|Attaque de Face Forte
+377.description|Un seul coup puissant, droit devant.
+378.name|Attaque Gauche Forte
+378.description|Un seul coup puissant à gauche.
+380.name|Déguisement d'Orque
+384.name|Fiole de Sédatif
+389.name|Sac à Dos
+390.name|Lanterne
+391.name|Pièces d'Argent
+394.name|Endurance
+394.negativeHeader|BLESSÉ !
+394.positiveHeader|REVIGORÉ !
+395.name|Âme
+395.negativeHeader|SANS ÂME !
+395.positiveHeader|ÂME !
+396.name|Dextérité
+396.description|Grande vitesse, agilité et précision.
+405.name|Amulette du Taureau
+406.name|Sort du Feu du Dragon
+413.name|Volée Paralysante
+413.description|Une volée de flèches qui cloue l'ennemi au sol.
+414.name|Tir Rapproché
+414.description|Un tir mortel à courte portée.
+415.name|Attaque Gauche
+415.description|Un seul coup à gauche.
+417.name|Joyau Étincelant
+419.name|Clé de Zagor
+430.name|Effrayant
+430.description|Une apparence terrifiante peut faire peur aux autres.
+437.name|Lame Invincible
+437.description|Une technique affinée pendant des années par Lin Wen Wu, qui le rend presque imbattable en duel (cette attaque gagne automatiquement TOUT Choc).
+439.name|Attaque Droite
+439.description|Un seul coup à droite.
+440.name|Attaque Droite Faible
+440.description|Un seul coup faible à droite.
+441.name|Attaque Droite Forte
+441.description|Un seul coup puissant à droite.
+443.name|Pieu de Bois
+444.name|Maillet de Bois
+445.name|Maillet et Pieu
+447.name|Livre du Maître de la Terre
+453.name|Sauteur de Labyrinthe
+455.description|Description de Grishak.
+476.name|Ne Sait Pas Lire
+476.description|La lecture n'est pas votre fort.
+480.name|Arme d'Argent
+482.name|Bouteille de Liquide Inconnu
+483.name|Épée Enchantée
+483.desc|Une épée enchantée.
+484.name|Clochette d'Argent
+486.name|Marteau de Guerre
+486.desc|Un marteau de guerre.
+491.name|Bouclier de Libra
+491.description|Sous la protection de la Déesse Libra, Lynette rend une justice brutale à son ennemi (Lynette ne peut pas subir de dégâts pendant cette attaque).
+492.name|Récompense de la Justice
+492.description|En frappant les méchants et les coupables, Lynette s'emplit de force (Lynette récupère 1 point d'Endurance quand cette attaque touche).
+493.name|Double Coup Éclair
+493.description|L'épée de Lin Wen Wu frappe comme si elle était à deux endroits à la fois (cette attaque touche avant que les cibles puissent bouger).
+499.name|Bras de Squelette
+518.description|Lunika est une exploratrice passionnée, surtout des villes animées qu'elle prenait autrefois pour de simples légendes. Chaque nouvelle personne, chaque nouveau lieu ou objet est questionné, exploré ou examiné à fond, avant qu'elle ne coure vers la prochaine découverte. Son enthousiasme sans fin peut fatiguer ses compagnons d'aventure, pour qui la civilisation n'a rien d'extraordinaire. \n\nElle garde en général un souvenir de chaque endroit qu'elle visite, dans son sac ou accroché à son armure.
+520.name|Conseil d'un Villageois
+520.m0|Attention ! Le Labyrinthe de Zagor n'est plus ce qu'il était.
+520.m1|Les succès vous rapporteront des Âmes supplémentaires.
+520.m2|Il paraît qu'une femme vêtue de noir vend des objets puissants dans la montagne.
+520.m3|De nouveaux héros arriveront à Anvil dans les prochains mois. Guettez-les !
+520.m4|Le Mode Lecture Libre est idéal si vous voulez tricher !
+521.name|Conseil d'un Villageois
+521.m0|Certains aventuriers emportent une corde, d'autres préfèrent s'en passer.
+521.m1|Économisez vos provisions, et pensez à en refaire quand vous trouvez à manger.
+521.m2|En plus des attaques de base, votre héros dispose de plusieurs attaques spéciales !
+521.m3|Regardez toujours votre boussole aux croisements si, comme moi, vous confondez l'est et l'ouest !
+521.m4|Il paraît que certains aventuriers aiment soudoyer les adversaires coriaces.
+522.name|Conseil d'un Villageois
+522.m0|Les clés de Zagor ne sont pas toujours au même endroit ! Elles se déplacent dans la montagne.
+522.m1|Certaines parties de la montagne ne sont accessibles qu'à certains héros.
+522.m2|Pendant un Choc, si vous êtes assez rapide, vous pouvez relancer les dés quand les chiffres s'annoncent mal.
+522.m3|De nouveaux héros arriveront à Anvil dans les prochains mois. Guettez-les !
+522.m4|Chaque héros a deux attributs qui changent le cours de l'aventure.
+523.name|Conseil d'un Villageois
+523.m0|Un mystérieux Bouffon demande après la Vierge au Bouclier de Libra.
+523.m1|Les Pierres de Résurrection, avec les bancs de repos, servent de points de sauvegarde limités.
+523.m2|Si vous êtes atteint de lycanthropie, vous pouvez vous transformer en plein combat !
+523.m3|Quand un héros pense tout haut, il essaie peut-être de vous donner un indice pour vous aider à choisir.
+523.m4|Vous pouvez colorier et décolorier les illustrations en cliquant dessus.
+524.name|Conseil d'un Villageois
+524.m0|Manger ou boire quelque chose d'inhabituel peut avoir de bons effets comme de mauvais.
+524.m1|Quand vous vous reposez, vous vous sentirez bien mieux si vous mangez aussi un morceau.
+524.m2|Dans un Choc avec un ennemi, c'est celui qui a la plus grande HABILETÉ qui l'emporte.
+524.m3|Il paraît qu'une tribu d'Orques garde le légendaire Aaron D'Gar enchaîné, quelque part dans la montagne.
+524.m4|Vous pouvez faire défiler la carte de la montagne en cliquant en dehors des pages du livre.
+525.name|Conseil d'un Villageois
+525.m0|Les ennemis ont des schémas d'attaque variés. Apprenez-les, puis profitez-en !
+525.m1|Les Pierres de Résurrection, avec les bancs de repos, servent de points de sauvegarde limités.
+525.m2|Il paraît qu'on peut échanger des Âmes dans la montagne mais, d'abord, il faut la trouver, elle !
+525.m3|Quand un héros pense tout haut, il essaie peut-être de vous donner un indice pour vous aider à choisir.
+525.m4|Vous pouvez colorier et décolorier les illustrations en cliquant dessus.
+526.name|Conseil de Lin Wen-Tsai
+526.m0|Mon frère me vengera et reprendra l'épée de notre famille !
+526.m1|On dit que Grishak, celui qui m'a pris le bras, est impossible à tuer. Je n'en crois rien !
+526.m2|Les ennemis ont des schémas d'attaque variés. Apprenez-les, puis profitez-en !
+526.m3|Oriana me paie bien pour former les nouveaux aventuriers. C'est une bonne vie pour moi.
+526.m4|Rappelez-vous que les attaques spéciales peuvent mettre plusieurs tours à se recharger : utilisez-les avec parcimonie.
+527.name|Conseil d'un Villageois
+527.m0|Au combat, essayez toujours de prévoir où votre ennemi va se déplacer.
+527.m1|Servez-vous de la carte de la montagne en la faisant défiler.
+527.m2|Il paraît qu'une tribu d'Orques garde le légendaire Aaron D'Gar enchaîné, quelque part dans la montagne.
+527.m3|Rappelez-vous que les attaques spéciales peuvent mettre plusieurs tours à se recharger : utilisez-les avec parcimonie.
+527.m4|Vous pouvez faire défiler la carte de la montagne en cliquant en dehors des pages du livre.
+528.name|Conseil d'une Villageoise
+528.m0|Anvil était si charmant avant l'arrivée de ce Sorcier, il y a bien des années.
+528.m1|Un jour, j'ai rencontré un grand aventurier nommé Aaron D'Gar. Nous sommes tombés amoureux, mais il n'est jamais revenu me chercher.
+528.m2|D'après les rumeurs, un groupe de nains serait prisonnier quelque part dans la montagne.
+528.m3|Je nettoie ce gobelet depuis près de quarante ans. Il brille beaucoup.
+528.m4|Il paraît qu'Anvil pourrait un jour recevoir la visite de deux écrivains célèbres !
+531.name|Casque de Bronze
+532.name|Épée Étincelante
+532.desc|Une épée étincelante.
+533.name|Pendentif de Gobelin
+540.name|Explorateurs Intrépides
+543.name|Aventuriers Épiques
+554.name|Potion d'Invisibilité
+556.description|Né à Fang il y a bien des lunes, Arran y est considéré comme un héros. Au combat, sa méthode est simple et directe : charger en taillant de gauche et de droite avec une telle force et une telle vitesse que l'ennemi perd vite l'équilibre. \n\nSi celui-ci parvient à placer un coup sous cet assaut, il glissera sans doute sur l'impressionnante carrure d'Arran comme une égratignure. Comment la mère d'Arran, une minuscule couturière, a pu donner naissance à un guerrier aussi gigantesque, nul ne le sait. Beaucoup pensent que du sang de géant coule dans ses veines, venu d'un lointain ancêtre.
+568.name|Clochette Chauve-souris
+574.description|Gilfane l'Elfe vient de la Forêt de Darkwood et sert le grand mage Yaztromo. Son compagnon d'aventure est Kagand le Nain. Ensemble, ils patrouillent aux frontières de leur forêt et partent pour toutes les quêtes que Yaztromo leur confie. \n\nÉtonnamment tolérant envers les Nains, Gilfane méprise en revanche la magie maléfique chère aux nécromanciens et aux Elfes Noirs, et devient intolérant (voire franchement hostile) envers quiconque il soupçonne d'y avoir recours. Il cherchera à tuer tout Elfe Noir à vue, car ils ont coûté cher à son peuple.
+576.description|Aspen Darkfire est la fille reniée d'un petit prince elfe de la Forêt de Yore. Poussée par une curiosité insatiable pour la vie « du dehors », elle a renoncé il y a quatre ans à la vie dans la forêt dorée. \n\nElle sait qu'elle ne pourra jamais revenir auprès de sa famille. \nDepuis, elle parcourt les terres au nord de la rivière Whitewater, cherchant et trouvant l'aventure dans bien des pays. \n\nAspen est une Elfe joyeuse et insouciante, qui plaisante toujours, même dans les situations les plus dangereuses.
+577.description|Balrum vient de Stonebridge et il est renommé dans toutes les Collines Moonstone et les terres au nord de la Forêt de Darkwood. Il est le cousin du célèbre aventurier Stubb Axecleaver et l'un des fidèles gardes du roi Gillibran. \n\nGuerrier habile, Balrum manie deux grandes haches à double tranchant avec une grâce féroce. Il est d'une loyauté absolue envers son Roi et son peuple.
+578.description|Betthur est une Jublez, une race de Géants du Givre originaire des plaines froides à l'est des Confins du Dragon, dans le nord-ouest d'Allansia. \n\nSa mère était une chasseuse humaine d'Ismater, dont la force et la férocité impressionnèrent tant le chef des géants (le Grand Jarl) qu'il finit par l'épouser au lieu de la tuer ! \n\nEn âge de partir, Betthur est descendue du nord glacé pour se battre, piller et boire jusqu'à entrer dans les récits légendaires de ses ancêtres. \n\nBetthur a la ruse et la férocité de sa mère humaine, et la force brute de son père géant. \n\nL'une des meilleures chasseuses de sa tribu, elle ne craint ni homme ni bête, et fait rouler sans peine sous la table la plupart des autres Jublez.
+579.name|Vingt-Trois
+580.name|Entaille Gauche
+580.description|Lunika frappe vivement de sa dague.
+581.name|Entaille Droite
+581.description|Dekion met à profit ses talents de mercenaire dans cette attaque simple mais efficace.
+582.name|Estoc Rapide
+582.description|Alexandra frappe presque à la vitesse de l'éclair (cette attaque touche avant que la cible puisse bouger).
+583.name|Coup Perforant
+583.description|Frappe jusqu'à deux ennemis juste devant Alexandra.
+584.name|Rafale Téméraire
+584.description|Sans guère se soucier de sa sécurité, Alfina fait tournoyer sa hache et sa dague en un arc mortel (cette attaque inflige 1 dégât à Alfina).
+585.name|Double Entaille
+585.description|Alfina attaque les ennemis de chaque côté avec ses deux armes.
+586.name|Tempête de Lames
+586.description|Arran fait tournoyer ses épées autour de lui en un arc mortel.
+587.name|Double Charge
+587.description|D'un seul mouvement fluide, Arran charge en frappant les ennemis de chaque côté.
+588.name|Volée Rapide
+588.description|Aspen déchaîne un barrage de flèches fulgurant (cette attaque touche avant que les cibles puissent bouger).
+589.description|De la main gauche, Balrum manie « Chillblane », qui affaiblit quiconque elle frappe (les cibles touchées infligent -1 dégât pendant les 3 prochains tours). 
+590.description|De la main droite, Balrum brandit Flintspark, qui s'enflamme en frappant (les cibles touchées subissent +1 dégât pendant les 3 prochains tours).
+591.name|Fracas de Tempête
+591.description|Betthur abat sa hache avec une telle force qu'on croirait entendre le tonnerre (la cible touchée ne peut pas attaquer au prochain tour).
+592.name|Balayage de Glace
+592.description|Une attaque circulaire qui a l'impact d'une avalanche (les cibles touchées ne peuvent pas bouger au prochain tour)
+593.name|Charge du Rhino
+593.description|Vingt-Trois enfonce ses adversaires dans une charge tonitruante.
+594.name|Double Frappe
+594.description|Vingt-Trois assaille les ennemis à sa gauche et à sa droite
+595.description|Lin Wen-Wu est le frère jumeau cadet du célèbre Lin Wen-Tsai, un épéiste légendaire connu dans tout le nord d'Allansia. \n\nWen-Wu, dont le nom signifie « Érudit-Guerrier », n'a jamais voulu être un guerrier comme son frère, mais il a hérité à contrecœur de l'école d'escrime familiale quand celui-ci fut tragiquement mutilé par un chef Orque et perdit son fameux bras d'épéiste. \n\nLe devoir l'oblige maintenant à venger son frère, et il a passé les trois dernières années à s'entraîner et à parfaire son art de l'épée.
+596.description|Malleus est un Gladiateur célèbre, admiré et craint pour ses combats féroces contre des hommes et des bêtes venus de tout Titan. Au cours de sa vie étonnamment longue, il a participé à toutes les grandes joutes et mêlées, ce qui a fait de lui un homme très riche. \n\nAujourd'hui, il erre de taverne en taverne en racontant ses jours de gloire dans les arènes, en quête de missions pour remplir ses coffres et garder la forme malgré l'âge. \n\nSon arme de prédilection est le boulet et sa chaîne, sa préférée depuis ses débuts dans l'arène, qu'il manie avec une précision féroce.
+597.name|Pierres de Résurrection
+601.name|Poudre Brune
+602.name|Dague de Bois
+613.name|Lycanthropie
+623.name|Poudre à Feu
+625.name|Provisions
+628.name|Petite Sphère de Verre
+630.name|Gemme Rouge
+631.name|Anneau d'Argent
+634.name|1680 Tour à Terre
+635.name|« J'y Vais ! »
+635.description|Avec Krea Datura, remplissez de sang le calice d'Astragal
+636.name|Vagabonds Égarés
+654.name|Sac de Rats en Poudre
+658.name|Livre de Cuir
+667.name|Gemme Verte
+668.name|Charge Téméraire
+668.description|Vignor ne réfléchit pas quand il peut agir : il charge dans la mêlée sans hésiter (cette attaque inflige 1 dégât à Vignor).
+669.name|Balayage Étourdissant
+669.description|Vignor fauche tout devant lui et étourdit les ennemis.
+681.name|Épée de Gurgen
+693.description|Hannabella Dehab est la fille d'un riche marchand de Silverton. Si elle le voulait, elle pourrait vivre confortablement chez son père, où l'on satisferait ses moindres caprices. Mais ce n'est pas le genre d'Hannabella : elle préfère la vie d'aventurière, dormir là où elle pose son épée et se mesurer aux adversaires les plus redoutables. \n\nAu fil des ans, elle a amassé une immense fortune, mais elle ne connaît que trop bien les dangers du confort. Chaque fois que la vie tranquille de Silverton l'attire, elle donne tout son or à de nobles causes. \n\nQue ce soit par chance naturelle ou par faveur des dieux, la fortune lui sourit toujours, et son trésor ne reste jamais vide longtemps.
+694.name|Entaille Droite
+694.description|La vie d'aventures d'Hannabella lui a appris quelques tours : en voici un.
+695.name|Ruée
+695.description|Le Rat se rue en avant
+696.name|Esquive
+696.description|Le Rat esquive sur le côté
+697.name|Entaille et Recul
+697.description|Aspen taille à gauche avec son épée, puis recule pour mettre un peu d'espace entre elle et ses ennemis. 
+716.name|Livre du Mélangeur de Particules
+725.name|Lanterne Puissante
+728.name|Angle Mort
+728.description|Un coup de lame rapide et, soudain, Ophelia a changé de place.
+729.name|Feinte Éthérée
+729.description|Une attaque trompeuse, impossible à parer ou à bloquer (cette attaque gagne automatiquement TOUT choc).
+731.name|Retraite
+731.description|Le Rat s'éloigne vite en glissant
+732.name|Coup de Bouclier
+732.description|Repousse les ennemis proches avec un bouclier et contre leurs attaques
+733.name|Attaque de Face Faible
+733.description|Un seul coup faible, droit devant.
+734.name|Attaque Gauche Faible
+734.description|Un seul coup faible à gauche.
+735.name|Mort Tournoyante
+735.description|Il fait tournoyer sa fameuse chaîne à boulet autour de sa tête, et ses ennemis ne peuvent jamais vraiment approcher (les cibles touchées sont repoussées d'une case).
+736.name|Frappe Protégée
+736.description|Par habileté autant que par chance, Hannabella est connue pour sortir indemne de bien des combats (Hannabella ne peut pas subir de dégâts pendant cette attaque).
+737.name|Étaler la Bave
+737.description|Un mélange spécial de salive qui immobilise les adversaires de la Bête Visqueuse.
+738.name|Boire le Sang
+738.description|Attaque les ennemis à gauche, inflige des dégâts et absorbe leur vie.
+739.name|Regard Hypnotique
+739.description|Wilhelm fixe les ennemis et les immobilise de ses yeux hypnotiques.
+740.name|Embardée
+740.description|Se jette violemment en avant et inflige des dégâts à la cible et à l'attaquant.
+741.name|Coup de Hache
+741.description|Frappe à l'aveuglette avec une hache et inflige des dégâts à la cible et à l'attaquant.
+742.name|Revers Gauche
+742.description|Frappe comme un fou les adversaires proches et inflige des dégâts à la cible et à l'attaquant.
+743.name|Réplique Cinglante
+743.description|Des mots choisis, si mordants qu'ils démoralisent les adversaires. Cette action blesse et étourdit.
+748.name|Entaille à Couvert
+748.description|Haldar se sert de sa ruse et de son petit bouclier dans une attaque soigneusement exécutée (Haldar ne peut pas subir de dégâts pendant cette attaque).
+749.name|Tempête de Dagues
+749.description|Haldar lance un trio de dagues et peut reculer à une distance plus sûre.
+751.name|Coup de Fouet
+751.description|Le geste favori des Contremaîtres Orques, pour assurer peur et productivité.
+752.name|Cimeterre
+752.description|Une arme de rechange, pour quand le fouet ne suffit plus.
+753.name|Rafale à Neuf Queues
+753.description|Cette technique en rafale permet au Contremaître Orque de punir ses sujets tout en gardant ses distances. Cette attaque étourdit les adversaires.
+754.name|Invoquer les Chauves-souris
+754.description|Invoque une nuée de chauves-souris qui repousse les ennemis proches.
+755.description|Lynette vient de Wolftown, le centre du commerce des Plaines de l'Est. Wolftown est connue pour ses lois qui protègent les riches marchands, prospères dans cette étape naturelle des caravanes. \n\nFidèle dévouée de Libra, Lynette est gardienne du temple de la Déesse de la Justice et de la Vérité. On fait souvent appel à elle pour régler les litiges entre marchands, et elle a le pouvoir de condamner à mort les commerçants malhonnêtes ou les voleurs. 
+756.name|Langue de Vase
+756.description|La Bête Visqueuse projette sa longue langue et empoisonne les ennemis.
+757.name|Coup Repoussant
+757.description|Une entaille rapide et mortelle qui repousse les adversaires.
+758.name|Coup de Fouet à Gauche
+758.description|Le geste favori des Contremaîtres Orques, pour assurer peur et productivité.
+759.description|Wanushu fut le champion du clan Boneridge, une tribu de chasseurs originaire de la Plaine des Os. Guerrier farouche et pisteur à l'œil perçant, Wanushu n'avait pas d'égal parmi les siens pour chasser les dinosaures colossaux qui migrent à travers les savanes de son pays. \n\nDepuis cinq ans, Wanushu parcourt le sud d'Allansia et, à l'aide d'un sédatif spécial tiré du cunnelwort, traque et capture les monstres les plus redoutables pour Ignatius, un marchand de la ville voisine de Kallamehr, qui les vend ensuite à ses clients exigeants. \n\nParmi ses prises les plus impressionnantes figurent une Manticore du Chaos (qui a fini dans le Labyrinthe de la Mort du baron Sukumvit) et un Minotaure qui soufflait un gaz empoisonné par les naseaux !
+760.description|Krea Datura appartient à un clan nomade de mercenaires qui parcourt les steppes de Kazan. Ses compagnons peuvent faire peur, mais Krea est une servante du Bien et une alliée d'Astragal le Mage, pour qui elle est un maillon d'une chaîne de renseignements. \n\nC'est une guerrière compétente au pied sûr, mais elle préfère user de son cerveau pour éviter l'affrontement direct, en attirant les ennemis dans des pièges ou en tirant parti du terrain. \n\nElle connaît toutes les terres de Kazan, et leurs innombrables dangers, comme sa poche.
+761.description|Jakarra-bak a grandi dans les plaines désolées de Baddu-Bak, avec la Caravane de Cesstar, un groupe fermé d'Elfes Noirs qui sillonne Kakhabad dans ses chariots bâchés. \n\nExcellente archère, Jakarra a naturellement trouvé sa place d'éclaireuse dans la Caravane : elle guettait les dangers et les chassait de quelques flèches bien placées. Un Scarabée Baddu solitaire a bien failli coûter la vie à Oolooh le Marchand, sans la vivacité d'esprit et la lance mortelle de Jakarra. \n\nSa bravoure lui a valu la liberté de quitter la Caravane, ce qu'elle fit aux portes de la cité portuaire de Kharé. Elle est maintenant guide et aventurière, et mène des groupes de guerriers et de mages plus citadins à travers les étendues arides, en quête d'aventure.
+762.description|Hélas, pauvre Mungo, nous t'avons à peine connu.
+763.description|Ellion a grandi dans les rues mal famées de Port Blacksand, avec une bande de voyous. \n\nUn jour, elle tenta de voler un prêtre de Glantanka (la déesse du soleil), qui se servit de ses pouvoirs sacrés pour renverser la situation. Au lieu de la tuer, le prêtre offrit à Ellion une place dans son temple. Elle abandonna sa vie de crime et devint acolyte de Glantanka. \n\nSa formation terminée, Ellion se sert de ses pouvoirs divins pour apporter un peu de lumière dans les recoins sombres d'Allansia.
+765.name|Bête Visqueuse
+766.name|Contremaître Orque
+767.name|Pack Complet
+768.description|Vignor Firestorm est célèbre dans toute l'Allansia. Il est fort, et c'est l'un des aventuriers les plus intrépides de son temps. \n\nFils du vénéré Magnus Firestorm, Vignor a porté haut le nom et l'héritage de son père partout où il s'est aventuré. Le poids de ce nom pèse lourd sur son esprit et le pousse à toujours chercher un défi plus grand que le précédent. \n\nIl n'est ni très agile ni très malin, mais sa force incroyable et sa détermination sans peur le font souvent triompher contre toute attente. Son escrime n'est peut-être pas des plus raffinées, mais la force qu'il met dans chaque coup compense largement.
+769.description|Haldar Eriksson d'Orngard est peut-être l'aventurier le plus chanceux qui ait jamais parcouru Titan. Maintes fois, il s'est trouvé dans les pires situations, en général par sa propre témérité, pour être sauvé à la dernière seconde par un miraculeux coup du sort. \n\nAu lieu d'en tirer une leçon, Haldar persiste à se jeter au-devant du danger, en quête de fortune et de gloire. Il sait survivre en pleine nature et raconter une histoire palpitante aussi bien que les plus grands bardes.
+770.name|Pack des Aventuriers
+771.name|Défi des Gobelins
+771.description|Incarnez les monstres classiques de la Montagne de Feu et frayez-vous un chemin à travers le Défi des Gobelins, une version dangereuse de la montagne où la mort est définitive !
+772.name|Guerrier Squelette
+773.name|Coup de Lance
+773.description|Le Squelette pique en avant avec sa lance.
+774.name|Boire le Sang
+774.description|Attaque les ennemis de face, inflige des dégâts et absorbe leur vie.
+775.name|Instruit
+775.description|A une instruction supérieure à la moyenne.
+776.description|Née sous la pleine lune dans une clairière de la Forêt de Darkwood, Ophelia Lapwing a quelque chose d'étrangement éthéré. Dans les villages voisins, certains murmurent qu'elle est l'enfant des fées ; d'autres disent que les esprits l'ont à la fois bénie et maudite à sa naissance. \n\nSans attaches, Ophelia parcourt Allansia à la recherche de trésors, où qu'ils soient. Elle est déjà riche au-delà de tous les rêves, mais continue d'explorer donjons et ruines pour en trouver d'autres. \n\nElle commence chaque aventure sans un sou en poche, mais où elle garde ses richesses, nul ne le sait.
+777.name|Le Défi des Gobelins
+777.description|Incarnez les monstres classiques de la Montagne de Feu et frayez-vous un chemin à travers le Défi des Gobelins, une version dangereuse de la montagne où la mort est définitive !
+778.name|Légendes de la Montagne
+778.description|Incarnez les personnages légendaires de la Montagne de Feu.
+779.name|Rat Géant
+780.name|Centaure
+781.name|Héros du Fléau des Gobelins
+781.description|Les Héros de Poche traversent le Fléau des Gobelins !
+782.name|Déblocage d'Oriana
+782.description|Déblocage d'Oriana
+783.name|Double Entaille
+783.description|Vingt-Trois assaille les ennemis à sa gauche et à sa droite
+784.name|Un Bon Sang Frais
+784.description|Avalez une boisson intéressante
+785.name|Ashra l'Éternelle
+785.description|Avec Lunika Ekaadi, trouvez l'Amulette d'Ashra
+786.name|Les Questions Après
+786.description|Tuez deux gobelins dans les Tunnels de l'Araignée avant de leur parler
+787.name|Soyez Plus Précis
+787.description|Subissez l'ironie d'un vœu exaucé par un génie
+788.name|BLACKSAAND !
+788.description|Aidez Alexandra de Blacksand à retrouver un vieil ami
+789.name|Un Sorcier Tout Neuf
+789.description|Devenez le nouveau maître de la Montagne de Feu
+790.name|Trésor Enfoui
+790.description|Avec Ophelia Lapwing, cherchez des secrets cachés dans la grotte de la rivière
+791.name|Effet Domino
+791.description|Traversez la Grande Galerie sans utiliser votre arme
+792.name|Tueuse de Dragon
+792.description|Avec Betthur Frostmantle, tuez le dragon Grithanix en combat à mort
+793.name|Découverte Naine
+793.description|Avec Balrum Axecleaver, cherchez des signes de résistance naine dans la Montagne de Feu
+794.name|Tu Redeviendras Poussière
+794.description|Détruisez le Sorcier comme Kith l'a demandé à Alexandra
+796.description|Soldat à louer, Dekion Strom gagne sa vie en escortant les chariots des marchands vers Sardath, sa ville natale, et au retour. Guerrier arrogant mais habile, Dekion pense toujours d'abord à lui-même. \n\nQuand des bandits ont tendu une embuscade à son convoi sur la route de Zengis, Dekion a dû se battre pour se réfugier dans un village voisin. \n\nPresque sans le sou et loin de chez lui, le mercenaire cherche sa prochaine bonne affaire.
+797.name|Trouvez l'Amulette d'Ashra, qui appartient à Kosben Minamin, le Maître du Feu.
+798.name|Un dresseur, Ignatius, vous a demandé de capturer une Araignée Géante qui, dit-on, rôde dans les Tunnels de l'Araignée.
+799.name|L'Araignée Gipsy
+799.description|Avec Wanushu, maîtrisez et capturez l'Araignée Géante
+800.name|L'Idole d'Allansia
+800.description|Aidez Hannabella Dehab à découvrir l'idole naine cachée
+801.name|Lecture à Frémir
+801.description|Avec Landov Lowan, retrouvez le livre de démonologie
+802.name|Je n'en Crois pas mon Œil !
+802.description|Emparez-vous de l'Œil du Cyclope avec Alexandra de Blacksand
+803.name|Kith vous a demandé de remettre au Sorcier Zagor un rubis appelé l'Œil du Cyclope.
+804.name|Falconhoof, Sois sans Orgueil
+804.description|Mathématiquement pathologique
+805.name|Trouvez Malacandrus dans son antre, sous l'École de Magie, et obtenez un remède pour les Pégases.
+806.name|Pour l'Honneur !
+806.description|Tuez Grishak G'Aarak et reprenez l'épée de la famille de Lin Wen-Wu
+807.name|Parcours Génocide
+807.description|...mais personne n'est venu.
+808.name|Surprise de Gobelins
+808.description|Mais comment tenaient-ils là-dedans ?
+809.name|Nouvelle Terre à Terre
+809.description|Parlez à Robin d'Orman, le Maître de la Terre, avec Ophelia Lapwing
+810.name|Gurgen Sera Content
+810.description|Aidez Haldar Eriksson à récupérer l'épée de Gurgen
+811.name|Haut les Mains
+811.description|Traversez la Galerie des Mains sans encombre
+812.name|Coup de Main
+812.description|Acceptez d'aider Alendra, l'apprentie effrayée
+813.name|Rancune Tenace
+813.description|Avec Lynette Hurtado, trouvez le marteau de guerre nain, la Rancune de Durevendil
+814.name|Même Pas Peur
+814.description|Aidez Vingt-Trois à affronter ses peurs
+815.name|Cherchez l'Épreuve de la Peur, au-delà du Pont des Âmes, pour retrouver votre honneur perdu.
+816.name|Voleur Volé
+816.description|Reprenez au Geôlier Gobelin le médaillon volé de Dekion Strom
+817.name|Au Petit Bonheur
+817.description|Avec Haldar Eriksson, tentez votre chance avec les casques magiques
+818.name|Je t'ai Fait Regarder
+818.description|Devenez l'ami du vieil homme de la hutte
+819.name|Pieds Magiques
+819.description|Traversez sans encombre la salle aux dalles
+820.name|Faites un Vœu
+820.description|Jetez une Pièce d'Or dans la mystérieuse vase verte
+821.name|Maître de la Magie
+821.description|Utilisez le sort caché de DiMaggio
+822.name|Mathémagicien
+822.description|Battez le Bibliothécaire à son propre jeu
+823.name|Traquez un minotaure et battez-le pour vous préparer à l'Épreuve des Champions.
+824.name|Minotriomphant
+824.description|Aidez Arran Gottspeed à s'entraîner pour l'Épreuve des Champions en tuant un Minotaure
+825.name|Mon Plat Préféré !
+825.description|Savourez une Soupe aux Gésiers de Rat avec Ellion G'Aarak
+826.name|Négociateur de Néandertal
+826.description|Sortez de la grotte des hommes des cavernes sans combattre
+827.name|NYÉ HÉ HÉ !!
+827.description|Bernez les squelettes par votre conversation
+828.name|Oh, du Croquant !
+828.description|Découvrez une vieille ruse d'Orque
+829.name|Potion de Beurk
+829.description|Découvrez une bouteille au contenu horrible
+830.name|Quel Fromage !
+830.description|Jetez un morceau de fromage à Zagor et survivez pour le raconter
+831.name|Épée Étincelante
+831.description|Transmutez votre arme en argent
+832.name|Rencontrez Vincenta Kamino, la sage magicienne de l'Air, pour apprendre à vaincre Zagor.
+833.name|Parler en l'Air
+833.description|Parlez à la Maîtresse de l'Air, Vincenta Kamino, avec Gilfane
+834.name|Droit à la Fin
+834.description|Récupérez le Parchemin Quatre Cents
+835.name|Pique et Repique
+835.description|N'ayez aucune boussole morale
+836.name|Coup de Bâton
+836.description|Reprenez le bâton magique Seedbringer avec Aspen Darkfire
+837.name|Exigez une revanche contre le loup-garou qui vous a humilié au combat, il y a tant d'années !
+838.name|L'Équipe Malleus
+838.description|Débarrassez Malleus Malleus de sa lycanthropie
+839.name|Merci pour Rien
+839.description|Essayez d'aider le Serviteur Orque
+840.name|Vous avez suivi la trace de votre père, Grishak, jusqu'à la Montagne de Feu. Vous devez l'affronter !
+841.name|Mages et Outrages
+841.description|Avec Aspen Darkfire, interrogez les Mages Élémentaires
+842.name|Qui Ose Défier Zagor ?
+842.description|Avec Vignor Firestorm, mettez fin au règne de terreur de Zagor
+843.name|Métier Tout à Fait Légal
+843.description|Créez un objet au laboratoire d'alchimie
+844.name|Rien ne Vaut son Chez-soi
+844.description|Portez une paire de bottes rouges
+845.name|Le Juste Spectre
+845.description|Achevez le Spectre à l'Arc d'Argent avec Jakarra Bak
+846.name|La Donneuse de Sommeil
+846.description|Aidez Jakarra Bak à récupérer l'Arc d'Argent
+847.name|C'est Impossible !
+847.description|Avec Ellion, trouvez et affrontez Grishak G'Aarak
+848.name|Avoue Tout !
+848.description|Avec Alfina Skyrider, découvrez où se trouve Malacandrus.
+849.name|Papa a Raison
+849.description|Avec Krea Datura, suivez le conseil de Gerlekus
+850.name|Astragal le Mage vous a chargée de trouver et de tuer un Démon du Miroir tapi au fond du Domaine des Morts.
+851.description|Roznik traîne ses os à travers Allansia depuis bien des années. Il se souvient vaguement d'avoir travaillé dans un grand château, mais cette vie est maintenant loin derrière lui.
+852.name|Bête Visqueuse
+852.description|L'humble Bête Visqueuse est une créature répugnante. Il s'en dégage un désagréable mélange de champignons et de viande pourrie.
+853.name|Rat Géant
+853.description|Les Rats Géants menacent tous ceux qui cherchent des trésors dans les ruines ou les tombeaux anciens. Ils sont comme des rats ordinaires, mais plus gros, avec des griffes et des dents acérées.
+854.name|Contremaître Orque
+854.description|Cet Orque au visage couvert de verrues est connu comme une brute dans tous les Quartiers des Orques. Il aime battre régulièrement ses subordonnés, et presque tous ceux qu'il croise le détestent.
+855.description|Wilhelm descend d'une longue lignée de Vampires qui parcourent Allansia. Ce prétendu Prince des Ténèbres se nourrit du sang chaud des humains et se sert de ses pouvoirs hypnotiques pour abuser de ses victimes sans méfiance.
+856.name|Vingt-Trois
+856.description|Vingt-Trois est un ancien soldat Homme-Rhinocéros endurci, qui erre au sud des Hauteurs de Craggen comme mercenaire. Il a passé la plus grande partie de sa vie aux Terrains d'Essai, les quartiers de l'armée de Zharradan Marr. C'est là qu'on lui a attribué le numéro « 23 ». \n\nVingt-Trois était autrefois un soldat respecté, mais il s'est lassé des sinistres besognes que lui confiaient ses supérieurs. Il a soudain déserté et, depuis, l'Homme-Rhinocéros est condamné à mort, car son ancienne troupe le traque toujours. \n\nIl sait qu'il a bien fait de partir, mais Vingt-Trois rêve de retrouver son honneur perdu et cherche la rédemption en aidant ceux qui en ont besoin et en réparant les torts.
+857.name|Fouet Marque-page
+857.description|Oriana s'élance, frappe les ennemis devant elle et les affaiblit.
+858.description|Fils cadet d'un noble de Salamonis, Landov Lowan est un prêtre errant au service d'Usrel, déesse de la paix. Son but est de répandre la paix et l'amour à travers les terres d'Allansia, mais il n'hésite pas à terrasser les méchants avec son Marteau de Guerre s'il le faut. \n\nIl est le calme incarné, bien qu'il mène depuis des années une vie errante. Il se sert de ses pouvoirs sacrés pour adoucir les créatures hostiles, soigner ses compagnons et dresser des protections contre les morts-vivants et les démons.
+859.name|Alexandra de Blacksand
+859.description|La guerrière connue sous le nom d'Alexandra de Blacksand est célèbre pour ses nombreuses aventures. On connaît son nom dans bien des régions d'Allansia. Où qu'elle soit, Alexandra a le don de flairer les ennuis et l'or. \n\nAventurière expérimentée au bras adroit, elle sent venir le danger et s'est fait une bonne réputation en accomplissant ses quêtes vite et avec diplomatie, sans conflits inutiles.
+860.description|Alfina est l'une des légendaires Cavalières du Ciel, des barbares de la tribu Frostwind qui sillonnent les cieux glacés sur le dos de Pégases à longs poils. \n\nDans sa tribu, on la juge jeune et inexpérimentée mais, comparée aux guerriers qui restent au sol, elle est sans égale au combat avec de petites armes comme les haches et les dagues. \n\nElle est impétueuse et brûle de faire ses preuves devant sa famille et sa tribu.
+861.name|Réécriture d'Habileté
+861.description|Oriana réécrit les caractéristiques d'un ennemi et réduit son habileté de 1. Cette attaque <b>Affaiblit</b>.
+862.name|Coup Empoisonné
+862.description|Lunika a découvert que le poison est un moyen très efficace d'user peu à peu ses ennemis (les cibles touchées subissent +1 dégât supplémentaire pendant les 3 prochains tours).
+863.name|Lancer les Dés
+863.description|Oriana lance deux dés et inflige à l'ennemi les dégâts du plus élevé. En cas de double, les dégâts sont doublés et touchent tous les ennemis. Cette attaque est <b>Rapide</b>
+864.name|Faucheuse d'Âmes
+864.description|Fauche l'âme de la cible, inflige de légers dégâts, mais rapporte des âmes supplémentaires si le coup est mortel.
+865.name|Guerrier Squelette
+865.description|Les Squelettes sont les serviteurs préférés de bien des sorciers maléfiques. Ils sont assez faciles à animer, comme les Zombies mais, contrairement à eux, ne tombent pas en morceaux au bout de quelques mois.
+866.description|Depuis plus de 35 ans, bien des gens ont lu les nombreuses éditions du livre-jeu The Warlock of Firetop Mountain, et leurs héros ont péri dans le domaine de Zagor. \n\nOriana recueille les Âmes des morts et, maintenant, VOUS pouvez incarner la légendaire Gardienne des Âmes ! Trouvez les codes de figurine en terminant les quêtes des héros, et déchiffrez la phrase secrète avec l'aide d'autres joueurs. \n\nPour en savoir plus, visitez les forums du Warlock Community Hub sur Steam !
+867.name|Calice Rempli de Sang
+868.name|Calice
+869.name|Casque de Fer
+870.name|Épée Courte
+870.desc|Une épée courte.
+872.name|Grande Épée
+872.desc|Une grande épée.

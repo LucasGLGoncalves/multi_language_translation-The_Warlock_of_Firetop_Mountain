@@ -1,0 +1,80 @@
+[
+  {
+    "file": "Documents/paxau.warlockoffiretopmountain03_external.txt",
+    "patch": "paxau.warlockoffiretopmountain03_external.txt.delta",
+    "original": "C0E5E5BC65E70901EA9ACBE94355E734F56FBF04E2405507A8F9DF3E6BB3EFC5",
+    "translated": "700E74397AFE8EB1BB8D3A137CB02D04AAD073C629E516FC0ADE773F1D15BE50"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/level1",
+    "patch": "level1.delta",
+    "original": "6155B6B7011933023E3CCAA92BFA51747053FA83F069187870C386E75227C01F",
+    "translated": "0B1450CC7CF7AA0807B2FE8129AB511196DBD4E56C458F1BAA242A1A32E889E3"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/level2",
+    "patch": "level2.delta",
+    "original": "C504C9B52A9AA2B071266D5AD686B1241FFA2069FDDB1B7FE7B2A5200FAEF8BF",
+    "translated": "D0E35E28D727BF1469160C46C6FE33B6905C779ACBD9302FE62C82C14C2F30AA"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/level27",
+    "patch": "level27.delta",
+    "original": "B7529EB5E9FAD903548F3A796C746E601DD5E5CBEB05FCA6A63445CE70C98112",
+    "translated": "D162C6A2E93474947E8059EC4DDAD3B043C2CB70C811B5B3A965DBEB72858A7A"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/level3",
+    "patch": "level3.delta",
+    "original": "AC2A584D594C1DD8696171A964B2AB29E86743044A94582BC6D10FC2D1AC2EC5",
+    "translated": "5CA4D9E4F069BC0F9F6E37AF6B6347F10E5F44DCF4F98B2720831270A5A78F50"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/level4",
+    "patch": "level4.delta",
+    "original": "B4031483BA0CA658EE4CDF513EA6DF98467CE0E132325FCD78BE62CB0C89A9E2",
+    "translated": "8581BB928E98A49F2938F52422FD67C3917BBB87786AE9DC350046872D8C98D0"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/level5",
+    "patch": "level5.delta",
+    "original": "B463AED7727414A780D6D20C402908BCCF75D443E58C87C5037F0DC935308E6A",
+    "translated": "46A5EA4773A920056845EE4257CAC10816629E0755FCDD5C4F5D35A42AC6004D"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/level6",
+    "patch": "level6.delta",
+    "original": "BDB1C39FEE63EB5D99F57DB7022E66D986F7C2EB6F3BBEBA5DAEC96F21C8FADA",
+    "translated": "B0205BC5C0D2284D3F883C0CC7D5D3C5813163E2FE7DCFC16370D55094D14F58"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/level8",
+    "patch": "level8.delta",
+    "original": "FB8254CF681C4774F987284465EE854A288EE967785A62780BD5600D7CE05B75",
+    "translated": "4467BABF75C1456E031AB1CEE7ED6515D443D22ABE89F7903220E5571994B361"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/Managed/Assembly-CSharp.dll",
+    "patch": "Assembly-CSharp.dll.delta",
+    "original": "1E7019098B4AC79E80E2E02696221BAA33FE9659AC5BB1CD2D16CD8E04A77251",
+    "translated": "4E630B2DD2CA3CCC2561E9982F4E7EB99496FFBF3A2625FE03B3CD5EF79B2198"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/resources.assets",
+    "patch": "resources.assets.delta",
+    "original": "88A7CA1D5BEAEF5F6EFA046B353D88B7C2D7AFB1512CC15DCB1A11D087100BB0",
+    "translated": "E8C250D6124F07DF0490198CF73867ED346E20E0F52BCEA175157B02BCBA3D43"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/sharedassets2.assets",
+    "patch": "sharedassets2.assets.delta",
+    "original": "2393AAB9541EFB15089ADEB1A4B2BD55E9269D61EC096BAEDFFB5EDA343DB348",
+    "translated": "C64C3B40E41CC89FFCE31673DC4356AA18F1BB534983A29BD5967D01D9D862F0"
+  },
+  {
+    "file": "The Warlock of Firetop Mountain_Data/sharedassets3.assets",
+    "patch": "sharedassets3.assets.delta",
+    "original": "1B0DE3866796FD10E1D5A1231748268998DCD142A3744CF34EBA332259A55DDB",
+    "translated": "613831B05C5CBDB0300D835D7FC60F1EF278141289FCB02F5BEA947D51FB8385"
+  }
+]

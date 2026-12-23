@@ -1,0 +1,87 @@
+achievement gained|Você ganhou uma Conquista! <insert>
+achievement gained ok|Muito bem!
+adventure sheet health|ENERGIA
+adventure sheet max health|ENERGIA MÁXIMA
+adventure sheet title|Folha de Aventura
+already owned|(Já Desbloqueado)
+button confirm attack text|Atacar
+button confirm move text|Mover
+click to continue|Clique para continuar...
+tap to continue|Toque para continuar...
+combat draw|O combate terminou empatado!
+combat lose|Seus inimigos derrotaram você.
+combat win|Vitória!
+combat tute 01 dialog 01a|Durante o Combate, você pode escolher entre Mover e Atacar selecionando um espaço.
+combat tute 01 dialog 01b|Escolha Mover para avançar em direção ao Estafermo.
+combat tute 01 dialog 02a|Depois que você escolher sua ação, você e o adversário farão suas jogadas ao mesmo tempo.
+combat tute 01 dialog 02b|Mova-se para o lado para evitar o ataque do Estafermo.
+combat tute 01 dialog 03a|Às vezes é melhor atacar o lugar para onde o inimigo deve ir, e não onde ele está agora.
+combat tute 01 dialog 03b|Ataque o espaço à frente do Estafermo.
+combat tute 01 dialog 04a|Se você e um inimigo tentarem atacar um ao outro ao mesmo tempo, haverá um Embate! É então um teste de quem tem a maior HABILIDADE, e quem perde sofre dano.
+combat tute 01 dialog 04b|Ataque o Estafermo e provoque um Embate!
+combat tute 01 dialog 05a|Seus inimigos se movem e atacam em padrões mais ou menos previsíveis. Repare quando eles tremem: é sinal de que vão atacar na próxima rodada.
+combat tute 01 dialog 05b|Use seus Movimentos e Ataques para derrotar o Estafermo!
+combat tute 02 dialog 01a|Além dos Ataques básicos, seu herói tem ataques especiais. Esses ataques poderosos podem levar vários turnos para recarregar, então use-os com moderação.
+combat tute 02 dialog 01b|Derrote esta dupla de Estafermos.
+coming soon popup message|Novos aventureiros estão a caminho da Montanha de Fogo!\n\nFique de olho nas novidades!\n\nMais personagens!\nMais histórias!\nMais conteúdo!
+credits|CRÉDITOS
+death message|Fim de Jogo - Sua aventura termina aqui.
+default name|aventureiro
+dropped random item|Você largou <insert>.
+dropped random none|Você não tinha nada para largar!
+ff combat attack|CONTINUE LUTANDO!
+ff combat continue|PRÓXIMA RODADA!
+ff combat do damage|Você acertou: <insert>!
+ff combat draw|O combate já durou o bastante.
+ff combat escape|Fugir!
+ff combat intro|Você precisa lutar!
+ff combat lose|Seus inimigos venceram você.
+ff combat luck|TESTE SUA SORTE
+ff combat miss|Vocês dois erraram!
+ff combat win|Você triunfou!
+ffcombat skill label|HABILIDADE
+ffcombat stamina label|ENERGIA
+font sample|É assim que a fonte vai aparecer na tela.
+font size|Tamanho da Fonte
+font style|Estilo da Fonte
+free choice|Escolha Livre
+free choice popup|A Escolha Livre desbloqueia todos os links desta seção.
+free read|Modo de Leitura Livre
+gallery title|Galeria de Imagens
+heal completed|Agora você tem <insert> de ENERGIA.
+inventory no healing|Você não tem nada que possa ser usado
+line spacing names|Mínimo,Estreito,Normal,Largo,Máximo
+page width names|Estreita,Normal,Larga,Máxima
+loading|Carregando...
+luck roll fail|Você precisava de <passValue> pontos de SORTE e tirou <skillValue>.\n\nInfelizmente, sua sorte acabou.
+luck roll fail ok|PACIÊNCIA.
+luck roll pass|A sorte está com você!\n\nVocê precisava de <passValue> pontos de SORTE e tirou <skillValue>.
+luck title|TESTE SUA SORTE
+main menu|MENU PRINCIPAL
+main menu bugs|RELATAR UM ERRO
+main menu gallery|GALERIA DE ARTE
+miniatureDescription:HumanMage|Talvez ele tenha uns poderes de mago ou coisa do tipo.
+miniatureDescription:HumanWarrior|Aventureiro humano padrão. Você começa com ele.
+music|MÚSICA
+restart popup|Escolher Novo Jogo apagará sua aventura atual. Deseja continuar?
+restart no|ESPERE, NÃO.
+restart yes|SIM, POR FAVOR!
+roll result|Você precisava tirar <passValue> ou menos e tirou <rollValue>.
+settings header|CONFIGURAÇÕES
+skill roll intro|Teste sua habilidade!
+sound effects|EFEITOS SONOROS
+switch to attack text|Mudar para ataque
+switch to move text|Mudar para movimento
+tutorial action icons|Clique em um dos ícones de ação para escolher entre mover e atacar.
+tutorial attack icon|Passe o mouse sobre os espaços para ver um padrão de ataque e clique para escolhê-lo.
+tutorial attack icon gamepad|Selecione um espaço de ataque para ver o padrão e aperte A ou RT para atacar.
+tutorial move icon|Selecione um espaço vizinho para se mover até ele.
+tutorial move icon gamepad|Selecione um espaço vizinho e aperte A ou RT para mover.
+unlock complete|Você desbloqueou o novo conteúdo!
+unlock fail|Houve um problema e o conteúdo não pôde ser desbloqueado. Tente novamente mais tarde.
+update cancel|AGORA NÃO
+update loading new book|CARREGANDO NOVO ARQUIVO DO LIVRO: 
+update popup|BAIXANDO ATUALIZAÇÃO DE CONTEÚDO.\n\nAGUARDE.
+update progress|PROGRESSO DA ATUALIZAÇÃO
+update status|ATUALIZANDO: %
+location display names|Entrance:Entrada da montanha,Guard:Quartel dos Orcs - posto de guarda,Hallway1:Quartel dos Orcs - dormitórios,Hallway2:Quartel dos Orcs - dormitórios,Fork:Bifurcação da entrada da montanha,Hounds:Cães dos Orcs,Crawl Space:Uma passagem baixa e escura,Hallway2Junction:Quartel dos Orcs - corredor,SingingHallway:Quartel dos Orcs - corredor,PassageToTrainingHall:Salão de treinamento dos Orcs,GoblinSingingRoom:Sala dos Orcs bêbados,QuintainFight:Sala de treino com o Estafermo,Armorer:Sala do Armeiro Orc,Armory:Arsenal dos Orcs,SingingHallwayNorth:Quartel dos Orcs - corredor,OrcChieftainRoom:Sala do Chefe Orc,TIntersection:Quartel dos Orcs - corredor norte,TIntersectionWest:Quartel dos Orcs - corredor norte,TIntersectionCentral:Entrada da masmorra dos Orcs,OutsideDiningRoom:Entrada do refeitório dos Orcs,DiningRoom:Refeitório dos Orcs,Kitchen:Cozinha dos Orcs,StoreRoom:Refeitório dos Orcs,Dungeon:Masmorra dos Orcs,TortureChamber:Câmara de tortura dos Orcs,WeaponStore:Masmorra dos Orcs,Prisoner:Masmorra dos Orcs,SlimeMonster:Masmorra dos Orcs,OutsidePrisoner:Masmorra dos Orcs,OrcPatrolJunction:Caverna perto da entrada da montanha,PassageToDoor:Porta perto da entrada da montanha,Pit:Fosso perto da entrada da montanha,PassageNorthToHole:Túnel sob o Quartel dos Orcs,PassageNorthDressed:Passagem sob o Quartel dos Orcs,OrcPatrolCleft:Caverna perto da entrada da montanha,Orc Patrol:Caverna perto da entrada da montanha

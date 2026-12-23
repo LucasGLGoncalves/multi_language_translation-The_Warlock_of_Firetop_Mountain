@@ -1,0 +1,637 @@
+0.name|Vitalität
+1.name|Fitness
+2.name|Verteidigung
+3.name|Angriff
+4.name|Fünfter ORK
+5.name|SKELETT B
+6.name|ZOMBIE mit Spitzhacke
+7.name|Dritte RATTE
+8.name|Zweiter ORK
+9.name|SKELETT
+10.name|Zweiter GOBLIN
+11.name|MINOTAURUS
+12.name|Erster GOBLIN
+13.name|Zweite RATTE
+14.name|OGER
+15.name|Erster ORK
+16.name|RIESENSANDWURM
+17.name|1. Paar
+18.name|Vierter ORK
+19.name|Dritter ZWERG
+20.name|Vierter ZWERG
+21.name|HAND
+22.name|GRABWICHT
+23.name|PIRANHAS
+24.name|SKELETT A
+25.name|SCHLANGE
+26.name|DIENER
+27.name|Erster ZWERG
+28.name|RIESE
+29.name|KROKODIL
+30.name|ZOMBIE mit Axt
+31.name|HEXENMEISTER
+32.name|WERWOLF
+33.name|Erste RATTE
+34.name|SKELETT B
+35.name|RIESENFLEDERMÄUSE
+36.name|WERRATTE
+37.name|RIESENSPINNE
+38.name|2. Paar
+39.name|Zweiter ZWERG
+40.name|ZOMBIE
+41.name|ZOMBIE mit Sense
+42.name|Zweiter HÖHLENMENSCH
+43.name|HUND
+44.name|TROLL
+45.name|VAMPIR
+46.name|EISENZYKLOP
+47.name|Dritter ORK
+48.name|GEFLÜGELTER GREMLIN
+49.name|SKELETT C
+50.name|FELSMADE
+59.name|Edelsteine
+62.name|Erster HÖHLENMENSCH
+63.name|GHUL
+68.name|ORK
+77.name|Knochentalisman
+85.name|Meißel mit Silberklinge
+86.name|Silbernes Kruzifix
+87.name|Y-förmiger Stock
+88.name|Handschuh
+89.name|Zauberbuch
+90.name|Lederrüstung
+91.name|Seil
+92.name|Glückstrank
+93.name|Gewandtheitstrank
+94.name|Krafttrank
+95.name|Dolch
+96.name|Holzschild
+97.name|Mondsichelschild
+98.name|Bronzeschild
+99.name|Schlüssel zum Tranklager
+100.name|Runenstein
+103.name|Auge des Zyklopen
+108.name|Feuerschutztrank
+110.name|Käse
+112.name|Fleisch vom Riesenerdwolf
+113.name|Kugel der Stufe 2
+114.name|Kugel der Stufe 3
+116.name|Blutfluch
+117.name|Ohrringe
+118.name|BARBAR
+122.name|Feuerjuwel
+126.name|Feuerphiole
+127.name|Wasserphiole
+128.name|Luftphiole
+129.name|Erdphiole
+145.name|Schlüssel zum Bootshaus
+146.name|DRACHE
+147.name|Buch
+154.name|Menschlicher Krieger
+154.description|Der normale Kämpfer, der draufhaut.
+174.name|Ikone von Verlang
+180.name|Medaillon
+181.name|Schlafbombe
+182.name|Amulett von Ashra
+210.name|Kurbel der Winde
+212.name|Axt
+216.name|Silberbogen
+216.desc|Bogen und Silberpfeil
+217.name|Speer
+217.desc|Eine gewöhnliche Waffe.
+238.name|Schädel (1 Punkt)
+239.name|Schädel (2 Punkte)
+240.name|Schädel (3 Punkte)
+241.name|Schädel (4 Punkte)
+242.name|Schädel (5 Punkte)
+243.name|Schädel (6 Punkte)
+244.name|Schriftrolle der 400
+245.name|Armbrust
+245.desc|Eine Armbrust.
+246.name|Streitkolben
+246.desc|Ein Streitkolben.
+247.name|Langbogen
+247.desc|Ein Langbogen.
+248.name|Großer Hammer
+248.desc|Ein großer Hammer.
+249.name|Axt
+249.desc|Eine Axt.
+250.name|Knochenaxt
+250.desc|Eine Knochenaxt.
+251.name|Große Axt
+251.desc|Eine große Axt.
+252.name|Schwert
+252.desc|Ein gewöhnliches Schwert.
+253.name|Dolch
+253.desc|Ein Dolch.
+254.name|Kleiner Bogen
+254.desc|Ein kleiner Bogen.
+255.name|Bogen
+255.desc|Ein Bogen.
+256.name|Gewandtheit
+256.negativeHeader|UNGESCHICKT!
+256.positiveHeader|GEWANDT!
+257.name|Glück
+257.negativeHeader|PECH!
+257.positiveHeader|GLÜCK!
+258.name|Goldstücke
+258.negativeHeader|ARM!
+258.positiveHeader|REICH!
+261.name|Zwergisch
+261.description|Zwerge sind freundlicher, und du kannst Runen lesen.
+262.name|Böse Kreatur
+262.description|Magie wirkt auf dich anders.
+263.name|Scharfes Auge
+263.description|Du bemerkst Dinge, die man sonst übersieht oder nicht beachtet.
+264.name|Glückspilz
+264.description|Das Glück ist dir oft hold.
+265.name|Orkisch
+265.description|Orks sind zu ihresgleichen meist weniger grausam.
+266.name|Große Statur
+266.description|Manche engen Orte sind vielleicht unzugänglich.
+267.name|Rechtschaffen
+267.description|Das Böse hüte sich vor den Mächten des Guten!
+270.name|Ausweichbolzen
+270.description|Dreist schießt Dekion einen Bolzen aus seiner Armbrust ab und duckt sich dann zur Seite in Deckung.
+271.name|Brennender Bolzen
+271.description|Das Licht kann heilen, das Licht kann schützen, aber vor allem kann das Licht BRENNEN! (Von diesem Angriff getroffene Ziele erleiden in den nächsten 3 Runden +1 Schaden).
+272.name|Armbrustsalve
+272.description|Ellion schießt in schneller Folge einen Bogen aus Armbrustbolzen ab.
+273.name|Explosiver Regen
+273.description|Gilfane füllt den Himmel mit einem verheerenden Hagel explodierender Pfeile (von diesem Angriff getroffene Ziele werden, wenn möglich, 1 Feld zurückgestoßen).
+274.name|Pfeilsalve
+274.description|Eine Pfeilsalve auf große Entfernung.
+275.name|Rückstoß
+275.description|Jakarras meisterhafter Umgang mit dem Speer ist dafür bekannt, dass er Gegner auf Abstand hält (von diesem Angriff getroffene Ziele werden 1 Feld zurückgestoßen).
+276.name|Usrels Tadel
+276.description|Landov ruft die Göttin des Friedens an und verströmt eine heilige Aura, die seinen Widersachern die Kraft raubt (von diesem Angriff getroffene Ziele verursachen in den nächsten 3 Runden -1 Schaden).
+277.name|Hammerschwung
+277.description|Landov schwingt seinen großen Hammer in weitem Bogen, um alles Unheilige und Böse niederzustrecken.
+278.name|Kettenzug
+278.description|Malleus wickelt die Kette seiner Waffe um seine Gegner und zerrt sie heran, ihrem endgültigen   Untergang entgegen (von diesem Angriff getroffene Ziele werden 1 Feld nach vorn gezogen).
+279.name|Betäubender Hieb
+279.description|Wanushu weiß: Wer seine Beute betäubt, kann ihr den Rest geben oder schnell das Weite suchen (von diesem Angriff getroffene Ziele können im nächsten Zug nicht angreifen).
+280.name|Todesstoß
+280.description|Ein brutaler und wirksamer Angriff, der große wie kleine Beute zur Strecke bringt.
+281.name|Kugel und Kette
+281.desc|Eine Kugel an einer Kette.
+282.name|Finde den Goblin-Kerkermeister, der dir ein wertvolles Medaillon gestohlen hat.
+283.name|Suche einen uralten Band über Dämonenkunde, der zuletzt in den Zwergenhallen gewesen sein soll.
+284.name|Suche die Ikone von Verlang, eine Zwergenstatue, die unter einem Tisch mit einem verfluchten Helm versteckt sein soll.
+285.name|Finde den Kriegshammer des Zwergenkönigs. Er könnte dir bei deinem heiligen Auftrag helfen.
+286.name|Hol das gestohlene Schwert deiner Familie von dem Ork Grishak G'Aarak zurück.
+287.name|Spüre Zagors zahmen Drachen Grithanix auf und erlege ihn für dein Initiationsritual.
+288.name|Dringe tief in den Flammenden Berg vor und beende Zagors Herrschaft ein für alle Mal!
+289.name|Hol Gurgens verzaubertes Schwert zurück, das ans Flussufer im Flammenden Berg getrieben wurde.
+290.name|Stelle Robin von Orman, den Meister der Erde, und finde heraus, wie der Wald von Darkwood geheilt werden kann.
+291.name|Suche im Flammenden Berg nach Anzeichen für Widerstand der Zwerge, um einen Angriff auf Zagor anzuführen.
+292.name|Spüre den verzauberten Silberbogen auf und erledige damit den monströsen Grabwicht.
+293.name|Hol den Stab Seedbringer vom Zirkel der Elementarzauberer im Flammenden Berg zurück.
+294.name|Blaue Kerze
+306.name|Karte vom Wald von Darkwood
+314.name|Kugel der Stufe 1
+315.name|Kristall (Goblin)
+316.name|Kristall (Minotaurus)
+321.name|Menschliche Magierin
+321.description|Hat ein paar magische Kräfte und Gewänder und so.
+326.name|Magischer Ring (Meisterin der Luft)
+342.name|Erdarbeiten
+342.description|Wow, SO weit hast du das Fleisch vom Riesenerdwolf getragen?
+343.name|Genieß die Aussicht
+343.description|Bewundere einen malerischen Blick über Allansia
+344.name|Narrenmord
+344.description|Hat sich gelohnt, Kumpel, hat sich wirklich gelohnt
+345.name|Zagors Elite
+345.description|Verlasse die Orkkaserne in Verkleidung
+371.name|ORKHÄUPTLING
+375.name|Ausweichschuss
+375.description|Jakarra wechselt zum Bogen und gibt einen einzelnen tödlichen Schuss ab, bevor sie zur Seite ausweicht.
+376.name|Angriff vorn
+376.description|Ein einzelner Schlag direkt nach vorn.
+377.name|Starker Angriff vorn
+377.description|Ein einzelner starker Schlag direkt nach vorn.
+378.name|Starker Angriff links
+378.description|Ein einzelner starker Schlag nach links.
+380.name|Orkverkleidung
+384.name|Phiole mit Betäubungsmittel
+389.name|Rucksack
+390.name|Laterne
+391.name|Silberstücke
+394.name|Stärke
+394.negativeHeader|VERLETZT!
+394.positiveHeader|GESTÄRKT!
+395.name|Seele
+395.negativeHeader|KEINE SEELE!
+395.positiveHeader|SEELE!
+396.name|Flink
+396.description|Besitzt große Schnelligkeit, Beweglichkeit und Genauigkeit.
+405.name|Stieramulett
+406.name|Drachenfeuerzauber
+413.name|Lähmende Salve
+413.description|Eine Pfeilsalve, die deinen Gegner am Boden festnagelt.
+414.name|Nahschuss
+414.description|Ein tödlicher Schuss aus nächster Nähe.
+415.name|Angriff links
+415.description|Ein einzelner Schlag nach links.
+417.name|Glänzendes Juwel
+419.name|Zagors Schlüssel
+430.name|Furchterregend
+430.description|Ein schreckliches Aussehen kann anderen Angst einjagen.
+437.name|Unbesiegbare Klinge
+437.description|Eine Technik, die Lin Wen Wu über viele Jahre verfeinert hat. Im Kampf Mann gegen Mann ist er damit so gut wie unschlagbar (dieser Angriff gewinnt automatisch JEDES Duell der Klingen).
+439.name|Angriff rechts
+439.description|Ein einzelner Schlag nach rechts.
+440.name|Schwacher Angriff rechts
+440.description|Ein einzelner schwacher Schlag nach rechts.
+441.name|Starker Angriff rechts
+441.description|Ein einzelner starker Schlag zur Seite.
+443.name|Holzpflock
+444.name|Holzhammer
+445.name|Hammer und Pflock
+447.name|Buch des Meisters der Erde
+453.name|Labyrinthspringer
+455.description|Beschreibung von Grishak.
+476.name|Kann nicht lesen
+476.description|Lesen ist nicht deine Stärke.
+480.name|Silberwaffe
+482.name|Flasche mit unbekannter Flüssigkeit
+483.name|Verzaubertes Schwert
+483.desc|Ein verzaubertes Schwert.
+484.name|Silberglöckchen
+486.name|Kriegshammer
+486.desc|Ein Kriegshammer.
+491.name|Schild der Libra
+491.description|Unter dem Schutz der Göttin Libra lässt Lynette ihren Gegner brutale Gerechtigkeit spüren (Lynette kann bei diesem Angriff keinen Schaden erleiden).
+492.name|Lohn der Gerechtigkeit
+492.description|Trifft Lynette die Bösen und Schuldigen, erfüllt sie neue Kraft (trifft dieser Angriff, gewinnt Lynette 1 Stärke zurück).
+493.name|Blitzender Doppelschlag
+493.description|Lin Wen Wus Schwert schlägt zu, als wäre es an zwei Orten zugleich (dieser Angriff trifft, bevor sich die Ziele bewegen können).
+499.name|Skelettarm
+518.description|Lunika ist eine begeisterte Entdeckerin, vor allem in den geschäftigen Städten, die sie früher nur für Legenden hielt. Jeder neue Mensch, Ort oder Gegenstand wird gründlich befragt, erkundet oder untersucht, bevor sie zur nächsten aufregenden Entdeckung eilt. Ihre endlose Begeisterung kann für ihre Gefährten ermüdend sein, denn für sie ist die zivilisierte Umgebung selbstverständlich. \n\nVon jedem neuen Ort behält sie gern ein Andenken, das sie in ihren Rucksack steckt oder an ihre Rüstung hängt.
+520.name|Rat der Dorfbewohner
+520.m0|Sei gewarnt! Das Labyrinth von Zagor ist nicht mehr, was es einmal war.
+520.m1|Für Erfolge bekommst du zusätzliche Seelen.
+520.m2|Ich höre, im Berg kann man bei einer Frau in Schwarz mächtige Gegenstände kaufen.
+520.m3|In den nächsten Monaten kommen neue Helden nach Anvil. Halte Ausschau nach ihnen!
+520.m4|Der Freie Lesemodus ist ideal, wenn du schummeln willst!
+521.name|Rat der Dorfbewohner
+521.m0|Manche Abenteurer tragen ein Seil bei sich, andere lieber nicht.
+521.m1|Geh sparsam mit deinem Proviant um, und denk daran, ihn aufzufüllen, wenn du etwas zu essen findest.
+521.m2|Neben einfachen Angriffen beherrscht deine Heldenfigur eine Reihe von Spezialangriffen!
+521.m3|Sieh an Kreuzungen immer auf deinen Kompass, falls du wie ich Osten und Westen verwechselst!
+521.m4|Ich höre, manche Abenteurer greifen gern zu Bestechung, um an schwierigen Gegnern vorbeizukommen.
+522.name|Rat der Dorfbewohner
+522.m0|Zagors Schlüssel sind nicht immer am selben Ort! Sie wandern durch den Berg.
+522.m1|Manche Teile des Berges sind nur für bestimmte Helden zugänglich.
+522.m2|Wenn du schnell genug bist, kannst du beim Kreuzen der Klingen noch einmal würfeln, falls dir die Zahlen nicht gefallen.
+522.m3|In den nächsten Monaten kommen neue Helden nach Anvil. Halte Ausschau nach ihnen!
+522.m4|Jede Heldenfigur hat zwei Eigenschaften, die den Verlauf des Abenteuers verändern.
+523.name|Rat der Dorfbewohner
+523.m0|Ein geheimnisvoller Narr hat nach der Schildmaid der Libra gefragt.
+523.m1|Auferstehungssteine und Ruhebänke wirken zusammen wie begrenzte Speicherpunkte.
+523.m2|Leidest du an Lykanthropie, kannst du dich mitten im Kampf verwandeln!
+523.m3|Wenn deine Heldenfigur laut denkt, will sie dir vielleicht einen Hinweis für deine Entscheidung geben.
+523.m4|Klicke auf die Bilder, um ihre Farben ein- und auszuschalten.
+524.name|Rat der Dorfbewohner
+524.m0|Etwas Ungewöhnliches zu essen oder zu trinken kann gute wie schlechte Folgen haben.
+524.m1|Wenn du dich ausruhst, geht es dir viel besser, wenn du auch etwas isst.
+524.m2|Wenn du mit einem Gegner die Klingen kreuzt, entscheidet die größere GEWANDTHEIT.
+524.m3|Ich höre, ein Orkstamm hält irgendwo im Berg den legendären Aaron D'Gar in Ketten.
+524.m4|Klicke auf eine Stelle außerhalb der Buchseiten, um dich auf der Karte des Berges umzusehen.
+525.name|Rat der Dorfbewohner
+525.m0|Gegner können verschiedene Angriffsmuster haben. Lerne sie und nutze sie aus!
+525.m1|Auferstehungssteine und Ruhebänke wirken zusammen wie begrenzte Speicherpunkte.
+525.m2|Ich höre, im Berg kann man mit Seelen handeln, aber zuerst musst du sie finden!
+525.m3|Wenn deine Heldenfigur laut denkt, will sie dir vielleicht einen Hinweis für deine Entscheidung geben.
+525.m4|Klicke auf die Bilder, um ihre Farben ein- und auszuschalten.
+526.name|Rat von Lin Wen-Tsai
+526.m0|Mein Bruder wird mich rächen und das Schwert unserer Familie zurückholen!
+526.m1|Ich höre, Grishak, der mir den Arm nahm, sei nicht zu töten. Das glaube ich nicht!
+526.m2|Gegner können verschiedene Angriffsmuster haben. Lerne sie und nutze sie aus!
+526.m3|Oriana bezahlt mich gut dafür, neue Abenteurer auszubilden. Es ist ein gutes Leben.
+526.m4|Denk daran, dass Spezialangriffe mehrere Züge zum Aufladen brauchen, also setze sie sparsam ein.
+527.name|Rat der Dorfbewohner
+527.m0|Versuche im Kampf immer vorherzusehen, wohin sich dein Gegner bewegt.
+527.m1|Nutze die Karte des Berges und sieh dich darauf um.
+527.m2|Ich höre, ein Orkstamm hält irgendwo im Berg den legendären Aaron D'Gar in Ketten.
+527.m3|Denk daran, dass Spezialangriffe mehrere Züge zum Aufladen brauchen, also setze sie sparsam ein.
+527.m4|Klicke auf eine Stelle außerhalb der Buchseiten, um dich auf der Karte des Berges umzusehen.
+528.name|Rat der Dorfbewohner
+528.m0|Anvil war so ein schöner Ort, bevor vor vielen Jahren dieser Hexenmeister herzog.
+528.m1|Einst traf ich einen großen Abenteurer namens Aaron D'Gar. Wir verliebten uns, aber er kam nie zu mir zurück.
+528.m2|Es geht das Gerücht, dass irgendwo im Berg eine Gruppe Zwerge gefangen ist.
+528.m3|Seit fast vierzig Jahren putze ich diesen Kelch. Er glänzt sehr.
+528.m4|Ich höre, in Zukunft besuchen vielleicht zwei berühmte Schriftsteller Anvil!
+531.name|Bronzehelm
+532.name|Glänzendes Schwert
+532.desc|Ein glänzendes Schwert.
+533.name|Goblinanhänger
+540.name|Furchtlose Entdecker
+543.name|Epische Abenteurer
+554.name|Unsichtbarkeitstrank
+556.description|Vor vielen Monden in Fang geboren, gilt Arran den Leuten dort als Held. Sein Kampfstil ist einfach und direkt: Er stürmt vor und hackt so kräftig und schnell nach links und rechts, dass er seinen Gegner rasch aus dem Gleichgewicht bringt. \n\nSollte es einem gelingen, unter diesem Ansturm doch einen Hieb zu landen, prallt er wahrscheinlich wie ein Kratzer an Arrans beeindruckender Gestalt ab. Wie Arrans Mutter, eine zierliche Näherin, einen so riesigen Krieger zur Welt bringen konnte, weiß niemand. Eine beliebte Theorie besagt, dass durch einen fernen Vorfahren das Blut von Riesen in seinen Adern fließt.
+568.name|Fledermausglöckchen
+574.description|Der Elf Gilfane stammt aus dem Wald von Darkwood und dient dem großen Zauberer Yaztromo als Helfer. Sein Abenteuergefährte ist der Zwerg Kagand. Gemeinsam bewachen sie die Grenzen ihrer Waldheimat und brechen zu den Aufträgen auf, die Yaztromo ihnen erteilt. \n\nGegenüber Zwergen ist Gilfane überraschend duldsam, aber er verabscheut die böse Magie, die Totenbeschwörer und Dunkelelfen bevorzugen. Wen er verdächtigt, sie zu benutzen, dem begegnet er unduldsam oder gar offen feindselig. Dunkelelfen versucht er auf der Stelle zu töten, denn sie haben sein Volk viel gekostet.
+576.description|Aspen Darkfire ist die verstoßene Tochter eines unbedeutenden Elfenprinzen aus dem Wald von Yore. Aus unersättlicher Neugier auf das Leben ‚draußen‘ gab sie vor vier Jahren ihr Leben im goldenen Wald auf. \n\nSie weiß, dass sie niemals zu ihrer Familie zurückkehren kann. \nSeither streift sie durch die Lande nördlich des Whitewater-Flusses und sucht und findet in vielen Gegenden Abenteuer. \n\nAspen ist eine fröhliche, unbekümmerte Elfe, die selbst in den gefährlichsten Lagen noch Witze macht.
+577.description|Balrum stammt aus Stonebridge und ist in den Moonstone-Hügeln und den Landen nördlich des Walds von Darkwood weithin berühmt. Er ist der Vetter des bekannten Abenteurers Stubb Axecleaver und einer der treuen Wächter von König Gillibran. \n\nBalrum ist ein erfahrener Krieger und führt zwei große Doppeläxte mit wilder Anmut. Seinem König und seinem Volk ist er bedingungslos ergeben.
+578.description|Betthur gehört zu den Jublez, einem Volk von Frostriesen aus den kalten Ebenen östlich der Drachenlande im Nordwesten Allansias. \n\nIhre Mutter war eine menschliche Jägerin aus Ismater, deren Kraft und Wildheit den Häuptling der Riesen (den Großen Jarl) so beeindruckten, dass er sie heiratete, statt sie zu töten! \n\nNun ist Betthur erwachsen und aus dem eisigen Norden herabgestiegen, um sich mit Kämpfen, Plündern und Trinken einen Platz in den legendären Geschichten ihrer Ahnen zu verdienen. \n\nBetthur besitzt die List und Wildheit ihrer menschlichen Mutter und die rohe Kraft ihres riesigen Vaters. \n\nAls eine der besten Jägerinnen ihres Stammes fürchtet sie weder Mensch noch Tier, und die meisten anderen Jublez trinkt sie mühelos unter den Tisch.
+579.name|Dreiundzwanzig
+580.name|Hieb links
+580.description|Lunika sticht mit ihrem Dolch zu.
+581.name|Hieb rechts
+581.description|Mit diesem einfachen, aber wirksamen Angriff nutzt Dekion sein Können als Söldner.
+582.name|Schneller Stich
+582.description|Alexandra schlägt beinahe blitzschnell zu (dieser Angriff trifft, bevor sich das Ziel bewegen kann).
+583.name|Durchbohrender Stoß
+583.description|Trifft bis zu zwei Gegner direkt vor Alexandra.
+584.name|Rücksichtsloser Wirbel
+584.description|Ohne auf die eigene Sicherheit zu achten, wirbelt Alfina Axt und Dolch in tödlichem Bogen herum (dieser Angriff fügt Alfina 1 Schaden zu).
+585.name|Zwillingshieb
+585.description|Alfina greift mit beiden Waffen Gegner zu beiden Seiten an.
+586.name|Klingensturm
+586.description|Arran wirbelt seine Schwerter in tödlichem Bogen um sich herum.
+587.name|Doppelhieb im Ansturm
+587.description|In einer fließenden Bewegung stürmt Arran vor und trifft Gegner zu beiden Seiten.
+588.name|Schnelle Salve
+588.description|Aspen entfesselt blitzschnell einen Hagel aus Pfeilen (dieser Angriff trifft, bevor sich die Ziele bewegen können).
+589.description|In der linken Hand führt Balrum 'Chillblane', das jeden schwächt, den es trifft (von diesem Angriff getroffene Ziele verursachen in den nächsten 3 Runden -1 Schaden). 
+590.description|In der rechten Hand schwingt Balrum Flintspark, das sich beim Zuschlagen entzündet (von diesem Angriff getroffene Ziele erleiden in den nächsten 3 Runden +1 Schaden).
+591.name|Sturmschlag
+591.description|Betthur lässt ihre Axt mit solcher Wucht niedersausen, dass es wie Donnergrollen klingt (von diesem Angriff getroffene Ziele können im nächsten Zug nicht angreifen).
+592.name|Eissturz
+592.description|Ein schwungvoller Angriff mit der Wucht einer Lawine (von diesem Angriff getroffene Ziele können sich im nächsten Zug nicht bewegen)
+593.name|Nashornansturm
+593.description|Dreiundzwanzig pflügt in einem donnernden Ansturm durch seine Gegner.
+594.name|Zweifachschlag
+594.description|Dreiundzwanzig greift Gegner zu seiner Linken und Rechten an
+595.description|Lin Wen-Wu ist der jüngere Zwillingsbruder des berühmteren Lin Wen-Tsai, eines legendären Schwertkämpfers, den man in ganz Nord-Allansia kennt. \n\nWen-Wu, dessen Name 'Gelehrter Krieger' bedeutet, wollte nie ein Krieger wie sein Bruder werden. Doch er wurde widerwillig zum Erben der Schwertschule der Familie, nachdem ein Orkhäuptling seinen Bruder auf tragische Weise verstümmelt hatte. Dabei verlor dieser seinen berühmten Schwertarm. \n\nNun zwingt ihn die Pflicht, seinen versehrten Bruder zu rächen. In den letzten drei Jahren hat er trainiert und seine Schwertkunst vervollkommnet.
+596.description|Malleus ist ein berühmter Gladiator, bewundert und gefürchtet für seine erbitterten Kämpfe gegen Menschen und Bestien aus ganz Titan. In seinem ungewöhnlich langen Leben hat er bei jedem großen Turnier und Getümmel gekämpft und ist dadurch sehr reich geworden. \n\nHeute zieht er von Taverne zu Taverne, erzählt von den glorreichen Tagen in den Gruben und Arenen und sucht Aufträge, um seine Truhen zu füllen und auch im Alter bei Kräften zu bleiben. \n\nSeine Lieblingswaffe sind Kugel und Kette, die ihm seit seinen Tagen als Grubenkämpfer am Herzen liegen und die er mit wilder Genauigkeit führt.
+597.name|Auferstehungssteine
+601.name|Braunes Pulver
+602.name|Holzdolch
+613.name|Lykanthropie
+623.name|Feuerpulver
+625.name|Proviant
+628.name|Kleine Glaskugel
+630.name|Rotes Juwel
+631.name|Silberring
+634.name|1680er Turmabsturz
+635.name|"Ich mach das schon!"
+635.description|Fülle als Krea Datura Astragals Kelch mit Blut
+636.name|Eigensinnige Wanderer
+654.name|Sack mit pulverisierten Ratten
+658.name|Lederbuch
+667.name|Grünes Juwel
+668.name|Rücksichtsloser Ansturm
+668.description|Vignor denkt nicht lange nach, wenn er handeln kann, und stürzt sich ohne Zögern ins Getümmel (dieser Angriff fügt Vignor 1 Schaden zu).
+669.name|Betäubender Schwung
+669.description|Vignor schlägt vor sich eine Schneise und betäubt Gegner.
+681.name|Gurgens Schwert
+693.description|Hannabella Dehab ist die Tochter eines reichen Händlers aus Silverton. Wenn sie wollte, könnte sie behaglich im Haus ihres Vaters leben, wo man ihr jeden Wunsch erfüllt. Aber das ist nicht Hannabellas Art. Sie zieht das Leben als Abenteurerin vor, schläft, wo sie ihr Schwert ablegt, und misst sich mit den furchterregendsten Gegnern, die sie finden kann. \n\nIm Laufe der Jahre hat sie riesige Reichtümer angehäuft, aber sie weiß nur zu gut, wie gefährlich es ist, es sich zu bequem zu machen. Wann immer sie das ruhige Leben in Silverton lockt, verschenkt sie all ihr Gold an gute Zwecke. \n\nOb durch angeborenes Glück oder die Gunst der Götter, das Schicksal meint es stets gut mit ihr, und ihre Schatzkammer bleibt nie lange leer.
+694.name|Hieb rechts
+694.description|In ihrem Abenteuerleben hat Hannabella ein paar Tricks gelernt. Das ist einer davon.
+695.name|Vorstoß
+695.description|Die Ratte stürzt vor
+696.name|Ausweichen
+696.description|Die Ratte weicht zur Seite aus
+697.name|Hieb im Rückzug
+697.description|Aspen schlägt mit dem Schwert nach links und tritt dann zurück, um Abstand zu ihren Gegnern zu gewinnen. 
+716.name|Buch über Partikelmischer
+725.name|Starke Laterne
+728.name|Blinder Fleck
+728.description|Ein schneller Hieb mit der Klinge, und plötzlich steht Ophelia woanders.
+729.name|Ätherische Finte
+729.description|Ein trügerischer Angriff, der sich weder parieren noch blocken lässt (dieser Angriff gewinnt automatisch JEDES Duell der Klingen).
+731.name|Rückzug
+731.description|Die Ratte huscht schnell davon
+732.name|Schildstoß
+732.description|Stößt Gegner in der Nähe mit einem Schild und kontert Angriffe
+733.name|Schwacher Angriff vorn
+733.description|Ein einzelner schwacher Schlag direkt nach vorn.
+734.name|Schwacher Angriff links
+734.description|Ein einzelner schwacher Schlag nach links.
+735.name|Wirbelnder Tod
+735.description|Er wirbelt seine berüchtigte Kugel an der Kette so um den Kopf, dass Gegner nie ganz an ihn herankommen (von diesem Angriff getroffene Ziele werden 1 Feld zurückgestoßen).
+736.name|Geschützter Schlag
+736.description|Ob Können oder Glück, Hannabella ist dafür bekannt, viele Kämpfe unversehrt zu überstehen (Hannabella kann bei diesem Angriff keinen Schaden erleiden).
+737.name|Schleim verteilen
+737.description|Eine besondere Speichelmischung, die Gegner der Schleimbestie bewegungsunfähig macht.
+738.name|Blut trinken
+738.description|Greift Gegner links an, verursacht Schaden und saugt ihnen Lebenskraft ab.
+739.name|Hypnotischer Blick
+739.description|Wilhelm starrt Gegner an und lähmt sie mit seinen hypnotischen Augen.
+740.name|Taumeln
+740.description|Taumelt angriffslustig nach vorn und fügt dem Ziel und sich selbst Schaden zu.
+741.name|Axtschwung
+741.description|Schwingt blind eine Axt und fügt dem Ziel und sich selbst Schaden zu.
+742.name|Prankenhieb links
+742.description|Schlägt wild nach Gegnern in der Nähe und fügt dem Ziel und sich selbst Schaden zu.
+743.name|Freche Antwort
+743.description|So scharfe Worte, dass sie Gegner entmutigen. Diese Aktion verletzt und betäubt.
+748.name|Geschützter Hieb
+748.description|Mit Verstand und kleinem Schild führt Haldar einen sorgfältigen Angriff aus (Haldar kann bei diesem Angriff keinen Schaden erleiden).
+749.name|Dolchsturm
+749.description|Haldar schleudert drei Wurfdolche und kann sich so auf sicheren Abstand zurückziehen.
+751.name|Peitschenhieb
+751.description|Das Markenzeichen der Orkaufseher, das für Angst und Fleiß sorgt.
+752.name|Krummsäbel
+752.description|Eine Ersatzwaffe, falls die Peitsche einmal nicht genügt.
+753.name|Neunschwänziger Wirbel
+753.description|Mit dieser wirbelnden Technik kann der Orkaufseher seine Untergebenen aus sicherem Abstand bestrafen. Dieser Angriff betäubt Gegner.
+754.name|Fledermäuse rufen
+754.description|Ruft einen Schwarm Fledermäuse herbei, der Gegner in der Nähe zurückstößt.
+755.description|Lynette stammt aus Wolftown, dem Handelszentrum der Östlichen Ebenen. Wolftown ist berühmt für seine Gesetze, die die reichen Händler an diesem natürlichen Rastplatz für Karawanen schützen. \n\nAls fromme Anhängerin der Libra ist Lynette eine Hüterin des Tempels der Göttin der Gerechtigkeit und Wahrheit. Regelmäßig ruft man sie, um Streit zwischen Händlern zu schlichten, und sie darf über skrupellose Händler oder Diebe das Todesurteil verhängen. 
+756.name|Schlammzunge
+756.description|Die Schleimbestie lässt ihre lange Zunge hervorschnellen und vergiftet Gegner.
+757.name|Rückstoß
+757.description|Ein schneller, tödlicher Hieb, der Gegner zurückstößt.
+758.name|Peitschenhieb links
+758.description|Das Markenzeichen der Orkaufseher, das für Angst und Fleiß sorgt.
+759.description|Wanushu war einst der Champion des Boneridge-Clans, eines Jägerstammes von der Ebene der Knochen. Der wilde Krieger und scharfäugige Fährtenleser hatte in seinem Volk nicht seinesgleichen, wenn es darum ging, die gewaltigen Dinosaurier zu erlegen, die durch die Savannen seiner Heimat ziehen. \n\nSeit fünf Jahren streift Wanushu durch das südliche Allansia. Mit einem besonderen Betäubungsmittel aus Cunnelwort fängt er die furchterregendsten Monster für Ignatius, einen Händler aus dem nahen Kallamehr, der sie an seine anspruchsvollen Kunden verkauft. \n\nZu seinen beeindruckendsten Fängen gehören ein Chaos-Mantikor (der in Baron Sukumvits Deathtrap Dungeon landete) und ein Minotaurus, der giftiges Gas durch die Nüstern schnaubte!
+760.description|Krea Datura gehört zu einem Nomadenclan von Söldnern, der durch die Steppen von Kazan zieht. Ihre Gefährten mögen furchterregend sein, aber Krea dient dem Guten und ist eine Verbündete des Zauberers Astragal, für den sie ein Glied in seiner Kette von Kundschaftern ist. \n\nSie ist eine trittsichere, fähige Kriegerin, benutzt aber lieber ihren Kopf, um den offenen Kampf zu vermeiden. Sie lockt Gegner in Fallen oder macht sich das Gelände zunutze. \n\nAlle Lande von Kazan und ihre unzähligen Gefahren kennt sie wie ihre Westentasche.
+761.description|Jakarra-bak wuchs auf den trostlosen Ebenen von Baddu-Bak auf und reiste in der Karawane von Cesstar, einer verschlossenen Gruppe von Dunkelelfen, die in Planwagen durch Kakhabad zieht. \n\nAls hervorragende Bogenschützin fand Jakarra in der Karawane ihre natürliche Rolle als Kundschafterin. Sie hielt Ausschau nach nahenden Gefahren und vertrieb sie mit ein paar gut gezielten Pfeilen. Ein streunender Baddu-Käfer hätte beinahe den Händler Oolooh das Leben gekostet, wären da nicht Jakarras Geistesgegenwart und ihr tödlicher Speer gewesen. \n\nIhr Mut brachte ihr die Freiheit ein, die Karawane zu verlassen, und das tat sie vor den Toren der Hafenstadt Khare. Nun ist sie Führerin und Abenteurerin und leitet Krieger und Magier, die eher die Stadt gewohnt sind, auf der Suche nach Abenteuern durch die karge Wildnis.
+762.description|Ach, armer Mungo, wir haben dich kaum gekannt.
+763.description|Ellion wuchs mit einer Straßenbande in den rauen Gassen von Port Blacksand auf. \n\nEines Tages wollte sie einen Priester der Glantanka (der Sonnengöttin) ausrauben, der mit seinen heiligen Kräften den Spieß umdrehte. Doch statt sie zu töten, bot der Priester Ellion einen Platz in seinem Tempel an. Sie ließ ihr Leben als Diebin hinter sich und wurde eine Akolythin der Glantanka. \n\nNach dem Ende ihrer Ausbildung bringt Ellion nun mit ihren göttlichen Kräften etwas Licht in die dunklen Winkel Allansias.
+765.name|Schleimbestie
+766.name|Orkaufseher
+767.name|Komplettpaket
+768.description|Vignor Firestorm ist in ganz Allansia berühmt. Er ist stark und einer der furchtlosesten Abenteurer, die es gibt. \n\nAls Sohn des verehrten Magnus Firestorm hat Vignor den Namen und das Erbe seines Vaters überall hochgehalten, wohin er zog. Die Last des Familiennamens liegt schwer auf ihm und treibt ihn, stets eine noch größere Herausforderung zu suchen. \n\nBesonders beweglich oder klug ist er nicht, aber dank seiner unglaublichen Kraft und furchtlosen Entschlossenheit siegt er oft gegen jede Wahrscheinlichkeit. Seine Schwertkunst mag nicht die feinste sein, aber die Wucht hinter jedem Hieb macht das mehr als wett.
+769.description|Haldar Eriksson aus Orngard ist vielleicht der glücklichste Abenteurer, der je durch Titan gestreift ist. Immer wieder geriet er in die schlimmsten Lagen, meist durch seinen eigenen Leichtsinn, nur um in letzter Sekunde durch eine wundersame Wendung gerettet zu werden. \n\nStatt aus diesen knappen Rettungen zu lernen, stürzt sich Haldar auf der Suche nach Reichtum und Ruhm weiter in jede Gefahr. Er versteht es, in der Wildnis zu überleben, und erzählt so mitreißende Geschichten wie die größten Barden.
+770.name|Abenteurer-Paket
+771.name|Goblin-Spießrutenlauf
+771.description|Spiele verschiedene klassische Monster des Flammenden Berges und kämpfe dich durch den Goblin-Spießrutenlauf, eine gefährliche Version des Berges, in der der Tod endgültig ist!
+772.name|Skelettkrieger
+773.name|Speerstoß
+773.description|Das Skelett sticht mit seinem Speer nach vorn.
+774.name|Blut trinken
+774.description|Greift Gegner vorn an, verursacht Schaden und saugt ihnen Lebenskraft ab.
+775.name|Gebildet
+775.description|Besitzt eine überdurchschnittliche Bildung.
+776.description|Ophelia Lapwing wurde bei Vollmond auf einer Lichtung im Wald von Darkwood geboren und hat etwas seltsam Ätherisches an sich. In den Dörfern ringsum flüstern manche, sie sei in Wahrheit ein Kind der Feen. Andere sagen, die Geister hätten sie bei der Geburt zugleich gesegnet und verflucht. \n\nAn niemanden und nichts gebunden, zieht Ophelia durch Allansia und sucht Schätze, wo immer sie liegen. Sie ist schon jetzt unvorstellbar reich, aber noch immer steigt sie auf der Suche nach mehr in Verliese und Ruinen hinab. \n\nZu jedem neuen Abenteuer bricht sie ohne einen Pfennig in der Tasche auf. Wo sie ihre Reichtümer aufbewahrt, weiß niemand.
+777.name|Der Goblin-Spießrutenlauf
+777.description|Spiele verschiedene klassische Monster des Flammenden Berges und kämpfe dich durch den Goblin-Spießrutenlauf, eine gefährliche Version des Berges, in der der Tod endgültig ist!
+778.name|Legenden des Berges
+778.description|Spiele die legendären Gestalten des Flammenden Berges.
+779.name|Riesenratte
+780.name|Zentaur
+781.name|Helden aus Goblin Scourge
+781.description|Die Taschenbuchhelden reisen durch Goblin Scourge!
+782.name|Oriana freischalten
+782.description|Oriana freischalten
+783.name|Zwillingshieb
+783.description|Dreiundzwanzig greift Gegner zu seiner Linken und Rechten an
+784.name|Blut tut gut
+784.description|Genieße ein interessantes Getränk
+785.name|Ashra, der Ewiglebende
+785.description|Finde als Lunika Ekaadi das Amulett von Ashra
+786.name|Erst zuschlagen, dann fragen
+786.description|Töte zwei Goblins in den Spinnentunneln, bevor du mit ihnen redest
+787.name|Etwas genauer, bitte
+787.description|Erlebe den ironischen Wunsch eines Dschinns
+788.name|BLACKSAAAND!
+788.description|Verhilf Alexandra von Blacksand zu einem Wiedersehen mit einem alten Freund
+789.name|Der bessere Hexenmeister
+789.description|Werde der neue Meister des Flammenden Berges
+790.name|Vergrabener Schatz
+790.description|Suche als Ophelia Lapwing in der Flusshöhle nach verborgenen Geheimnissen
+791.name|Dominoeffekt
+791.description|Durchquere die Große Halle, ohne deine Waffe zu benutzen
+792.name|Drachentöter
+792.description|Erschlage als Betthur Frostmantle den Drachen Grithanix im Zweikampf
+793.name|Zwergische Entdeckung
+793.description|Suche als Balrum Axecleaver im Flammenden Berg nach Anzeichen für Widerstand der Zwerge
+794.name|Staub zu Staub
+794.description|Vernichte den Hexenmeister so, wie es Kith Alexandra aufgetragen hat
+796.description|Der Söldner Dekion Strom verdient seinen Lebensunterhalt, indem er Händlerkarren von und nach Sardath begleitet, seiner Geburtsstadt. Er ist ein überheblicher, aber fähiger Krieger und denkt immer zuerst an sich selbst. \n\nAls Räuber seine Karawane auf der Straße nach Zengis überfielen, musste sich Dekion in ein nahes Dorf durchkämpfen. \n\nBeinahe mittellos und fern der Heimat, sucht der Söldner nun nach dem nächsten großen Zahltag.
+797.name|Finde das Amulett von Ashra, das derzeit Kosben Minamin gehört, dem Meister des Feuers.
+798.name|Der Bändiger Ignatius hat dich gebeten, eine Riesenspinne zu fangen, die in den Spinnentunneln des Berges lauern soll.
+799.name|Imse Bimse Spinne
+799.description|Überwältige und fange als Wanushu die Riesenspinne
+800.name|Allansia sucht das Superidol
+800.description|Hilf Hannabella Dehab, das verborgene Zwergenidol zu finden
+801.name|Leichte Gruselektüre
+801.description|Hol als Landov Lowan den Band über Dämonenkunde zurück
+802.name|Ich traue meinem Auge nicht!
+802.description|Nimm als Alexandra von Blacksand das Auge des Zyklopen an dich
+803.name|Kith möchte, dass du dem Hexenmeister Zagor einen Rubin namens Auge des Zyklopen gibst.
+804.name|Falconhoof, sei nicht stolz
+804.description|Mathosmatisch pathologisch
+805.name|Finde Malacandrus in seinem Versteck unter der Schule der Magie und beschaffe ein Heilmittel für die Pegasi.
+806.name|Für die Ehre!
+806.description|Töte Grishak G'Aarak und hol dir das Schwert der Familie von Lin Wen-Wu zurück
+807.name|Vernichtungsfeldzug
+807.description|...aber niemand kam.
+808.name|Goblinüberraschung
+808.description|Wie haben die da überhaupt hineingepasst?
+809.name|Bahnbrechende Neuigkeiten
+809.description|Sprich als Ophelia Lapwing mit Robin von Orman, dem Meister der Erde
+810.name|Gurgen wird sich freuen
+810.description|Hilf Haldar Eriksson, Gurgens Schwert zurückzuholen
+811.name|Mit Samthandschuhen
+811.description|Geh sicher durch die Halle der Hände
+812.name|Eine helfende Hand
+812.description|Versprich dem verängstigten Lehrling Alendra deine Hilfe
+813.name|Groll hegen
+813.description|Finde als Lynette Hurtado den Kriegshammer der Zwerge, Durevendils Groll
+814.name|Keine Angst vor der Angst
+814.description|Hilf Dreiundzwanzig, sich seinen Ängsten zu stellen
+815.name|Suche die Prüfung der Furcht jenseits der Seelenbrücke, um deine verlorene Ehre zurückzugewinnen.
+816.name|Verloren und gefunden
+816.description|Hol Dekion Stroms gestohlenes Medaillon vom Goblin-Kerkermeister zurück
+817.name|Gut geraten
+817.description|Versuche als Haldar Eriksson dein Glück mit den magischen Helmen
+818.name|Reingelegt
+818.description|Freunde dich mit dem alten Mann in der Hütte an
+819.name|Magische Füße
+819.description|Durchquere sicher den Raum mit den Fliesen
+820.name|Wünsch dir was
+820.description|Wirf ein Goldstück in den geheimnisvollen grünen Glibber
+821.name|Meister der Magie
+821.description|Benutze Di Maggios verborgenen Zauber
+822.name|Mathemagier
+822.description|Schlage den Bibliothekar in seinem eigenen Spiel
+823.name|Spüre einen Minotaurus auf und besiege ihn, um dich auf die Prüfung der Champions vorzubereiten.
+824.name|Minotriumph
+824.description|Hilf Arran Gottspeed, für die Prüfung der Champions zu trainieren, indem du einen Minotaurus erschlägst
+825.name|Mein Leibgericht!
+825.description|Genieße als Ellion G'Aarak etwas Rattenmagensuppe
+826.name|Neandertaler-Diplomatie
+826.description|Finde ohne Kampf einen Weg aus der Höhle der Höhlenmenschen
+827.name|NJÄ HÄ HÄ!!
+827.description|Überliste Skelette mit deiner Redekunst
+828.name|Oh, Erdnusskrokant!
+828.description|Entdecke einen alten Orktrick
+829.name|Igitt-Trank
+829.description|Entdecke eine Flasche mit scheußlichem Inhalt
+830.name|Bitte lächeln, sagt Käse!
+830.description|Wirf ein Stück Käse auf Zagor und überlebe es
+831.name|Glanzstück
+831.description|Verwandle deine Waffe in Silber
+832.name|Triff die weise Meisterin der Luftmagie, Vincenta Kamino, um zu erfahren, wie man Zagor besiegt.
+833.name|Heiße Luft
+833.description|Sprich als Gilfane mit der Meisterin der Luft, Vincenta Kamino
+834.name|Zum Ende vorblättern
+834.description|Finde die Schriftrolle der Vierhundert
+835.name|Stich, stich
+835.description|Besitze keinen moralischen Kompass
+836.name|Stabübergabe
+836.description|Hol als Aspen Darkfire den magischen Stab Seedbringer zurück
+837.name|Fordere Revanche von dem Werwolf, der dich vor all den Jahren im Kampf gedemütigt hat!
+838.name|Team Malleus
+838.description|Befreie Malleus Malleus von der Lykanthropie
+839.name|Danke für nichts
+839.description|Versuche, dem Orkdiener zu helfen
+840.name|Du hast deinen Vater Grishak bis zum Flammenden Berg verfolgt. Du musst ihn zur Rede stellen!
+841.name|Zauberer und Zauderer
+841.description|Befrage als Aspen Darkfire die Elementarzauberer
+842.name|Wer wagt es, Zagor herauszufordern?
+842.description|Beende als Vignor Firestorm Zagors Schreckensherrschaft
+843.name|Völlig legale Laufbahn
+843.description|Stelle im Alchemielabor einen Gegenstand her
+844.name|Zu Hause ist es am schönsten
+844.description|Trage ein Paar rote Stiefel
+845.name|Der Preis ist Wicht
+845.description|Erledige als Jakarra Bak den Grabwicht mit dem Silberbogen
+846.name|Spender des Schlafs
+846.description|Hilf Jakarra Bak, den Silberbogen zurückzuholen
+847.name|Das ist unmöglich!
+847.description|Finde und stelle als Ellion Grishak G'Aarak
+848.name|Raus mit der Sprache!
+848.description|Finde als Alfina Himmelsreiterin heraus, wo Malacandrus ist.
+849.name|Vater weiß es am besten
+849.description|Befolge als Krea Datura den Rat von Gerlekus
+850.name|Der Zauberer Astragal hat dir aufgetragen, einen Spiegeldämon zu finden und zu erschlagen, der tief im Reich der Toten lauert.
+851.description|Seit vielen Jahren schlurft Roznik durch Allansia. Er erinnert sich noch undeutlich daran, einmal in einer großen Burg gearbeitet zu haben, aber dieses Leben liegt längst hinter ihm.
+852.name|Schleimbestie
+852.description|Die bescheidene Schleimbestie ist eine ekelhafte Kreatur. Sie verströmt ein unangenehmes Gemisch aus Pilzen und verfaulendem Fleisch.
+853.name|Riesenratte
+853.description|Riesenratten sind eine Plage für alle, die in alten Ruinen oder Gräbern nach Schätzen suchen. Sie sind wie gewöhnliche Ratten, nur größer, mit scharfen Klauen und Zähnen.
+854.name|Orkaufseher
+854.description|Dieser Ork mit dem warzigen Gesicht ist in der ganzen Orkkaserne als Tyrann bekannt. Mit Vergnügen verprügelt er regelmäßig seine Untergebenen, und fast jeder, der ihm begegnet, verabscheut ihn.
+855.description|Wilhelm stammt aus einem alten Geschlecht von Vampiren, die durch Allansia streifen. Er ist ein sogenannter Fürst der Finsternis, trinkt das warme Blut von Menschen und nutzt mit seinen hypnotischen Kräften ahnungslose Opfer aus.
+856.name|Dreiundzwanzig
+856.description|Dreiundzwanzig ist ein altgedienter Nashornmann und ehemaliger Soldat, der als Söldner am Südrand der Craggen-Höhen umherzieht. Den Großteil seines Lebens verbrachte er auf dem Testgelände, der Kaserne von Zharradan Marrs Legionsarmee. Dort bekam er die Nummer ‚23‘. \n\nEinst war Dreiundzwanzig ein angesehener Soldat, aber er wurde der grausamen Aufgaben müde, die ihm seine Vorgesetzten auftrugen. Er desertierte überstürzt, und nun lastet auf dem Nashornmann ein Todesurteil, denn seine frühere Truppe jagt ihn noch immer. \n\nDreiundzwanzig weiß, dass es richtig war zu gehen, aber er sehnt sich nach seiner verlorenen Ehre und sucht Wiedergutmachung, indem er Bedürftigen hilft und Unrecht bekämpft.
+857.name|Lesezeichenpeitsche
+857.description|Oriana stürmt vor, trifft Gegner vor sich und schwächt sie.
+858.description|Landov Lowan, der jüngste Sohn eines Adligen aus Salamonis, ist ein Wanderpriester im Dienst von Usrel, der Göttin des Friedens. Er will Frieden und Liebe in den Landen Allansias verbreiten, scheut sich aber nicht, Übeltäter notfalls mit seinem Kriegshammer niederzustrecken. \n\nTrotz seines jahrelangen Wanderlebens ist er die Ruhe selbst. Mit seinen heiligen Kräften stimmt er feindselige Kreaturen um, heilt seine Gefährten und errichtet Schutzbanne gegen Untote und Dämonen.
+859.name|Alexandra von Blacksand
+859.description|Die Kriegerin, die man Alexandra von Blacksand nennt, ist berühmt für ihre vielen Abenteuer. In vielen Teilen Allansias kennt man ihren Namen. Wo sie auch ist, Alexandra hat eine Nase für Ärger und Gold. \n\nDie erfahrene Abenteurerin mit dem geschickten Schwertarm spürt gefährliche Lagen, bevor sie eintreten. Sie hat sich einen guten Ruf erworben, weil sie Aufträge schnell und mit Verhandlungsgeschick erfüllt und unnötigen Streit vermeidet.
+860.description|Alfina gehört zu den legendären Himmelsreitern, Barbaren vom Stamm der Frostwind, die auf dem Rücken zottiger Pegasi durch die eisigen Lüfte gleiten. \n\nIn ihrem Stamm gilt sie zwar als jung und unerfahren, aber verglichen mit Kriegern, die an den Boden gebunden sind, ist ihr Umgang mit kleinen Waffen wie Äxten und Dolchen unübertroffen. \n\nSie ist ungestüm und brennt darauf, sich vor ihrer Familie und ihrem Stamm zu beweisen.
+861.name|Gewandtheit umschreiben
+861.description|Oriana schreibt die Werte eines Gegners um und senkt seine Gewandtheit um 1. Dieser Angriff <b>schwächt</b>.
+862.name|Gifthieb
+862.description|Lunika weiß, dass Gifte ihre Gegner mit der Zeit besonders wirksam zermürben (von diesem Angriff getroffene Ziele erleiden in den nächsten 3 Runden +1 Schaden).
+863.name|Würfelwurf
+863.description|Oriana wirft zwei Würfel, und der höhere fügt dem Gegner Schaden zu. Bei einem Pasch wird der Schaden verdoppelt und trifft alle Gegner. Dieser Angriff ist <b>schnell</b>
+864.name|Seelenschnitter
+864.description|Schneidet dem Ziel die Seele heraus. Verursacht wenig Schaden, bringt aber zusätzliche Seelen, wenn er tötet.
+865.name|Skelettkrieger
+865.description|Skelette sind die Lieblingsdiener vieler böser Magier. Wie Zombies lassen sie sich recht leicht zum Leben erwecken, fallen aber anders als diese nicht nach ein paar Monaten auseinander.
+866.description|In den letzten gut 35 Jahren haben viele Menschen die zahlreichen Ausgaben des Spielbuchs Der Hexenmeister vom Flammenden Berg gelesen, nur um ihre Helden in Zagors Reich sterben zu sehen. \n\nOriana erntet die Seelen der Gefallenen, und nun kannst DU diese legendäre Hüterin der Seelen spielen! Finde die Figurencodes, indem du die Aufträge der Helden abschließt, und entschlüssle den geheimen Satz mit Hilfe anderer Spieler. \n\nMehr erfährst du in den Foren des Warlock Community Hub auf Steam!
+867.name|Kelch voller Blut
+868.name|Kelch
+869.name|Eisenhelm
+870.name|Kurzschwert
+870.desc|Ein Kurzschwert.
+872.name|Großschwert
+872.desc|Ein Großschwert.

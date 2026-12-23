@@ -1,0 +1,189 @@
+Use the Warlock-themed font|Usar o tipo de letra temático do Feiticeiro
+PASS|SUCESSO
+Enter text...|Introduz o texto...
+ART GALLERY|GALERIA DE ARTE
+NEXT GROUP|PRÓXIMO GRUPO
+Brightness|Brilho
+Pick up item|Apanhar item
+Restore previous purchases|Restaurar compras anteriores
+PREVIOUS GROUP|GRUPO ANTERIOR
+LAST GROUP|GRUPO ANTERIOR
+Xbox Controller\n|Comando Xbox\n
+Financed with the assistance of Screen Australia's Games Enterprise Program|Financiado com o apoio do Games Enterprise Program da Screen Australia
+ENTER DLC CODE|CÓDIGO DE DLC
+Resurrection Stone|Pedra da Ressurreição
+RESUME GAME|CONTINUAR JOGO
+Medium|Média
+Clear Achievements|Limpar Conquistas
+Font Style|Estilo da Letra
+STORY|HISTÓRIA
+SKILL|PERÍCIA
+Cancel|Cancelar
+Game|Jogo
+You stand at a crossroads.\nPaths lead north and south.\nLonger longer longer|Estás numa encruzilhada.\nHá caminhos para o norte e o sul.
+Reset to default|Restaurar padrão
+Screen Shake|Tremor do Ecrã
+STAMINA|FORÇA
+Use the dyslexic-friendly font|Usar o tipo de letra para dislexia
+BESTIARY|BESTIÁRIO
+Section|Secção
+Section:|Secção:
+ATTRIBUTES|ATRIBUTOS
+New Expansion for Warlock!|Nova expansão de Warlock!
+LOADING|A CARREGAR
+Done|Pronto
+Enter Code|Introduzir Código
+Press |Carrega em 
+ to begin| para começar
+RETURN TO MAIN MENU|VOLTAR AO MENU PRINCIPAL
+Purchasing... this may take a few moments!|A comprar... pode demorar alguns instantes!
+NEW GAME|NOVO JOGO
+Load from Local (Emergency!)|Carregar Gravação Local (Emergência!)
+Steam Controller|Comando Steam
+LEADERBOARD|CLASSIFICAÇÃO
+Show Adventure Sheet|Mostrar Folha de Aventura
+GOLD|OURO
+Rank|Pos.
+New|Novo
+Pan map|Mover mapa
+Back|Voltar
+START GAME|INICIAR JOGO
+NEW|NOVO
+NEW!|NOVO!
+OPTIONS|OPÇÕES
+OFF|NÃO
+Drag smoothing|Suavizar o arrastar
+Featuring new heroes, a new location and playable monsters!|Com novos heróis, um novo local e monstros jogáveis!
+LUCK|SORTE
+VIEW MAP|VER MAPA
+GAUNTLET|DESAFIO
+Add Bookmark|Adicionar Marcador
+Graphics|Gráficos
+Auto Combat|Combate Auto
+CREDITS|CRÉDITOS
+Music Volume|Volume da Música
+Directional light|Luz direcional
+Fight!|Lutar!
+Show hidden items|Mostrar itens ocultos
+SOULS|ALMAS
+Score|Pontos
+Scene lights|Luzes da cena
+CHOOSE YOUR MONSTER|ESCOLHE O TEU MONSTRO
+Inventory|Inventário
+Bookmarks|Marcadores
+The story so far...|A história até aqui...
+QUIT|SAIR
+The Warlock of Firetop Mountain features a dyslexic-friendly font, which some players may find assists with reading.|O Feiticeiro da Montanha de Fogo inclui um tipo de letra para dislexia, que pode ajudar algumas pessoas na leitura.
+ALEXANDRA OF BLACKSAND|ALEXANDRA DE BLACKSAND
+Disable saves|Desativar gravações
+UNLOCKS & SCORES|DESBLOQUEIOS E PONTOS
+ACHIEVEMENTS|CONQUISTAS
+Audio|Áudio
+Ranked near me|Perto de mim
+Unlock all choices|Desbloquear todas as escolhas
+Gamepad Type|Tipo de comando
+Top-ranked|Melhores
+Font Size|Tamanho da Letra
+Character light|Luz da personagem
+View\nMap|Ver\nMapa
+Buy DLC|Comprar DLC
+Main menu|Menu principal
+RETURN TO MENU|VOLTAR AO MENU
+UI scale|Escala da interface
+Effects quality|Qualidade dos efeitos
+BULLETIN|NOVIDADES
+Themed|Temática
+Line Spacing|Entrelinhas
+Resolution|Resolução
+Roll!|Rolar!
+Enter command...|Introduz o comando...
+QUEST|MISSÃO
+Sound Volume|Volume dos Sons
+FAIL|FALHA
+MISCELLANEOUS|DIVERSOS
+Fight|Lutar
+Fast forward\n|Avançar\n
+Page Width|Largura da Página
+Fighting Fantasy is a trademark owned by Steve Jackson and Ian Livingstone, all rights reserved.\nThe Warlock of Firetop Mountain, copyright (c) Steve Jackson and Ian Livingstone, 1982.|Fighting Fantasy é uma marca registada de Steve Jackson e Ian Livingstone, todos os direitos reservados.\nThe Warlock of Firetop Mountain, copyright (c) Steve Jackson e Ian Livingstone, 1982.
+Attacks|Ataques
+Settings|Definições
+USE|USAR
+Hero|Herói
+Unable to load leaderboard|Não foi possível carregar a classificação
+Player|Jogador
+Hardware Cursor|Cursor de Hardware
+CHARACTERS|PERSONAGENS
++1 Zagor's Key|+1 Chave de Zagor
+You are overcome by your enemies.|Os teus inimigos venceram-te.
+ILLITERATE|NÃO SABE LER
+Move|Mover
+TURN|TURNO
+Confirm|Confirmar
+Confirm\n|Confirmar\n
+This attack may inflict the target with a burn.|Este ataque pode queimar o alvo.
+Click to continue|Clica para continuar
+ORC GUARD|GUARDA ORC
+YOU LOST 4 STAMINA|PERDESTE 4 DE FORÇA
+CLASHING!|EMBATE!
+YOU GAINED 6 SOULS|GANHASTE 6 ALMAS
+CLASH\nWON!|EMBATE\nVENCIDO!
+CLASH\nLOST!|EMBATE\nPERDIDO!
+DRAW!|EMPATE!
+TEST YOUR LUCK|TESTA A TUA SORTE
+SKILLS|PERÍCIAS
+Charging Twin Strike|Investida Dupla
+VICTORY!|VITÓRIA!
+FIGHT!|LUTA!
+Game Over|Fim de Jogo
+STAMINA:|FORÇA:
+SOULS:|ALMAS:
+Select move|Escolhe a ação
+Preview|Pré-visualização
+No actions|Sem ações
+CONTINUE|CONTINUAR
+Heavy Fireball|Bola de Fogo Pesada
+YOUR MOVE!|É A TUA VEZ!
+Switch to attack|Mudar para ataque
+BATTLE|BATALHA
+You won!|Venceste!
+You stand at a crossroads.|Estás numa encruzilhada.
+Results|Resultados
+Stat challenge|Teste de índice
+Rounds remaining|Rondas restantes
+entrance hall|salão de entrada
+Time|Tempo
+Stunned|Atordoado
+GOAL|META
+Confirm luck test|Confirmar teste de sorte
+Tap to continue...|Toca para continuar...
+Stunning Charge|Investida Atordoante
+Delete|Eliminar
+Modifier|Modificador
+ACHIEVEMENT UNLOCKED!|CONQUISTA DESBLOQUEADA!
+Strike (2)|Golpe (2)
+Confirm guard|Confirmar defesa
+ESCAPE?|FUGIR?
+Immobilised|Imobilizado
+DARK MAGIC|MAGIA MALIGNA
+Location|Local
+Blocked|Bloqueado
+Miniature type|Tipo de miniatura
+Monster|Monstro
+Human\nAdventurer|Aventureiro\nHumano
+Character name|Nome da personagem
+New action:\n<b>Guard|Nova ação:\n<b>Defesa
+CHOOSE YOUR CHARACTER|ESCOLHE A TUA PERSONAGEM
+FIGURINE SELECT|ESCOLHA DE MINIATURA
+Description|Descrição
+Description:|Descrição:
+Coming Soon!|Em Breve!
+Buy Complete Pack|Comprar Pacote Completo
+HIGH\nSCORE|MELHOR\nMARCA
+Select|Escolher
+(Find me!)|(Encontra-me!)
+Buy Pack|Comprar Pacote
+Buy|Comprar
+Unlock choices|Desbloquear escolhas
+Return to menu|Voltar ao menu
+MISC|DIVERSOS
+Murder two goblins in the Spider Tunnels before talking to them|Mata dois goblins nos Túneis das Aranhas antes de falar com eles
